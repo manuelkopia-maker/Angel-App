@@ -855,6 +855,9 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--surface-2);
 .manual .chip[aria-pressed="true"]{background:var(--info);border-color:var(--info);color:var(--surface)}
 
 .nolabels .mk-label{display:none}
+.note.warn{background:var(--mid-bg)}
+.note.warn b{color:var(--mid)}
+.mk-score.unsicher{border-style:dashed;opacity:.8}
 
 </style>
 </head>
@@ -906,41 +909,51 @@ const HOME = {n:'Borken', lat:51.844, lon:6.857};
 
 // Startspots aus Schritt 1. Lage, Strukturen und Uferzugang sind Annahmen: in der App unter "Spot bearbeiten" prüfen.
 const DEFAULT_SPOTS = [
-  {id:'nederrijn',n:'Nederrijn Arnheim',ort:'Arnheim',land:'NL',typ:'fluss_gross',lat:51.9745,lon:5.9035,pegel:'EMMERICH',
+  {id:'nederrijn',n:'Nederrijn Arnheim',ort:'Arnheim',land:'NL',typ:'fluss_gross',lat:51.9746,lon:5.9035,pegel:'EMMERICH',
    st:['buhne','buhnenkopf','buhnenfeld','stroemungsnaht','steinpackung','hafeneinfahrt','brueckenpfeiler','innenkurve'],ufer:[],grundel:true,
-   zugang:'Buhnen bei Meinerswijk, Rijnkade', karte:'VISpas', notiz:'', geprueft:false},
-  {id:'rhederlaag',n:'Rhederlaag',ort:'Lathum',land:'NL',typ:'baggersee',lat:51.996,lon:6.033,
+   zugang:'Buhnen bei Meinerswijk, Rijnkade', karte:'VISpas', notiz:'', geprueft:false, lage:'geprueft', lageQuelle:'Südufer bei Meinerswijk (Scheepshelling), Kartendienst'},
+  {id:'rhederlaag',n:'Rhederlaag',ort:'Lathum',land:'NL',typ:'baggersee',lat:51.9869,lon:6.0376,
    st:['kante_steil','plateau','landzunge','einmuendung'],ufer:['N','NO','O'],grundel:false,
-   zugang:'Nord- und Ostufer', karte:'VISpas', notiz:'Verbindung zum Rhein prüfen', geprueft:false},
-  {id:'berkel',n:'Berkel Borculo',ort:'Borculo',land:'NL',typ:'fluss_klein',lat:52.114,lon:6.513,
+   zugang:'Nord- und Ostufer', karte:'VISpas', notiz:'Verbindung zum Rhein prüfen', geprueft:false, lage:'geprueft', lageQuelle:'Badestrand Rhederlaag (De Muggenwaard), Kartendienst'},
+  {id:'berkel',n:'Berkel Borculo',ort:'Borculo',land:'NL',typ:'fluss_klein',lat:52.1147,lon:6.524,
    st:['wehr','aussenkurve','innenkurve','bruecke','kehrwasser'],ufer:[],grundel:false,
-   zugang:'Uferweg am Wehr', karte:'VISpas', notiz:'', geprueft:false},
-  {id:'hambroek',n:'Hambroekplas',ort:'Borculo',land:'NL',typ:'baggersee',lat:52.127,lon:6.56,
+   zugang:'Uferweg am Wehr', karte:'VISpas', notiz:'', geprueft:false, lage:'geprueft', lageQuelle:'Berkel in Borculo, Hofstraat (Kanalisatie-Denkmal), Kartendienst'},
+  {id:'hambroek',n:'Hambroekplas',ort:'Borculo',land:'NL',typ:'baggersee',lat:52.1178,lon:6.538,
    st:['kante_steil','plateau','bucht_flach'],ufer:['S','SW','W'],grundel:false,
-   zugang:'Süd- und Westufer', karte:'VISpas', notiz:'Lage ungefähr', geprueft:false},
-  {id:'proebsting',n:'Pröbsting-See',ort:'Borken',land:'DE',typ:'baggersee',lat:51.853,lon:6.93,
+   zugang:'Süd- und Westufer', karte:'VISpas', notiz:'', geprueft:false, lage:'geprueft', lageQuelle:'Freizeitgelände Hambroekplas, Hambroekweg, Kartendienst'},
+  {id:'proebsting',n:'Pröbsting-See',ort:'Borken',land:'DE',typ:'baggersee',lat:51.8381,lon:6.8031,
    st:['kante_steil','steg','landzunge','plateau'],ufer:['N','NO','O','W'],grundel:false,
-   zugang:'Nord- und Ostufer, Landzunge', karte:'FV Borken', notiz:'Lage ungefähr', geprueft:false},
-  {id:'gemen',n:'Schlossgräfte Gemen',ort:'Borken-Gemen',land:'DE',typ:'teich_graefte',lat:51.868,lon:6.862,
+   zugang:'Nord- und Ostufer, Landzunge', karte:'FV Borken', notiz:'', geprueft:false, lage:'geprueft', lageQuelle:'Bootshaus am Pröbstingsee, Pröbstinger Allee, Kartendienst'},
+  {id:'gemen',n:'Schlossgräfte Gemen',ort:'Borken-Gemen',land:'DE',typ:'teich_graefte',lat:51.8628,lon:6.8664,
    st:['bruecke','mauer','ueberhaengende_baeume','seerosen'],ufer:['N','NO','O','SO','S','SW','W','NW'],grundel:false,
-   zugang:'rundum', karte:'FV Gemen', notiz:'', geprueft:false},
-  {id:'burlo',n:'Klostersee Burlo',ort:'Borken-Burlo',land:'DE',typ:'teich_graefte',lat:51.928,lon:6.735,
+   zugang:'rundum', karte:'FV Gemen', notiz:'', geprueft:false, lage:'geprueft', lageQuelle:'Burg Gemen, Schloßplatz, Kartendienst'},
+  {id:'burlo',n:'Klostersee Burlo',ort:'Borken-Burlo',land:'DE',typ:'teich_graefte',lat:51.9003,lon:6.7798,
    st:['schilf','seerosen','steg','ueberhaengende_baeume'],ufer:['S','O'],grundel:false,
-   zugang:'Süd- und Ostufer', karte:'FV Gemen-Burlo', notiz:'Lage ungefähr', geprueft:false},
+   zugang:'Süd- und Ostufer', karte:'FV Gemen-Burlo', notiz:'', geprueft:false, lage:'geprueft', lageQuelle:'Am Klostersee, Burlo, Kartendienst'},
   {id:'bocholteraa',n:'Bocholter Aa',ort:'Bocholt',land:'DE',typ:'fluss_klein',lat:51.84,lon:6.63,
    st:['wehr','bruecke','aussenkurve','kehrwasser'],ufer:[],grundel:false,
-   zugang:'Uferwege im Stadtgebiet', karte:'Verein prüfen', notiz:'Lage ungefähr', geprueft:false},
+   zugang:'Uferwege im Stadtgebiet', karte:'Verein prüfen', notiz:'', geprueft:false, lage:'unsicher', lageQuelle:'Punkt liegt auf einer Straße in Bocholt, nicht am Wasser'},
   {id:'hilgelo',n:'Het Hilgelo (Meddo)',ort:'Winterswijk-Meddo',land:'NL',typ:'baggersee',lat:51.9925,lon:6.718,modell:'meddo',
    st:['kante_steil','plateau','kraut','bucht_flach'],ufer:['N','NO','O','SO','S','SW','W','NW'],grundel:false,
-   zugang:'Uferzugang prüfen', karte:'VISpas (prüfen)', notiz:'3D-Tiefenmodell aus deiner Garmin-Aufzeichnung (ca. 2024). Westende danach ausgebaggert, dort keine Tiefen.', geprueft:false},
+   zugang:'Uferzugang prüfen', karte:'VISpas (prüfen)', notiz:'3D-Tiefenmodell aus deiner Garmin-Aufzeichnung (ca. 2024). Westende danach ausgebaggert, dort keine Tiefen.', geprueft:false, lage:'geprueft', lageQuelle:'Mitte deines georeferenzierten Tiefenmodells'},
   {id:'borkeneraa',n:'Borkener Aa',ort:'Borken',land:'DE',typ:'fluss_klein',lat:51.838,lon:6.83,
    st:['bruecke','einmuendung','innenkurve','ueberhaengende_baeume'],ufer:[],grundel:false,
-   zugang:'Uferweg Stadtpark', karte:'FV Borken', notiz:'Lage ungefähr', geprueft:false}
+   zugang:'Uferweg Stadtpark', karte:'FV Borken', notiz:'', geprueft:false, lage:'unsicher', lageQuelle:'Punkt liegt an der Weseler Straße in Borken, nicht am Wasser'}
 ];
 let SPOTS = store.get('spots', null) || JSON.parse(JSON.stringify(DEFAULT_SPOTS));
 const saveSpots = () => store.set('spots', SPOTS);
 // Neue Startspots einmalig ergänzen, wenn schon eigene Spots gespeichert sind
 if(!store.get('mig-hilgelo', false)){ if(!SPOTS.some(s => s.id==='hilgelo')) SPOTS.push(JSON.parse(JSON.stringify(DEFAULT_SPOTS.find(s => s.id==='hilgelo')))); store.set('mig-hilgelo', true); saveSpots(); }
+
+// Korrigierte Lagen (2026-11-29) in gespeicherte Startspots übernehmen, wenn sie nicht selbst verschoben wurden
+const OLD_LAGE = {nederrijn:[51.9745,5.9035],rhederlaag:[51.996,6.033],berkel:[52.114,6.513],hambroek:[52.127,6.56],proebsting:[51.853,6.93],gemen:[51.868,6.862],burlo:[51.928,6.735],bocholteraa:[51.84,6.63],hilgelo:[51.9925,6.718],borkeneraa:[51.838,6.83]};
+if(!store.get('mig-lage-v2', false)){
+  SPOTS.forEach(s => { const d = DEFAULT_SPOTS.find(x => x.id===s.id), o = OLD_LAGE[s.id]; if(!d || !o) return;
+    if(Math.abs(s.lat-o[0])<1e-6 && Math.abs(s.lon-o[1])<1e-6){ s.lat = d.lat; s.lon = d.lon; s.lage = d.lage; s.lageQuelle = d.lageQuelle; }
+    else if(!s.lage){ s.lage = 'selbst'; }
+    if(s.notiz==='Lage ungefähr') s.notiz=''; });
+  store.set('mig-lage-v2', true); saveSpots();
+}
 let LOG = store.get('log', []);
 const saveLog = () => store.set('log', LOG);
 let SET = Object.assign({googleKey:'', wasser:null, wasserDatum:'', layer:'esri', label:true}, store.get('settings', {}));
@@ -1401,6 +1414,7 @@ function viewSpot(){
       <dt>Recht</dt><dd>${s.land==='DE'?LAW[state.fish].txt:'NL: max. 2 Ruten. Schonzeiten und VISpas-Regeln noch nicht hinterlegt.'}</dd>
       ${s.notiz?`<dt>Notiz</dt><dd>${esc(s.notiz)}</dd>`:''}
       <dt>Ausflüge</dt><dd>${myLog.length} (${myLog.filter(l=>!l.zero).length} mit Fang)</dd></dl>
+      ${lageNote(s)}
       ${s.geprueft?'':`<p class="note" style="margin-top:12px"><b>Noch nicht geprüft:</b> Lage, Strukturen und Uferzugang sind Startwerte. Prüf sie im Luftbild und vor Ort.</p>`}
       ${s.modell && (window.MODELLE||{})[s.modell] ? `<button class="btn" style="margin-top:12px;width:100%" onclick="openModell('${s.id}')">3D-Tiefenmodell öffnen</button>
         <p class="small muted" style="margin-top:6px">Öffnet mit ${SEASONN[x.jz]}, ${fishName(state.fish)} und dem Wind von ${fmtT(x.m)} Uhr (${x.dir}, ${(x.kmh/3.6).toFixed(1).replace('.',',')} m/s). Tiefen sind echte Kartenwerte, Zonen und Plätze sind daraus berechnet.</p>` : ''}
@@ -1489,6 +1503,7 @@ function collectEdit(){
 function saveSpot(ev){
   ev.preventDefault(); collectEdit();
   const s = Object.assign({}, editDraft); const isNew = s._new; delete s._new;
+  { const prev = SPOTS.find(x => x.id===s.id); if(isNew || !prev || prev.lat!==s.lat || prev.lon!==s.lon){ s.lage = 'selbst'; s.lageQuelle = ''; } }
   if(isNew) SPOTS.push(s); else SPOTS[SPOTS.findIndex(x => x.id===s.id)] = s;
   saveSpots(); editDraft = null; state.spot = s.id; markersDirty = true;
   location.hash = 'spot-'+s.id; refresh(true);
@@ -1716,11 +1731,17 @@ function newSpotAt(ll){
     <div style="min-width:0"><div style="font-weight:600">Neuer Spot hier?</div><div class="small muted num">${ll.lat.toFixed(5)}, ${ll.lng.toFixed(5)}</div></div>
     <button class="btn" onclick="newSpot(${ll.lat.toFixed(5)},${ll.lng.toFixed(5)})">Anlegen</button></div>`;
 }
+function lageNote(s){
+  if(s.lage==='unsicher') return `<p class="note warn" style="margin-top:12px"><b>Lage unsicher:</b> ${esc(s.lageQuelle||'')}. Setz den Punkt unter „Bearbeiten → Lage auf der Karte setzen“ an deine Stelle.</p>`;
+  if(s.lage==='geprueft') return `<p class="small muted" style="margin-top:12px">Lage geprüft: ${esc(s.lageQuelle||'')}</p>`;
+  if(s.lage==='selbst') return `<p class="small muted" style="margin-top:12px">Lage von dir gesetzt.</p>`;
+  return '';
+}
 function drawMarkers(){
   if(!map) return; const L = window.L; markerLayer.clearLayers();
   SPOTS.forEach(s => {
     const e = WX ? evaluate(s, state.fish) : null; const v = e && !e.sz ? e.score : null; const sel = s.id===state.mapSel;
-    const icon = L.divIcon({className:'', html:`<div class="mk-score ${sel?'sel':''}" style="background:${e&&e.sz?'#7d8a85':color(v)}">${e&&e.sz?'S':v??'·'}</div>`, iconSize:sel?[38,38]:[30,30], iconAnchor:sel?[19,19]:[15,15]});
+    const icon = L.divIcon({className:'', html:`<div class="mk-score ${sel?'sel':''} ${s.lage==='unsicher'?'unsicher':''}" style="background:${e&&e.sz?'#7d8a85':color(v)}">${e&&e.sz?'S':v??'·'}</div>`, iconSize:sel?[38,38]:[30,30], iconAnchor:sel?[19,19]:[15,15]});
     const m = L.marker([s.lat, s.lon], {icon, title:s.n, keyboard:true}).addTo(markerLayer);
     if(SET.label) m.bindTooltip(esc(s.n), {permanent:true, direction:'bottom', offset:[0,14], className:'mk-label'});
     m.on('click', ev => { L.DomEvent.stopPropagation(ev); state.mapSel = s.id; drawMarkers(); renderPeek(); });
