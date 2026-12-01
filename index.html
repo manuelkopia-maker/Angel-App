@@ -947,6 +947,7 @@ let SPOTS = store.get('spots', null) || JSON.parse(JSON.stringify(DEFAULT_SPOTS)
 const saveSpots = () => store.set('spots', SPOTS);
 // Neue Startspots einmalig ergänzen, wenn schon eigene Spots gespeichert sind
 if(!store.get('mig-hilgelo', false)){ if(!SPOTS.some(s => s.id==='hilgelo')) SPOTS.push(JSON.parse(JSON.stringify(DEFAULT_SPOTS.find(s => s.id==='hilgelo')))); store.set('mig-hilgelo', true); saveSpots(); }
+if(!store.get('mig-slingeplas', false)){ if(!SPOTS.some(s => s.id==='slingeplas')) SPOTS.push(JSON.parse(JSON.stringify(DEFAULT_SPOTS.find(s => s.id==='slingeplas')))); store.set('mig-slingeplas', true); saveSpots(); }
 
 // Korrigierte Lagen (2026-11-29) in gespeicherte Startspots übernehmen, wenn sie nicht selbst verschoben wurden
 const OLD_LAGE = {nederrijn:[51.9745,5.9035],rhederlaag:[51.996,6.033],berkel:[52.114,6.513],hambroek:[52.127,6.56],proebsting:[51.853,6.93],gemen:[51.868,6.862],burlo:[51.928,6.735],bocholteraa:[51.84,6.63],hilgelo:[51.9925,6.718],borkeneraa:[51.838,6.83]};
