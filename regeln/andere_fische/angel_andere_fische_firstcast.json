@@ -1,0 +1,2723 @@
+{
+ "meta": {
+  "titel": "Wissenssammlung andere Fischarten: First Cast TV",
+  "erstellt": "2026-12-01",
+  "zweck": "Auf Manuels Wunsch getrennt von den Zielfisch-Regeln. Fließt nicht in die Spot-Bewertung ein.",
+  "quelle_kanaele": [
+   "First Cast TV"
+  ],
+  "fischarten": [
+   "aal",
+   "aesche",
+   "dorsch",
+   "forelle",
+   "gt",
+   "heilbutt",
+   "hornhecht",
+   "meerforelle",
+   "plattfisch",
+   "pollack",
+   "quappe",
+   "rapfen",
+   "schwarzbarsch",
+   "smallmouth bass",
+   "wels",
+   "wolfsbarsch"
+  ],
+  "hinweis": "Überwiegend Ausland/Meer (Norwegen, Schweden, Portugal, Spanien, Mosambik); Übertragbarkeit auf NL meist eingeschränkt oder nein."
+ },
+ "regeln": [
+  {
+   "id": "AF15",
+   "kategorie": "andere_fischart",
+   "titel": "Heilbutt-Bisse kamen bei steigendem Wasser, die Stelle war am besten nahe der Stillwasserphase;",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Gezeiten, Wind"
+   },
+   "aussage": "Heilbutt-Bisse kamen bei steigendem Wasser, die Stelle war am besten nahe der Stillwasserphase; bei zunehmendem Wind wurde das Kajakangeln gefährlich und wurde abgebrochen, Windschutz hinter Inselgruppen gesucht.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "AJKPGfeW5pE",
+     "titel": "10 Days of WILD Camping in Norway and Sweden. UPNorth 3.0 - The Movie",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=AJKPGfeW5pE"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Nordnorwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF16",
+   "kategorie": "andere_fischart",
+   "titel": "Der Sprecher fing Heilbutt wiederholt auf einen schwarzen Gummifisch-Typ ('VNM'), der als…",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Heilbutt vom Kajak"
+   },
+   "aussage": "Der Sprecher fing Heilbutt wiederholt auf einen schwarzen Gummifisch-Typ ('VNM'), der als Tipp empfohlen wurde.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "AJKPGfeW5pE",
+     "titel": "10 Days of WILD Camping in Norway and Sweden. UPNorth 3.0 - The Movie",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=AJKPGfeW5pE"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Nordnorwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF17",
+   "kategorie": "andere_fischart",
+   "titel": "Rapfen rauben morgens hart an der Oberfläche, bissen aber trotz vieler Köder nicht;",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Rapfen jagen morgens an der Oberfläche"
+   },
+   "aussage": "Rapfen rauben morgens hart an der Oberfläche, bissen aber trotz vieler Köder nicht; der Sprecher vermutet, dass sie winzige Beutefische fressen und sehr kleine Köder (Mini-Twitchbait, Mini-Popper) der Schlüssel sind.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "fPwJcBCCFHU",
+     "titel": "200 hours NON-STOP on the boat – extreme fishing adventure!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=fPwJcBCCFHU"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Rhein bei Worms; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF18",
+   "kategorie": "andere_fischart",
+   "titel": "Rapfen und Barsche raubten morgens sichtbar an der Oberfläche an der Uferkante mit…",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "morgens an der Kante"
+   },
+   "aussage": "Rapfen und Barsche raubten morgens sichtbar an der Oberfläche an der Uferkante mit Rückströmung; Köder gezielt dorthin werfen, wo es kracht.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "dw2i-P-K8Qw",
+     "titel": "24 HOURS on the boat: How many fish can we catch?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=dw2i-P-K8Qw"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Holland; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF19",
+   "kategorie": "andere_fischart",
+   "titel": "Forellen wurden erst nach langem Suchen an steinigen Abbruchkanten nahe tiefem Wasser an…",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "see_natuerlich",
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Wetterfenster abends"
+   },
+   "aussage": "Forellen wurden erst nach langem Suchen an steinigen Abbruchkanten nahe tiefem Wasser an Inseln gefangen; abends gab es plötzlich eine Serie von sieben Forellen auf einen Blinker/Spinner (10 g, Weiß/Lila); Fische an Orten mit vielen Anglern waren schwieriger.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "ySRRY0YXbrE",
+     "titel": "4 Tage durch die Wildnis für DIESEN FISCH! UPNORTH-Tour (3)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=ySRRY0YXbrE"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Schweden; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF20",
+   "kategorie": "andere_fischart",
+   "titel": "Rapfen bissen vor allem, wenn die Sonne herauskam;",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Sonne und Licht"
+   },
+   "aussage": "Rapfen bissen vor allem, wenn die Sonne herauskam; bei Bewölkung kam nach wenigen Bissen nichts mehr ('Sonnenanbeter').",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "8CtPf9O_5EM",
+     "titel": "48 Hours on the Boat: How Many Species Can We Catch?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=8CtPf9O_5EM"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Rhein; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF21",
+   "kategorie": "andere_fischart",
+   "titel": "Kleine Metalljigs (ca",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Strömung, Buhnen"
+   },
+   "aussage": "Kleine Metalljigs (ca. 10-g-Rute, 45-mm-Metall) eingeleiert brachten Rapfen und einen 75-cm-Hecht in starker Strömung; beim Rapfenangeln die Bremse nicht zudrehen, weil die Fische mit hohem Tempo einschlagen und dünne Schnüre reißen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "8CtPf9O_5EM",
+     "titel": "48 Hours on the Boat: How Many Species Can We Catch?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=8CtPf9O_5EM"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Rhein; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF22",
+   "kategorie": "andere_fischart",
+   "titel": "Rund eine Stunde vor und nach Hochwasser (Stillstand) galt als tot;",
+   "fischarten": [
+    "wolfsbarsch"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Tide, Sonnenuntergang"
+   },
+   "aussage": "Rund eine Stunde vor und nach Hochwasser (Stillstand) galt als tot; der große Wolfsbarsch (75 cm) biss kurz vor Sonnenuntergang auf weißen Gummi an einer Stelle hinter dem Wellenbereich nach einem Spotwechsel.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "43YsEDqTV_k",
+     "titel": "48 hours at the limit on Europe's most dangerous coast… we underestimated it!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=43YsEDqTV_k"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Portugal Westküste; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF23",
+   "kategorie": "andere_fischart",
+   "titel": "Smallmouth Bass standen mitten in der schnellen Strömung, vermutlich hinter großen…",
+   "fischarten": [
+    "smallmouth bass"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "flacher schneller Fluss, Steine, Strömung"
+   },
+   "aussage": "Smallmouth Bass standen mitten in der schnellen Strömung, vermutlich hinter großen Felsbrocken am Grund; Bisse und Verluste kamen an Strömungsübergängen und an einem Zufluss, mit kleinem Chatterbait, Spinnerbait und Swimbait.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "sbCU3C7u4XE",
+     "titel": "60 Kilometers of Wilderness. No Turning Back.",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=sbCU3C7u4XE"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: USA; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF24",
+   "kategorie": "andere_fischart",
+   "titel": "Ein dicker Catfish (Wels) biss abends beim Schleppen/Werfen mit Swimbait im Fluss und…",
+   "fischarten": [
+    "wels"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Abend, Dämmerung, Strömung"
+   },
+   "aussage": "Ein dicker Catfish (Wels) biss abends beim Schleppen/Werfen mit Swimbait im Fluss und lieferte einen sehr harten Drill, bei dem er Schnur nahm und die Bremse beanspruchte.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "sbCU3C7u4XE",
+     "titel": "60 Kilometers of Wilderness. No Turning Back.",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=sbCU3C7u4XE"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: USA; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF25",
+   "kategorie": "andere_fischart",
+   "titel": "Wels 132 cm biss in NL auf Deep-Runner-Crankbait (75er, Drillinge);",
+   "fischarten": [
+    "wels"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Sommer, warmes Wasser"
+   },
+   "aussage": "Wels 132 cm biss in NL auf Deep-Runner-Crankbait (75er, Drillinge); starkes Fluorocarbon-/Stroft-Vorfach (14 kg) und 12-kg-Hauptschnur hielten. Warmes Wasser macht auch kleinere Welse sehr kräftig.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "tmf-c_XppNY",
+     "titel": "700 km – almost done… then THIS beast!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=tmf-c_XppNY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Rhein/Niederlande; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF26",
+   "kategorie": "andere_fischart",
+   "titel": "Beste Heilbutt-Stelle war eine Felskante mit Tiefe direkt vor dem Ufer;",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Ufer, Küstenfels"
+   },
+   "aussage": "Beste Heilbutt-Stelle war eine Felskante mit Tiefe direkt vor dem Ufer; Biss kam beim ersten Wurf 50 cm vor dem Felsen. Spotwahl wurde als wichtigster Faktor gesehen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "3GLKIJcXRy4",
+     "titel": "72H on a Deserted Island: Can We Catch the MONSTER?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=3GLKIJcXRy4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF27",
+   "kategorie": "andere_fischart",
+   "titel": "Große Gummis an schweren Jigköpfen lockten vom Ufer Dorsch und Köhler nahe der Küste;",
+   "fischarten": [
+    "dorsch"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Ufer"
+   },
+   "aussage": "Große Gummis an schweren Jigköpfen lockten vom Ufer Dorsch und Köhler nahe der Küste; lange Rute (2,90 m) half beim Werfen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "3GLKIJcXRy4",
+     "titel": "72H on a Deserted Island: Can We Catch the MONSTER?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=3GLKIJcXRy4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF28",
+   "kategorie": "andere_fischart",
+   "titel": "Bei starkem Wind ist Köder-/Bisserkennung schwierig;",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "starker Wind"
+   },
+   "aussage": "Bei starkem Wind ist Köder-/Bisserkennung schwierig; windgeschützte Seiten hinter Inseln wurden gewählt, bei Sturm Abbruch.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "3GLKIJcXRy4",
+     "titel": "72H on a Deserted Island: Can We Catch the MONSTER?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=3GLKIJcXRy4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF29",
+   "kategorie": "andere_fischart",
+   "titel": "Volksregel: Wenn der Raps blüht, kommt der Hornhecht an die Küste;",
+   "fischarten": [
+    "hornhecht"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Rapsblüte"
+   },
+   "aussage": "Volksregel: Wenn der Raps blüht, kommt der Hornhecht an die Küste; er jagt oberflächennah und wird mit schnell eingekurbelten Ködern gefangen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "arm17DPGM6U",
+     "titel": "Absolut mayhem in crystal clear water. Seatrout and garfish",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=arm17DPGM6U"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostsee Rostock; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF30",
+   "kategorie": "andere_fischart",
+   "titel": "Meerforellen springen und fressen vor allem abends zur Dämmerung (ca",
+   "fischarten": [
+    "meerforelle"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "leicht trübes Wasser, wenig Wind"
+   },
+   "aussage": "Meerforellen springen und fressen vor allem abends zur Dämmerung (ca. 19-21 Uhr); tagsüber kaum Bisse trotz guter Bedingungen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "arm17DPGM6U",
+     "titel": "Absolut mayhem in crystal clear water. Seatrout and garfish",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=arm17DPGM6U"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostsee Rostock; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF31",
+   "kategorie": "andere_fischart",
+   "titel": "Kleine Springerfliege 20-25 cm vor dem Jig erzeugt Futterneid;",
+   "fischarten": [
+    "meerforelle"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Meerforelle"
+   },
+   "aussage": "Kleine Springerfliege 20-25 cm vor dem Jig erzeugt Futterneid; kleine Haken und Stopper reduzieren Fehlbisse.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "arm17DPGM6U",
+     "titel": "Absolut mayhem in crystal clear water. Seatrout and garfish",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=arm17DPGM6U"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostsee Rostock; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF32",
+   "kategorie": "andere_fischart",
+   "titel": "Bei eingeschlossenen Futterfischschwärmen ignorieren Räuber oft Popper;",
+   "fischarten": [
+    "gt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Futterfische eingeschlossen"
+   },
+   "aussage": "Bei eingeschlossenen Futterfischschwärmen ignorieren Räuber oft Popper; dann wird auf Tiefe/Jigs gewechselt.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "W9vqSopT3PQ",
+     "titel": "Angler's dream comes true: PERSONAL BEST off Africa!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=W9vqSopT3PQ"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Mosambik; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF33",
+   "kategorie": "andere_fischart",
+   "titel": "Ein Spot mit Strömung, ruhigen Bereichen, Steinen und Hindernissen gilt als perfekt für…",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Fluss"
+   },
+   "aussage": "Ein Spot mit Strömung, ruhigen Bereichen, Steinen und Hindernissen gilt als perfekt für Forellen; ruhigere Zonen neben der Strömung werden bevorzugt.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "pEPTCpL3A8g",
+     "titel": "Are there big TROUT swimming in this SWEDISH river?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=pEPTCpL3A8g"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Schweden; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF34",
+   "kategorie": "andere_fischart",
+   "titel": "Auch bei Einbruch der Dunkelheit steigen die Forellen noch;",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Dämmerung"
+   },
+   "aussage": "Auch bei Einbruch der Dunkelheit steigen die Forellen noch; Nachläufer bis vor die Füße.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "pEPTCpL3A8g",
+     "titel": "Are there big TROUT swimming in this SWEDISH river?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=pEPTCpL3A8g"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Schweden; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF35",
+   "kategorie": "andere_fischart",
+   "titel": "Aal (ca",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "hafen_stadt"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Nacht, Ansitz"
+   },
+   "aussage": "Aal (ca. 60 cm) biss nachts in der Spree auf Tauwurm, vorsichtig und langsam eingeholt; ein weiterer dicker Aal kam in derselben Nacht.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "LZ_7TOPHPbs",
+     "titel": "CITY or NATURE – where does the BIGGER CATCH lurk?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=LZ_7TOPHPbs"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Berlin Spree; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF36",
+   "kategorie": "andere_fischart",
+   "titel": "Vom Ufer in Norwegen scheiterte die Heilbutt-Mission an steiler Küste, Kraut und Hängern:…",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Ufer, Steilküste"
+   },
+   "aussage": "Vom Ufer in Norwegen scheiterte die Heilbutt-Mission an steiler Küste, Kraut und Hängern: tiefes Wasser muss in Wurfweite erreichbar und begehbar sein. Erst mit Boot gab es Fische (Seelachs bis 115 cm auf 7-Zoll-Gummi, ein Heilbutt kurz vor Schluss).",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "V6S5HTx-itc",
+     "titel": "8 Tage ausgesetzt in der Wildnis! DER FILM",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=V6S5HTx-itc"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen Lofoten; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF37",
+   "kategorie": "andere_fischart",
+   "titel": "Köderfisch (toter Seelachs) auf Grund bei auflaufendem Wasser wurde als Joker für Heilbutt…",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "auflaufendes Wasser"
+   },
+   "aussage": "Köderfisch (toter Seelachs) auf Grund bei auflaufendem Wasser wurde als Joker für Heilbutt vom Ufer geplant; der Guide sah die Tide-Zeit als ungünstig.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "V6S5HTx-itc",
+     "titel": "8 Tage ausgesetzt in der Wildnis! DER FILM",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=V6S5HTx-itc"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen Lofoten; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF38",
+   "kategorie": "andere_fischart",
+   "titel": "Bei Dauerregen, Kälte und dunklem Himmel bissen Forelle und Äsche deutlich schlechter als…",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Dauerregen, kalt, dunkel"
+   },
+   "aussage": "Bei Dauerregen, Kälte und dunklem Himmel bissen Forelle und Äsche deutlich schlechter als am sonnigeren Vortag (Äsche 45 cm erst nach Stunden); ein Hecht griff eine bereits gehakte Forelle quer.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "V6S5HTx-itc",
+     "titel": "8 Tage ausgesetzt in der Wildnis! DER FILM",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=V6S5HTx-itc"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Schweden Lappland; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF39",
+   "kategorie": "andere_fischart",
+   "titel": "Am Mündungspool am Anfang gab es innerhalb von zwei Würfen zwei Äschen/Forellen, Fische im…",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Flussmündung, Pool"
+   },
+   "aussage": "Am Mündungspool am Anfang gab es innerhalb von zwei Würfen zwei Äschen/Forellen, Fische im Strom und an Stromschnellen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "V6S5HTx-itc",
+     "titel": "8 Tage ausgesetzt in der Wildnis! DER FILM",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=V6S5HTx-itc"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Schweden Lappland; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF40",
+   "kategorie": "andere_fischart",
+   "titel": "Steile Felswand vor den Fuessen als erster Spot: dort kam Pollack schnell;",
+   "fischarten": [
+    "pollack"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Steilwand, Fjord, frueh in der Saison"
+   },
+   "aussage": "Steile Felswand vor den Fuessen als erster Spot: dort kam Pollack schnell; ein paar Wuerfe parallel zur Kante mit Gummi (20 g Kopf). Spaeter 3 Fische am ersten Platz, zwei andere Plaetze schwaecher; Hochwasser/Zufluss ist laut Sprecher die beste Stunde (eine Stunde davor und danach).",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "_3q7LTU9aoM",
+     "titel": "FAT fish from the shore! Finesse fishing in Norway",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=_3q7LTU9aoM"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen, Romsdalsfjord; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF41",
+   "kategorie": "andere_fischart",
+   "titel": "Texas-Rig mit Craw in Wasserpflanzen: Fische biss in der 3.-4",
+   "fischarten": [
+    "pollack"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Krautzonen, Texas-Rig"
+   },
+   "aussage": "Texas-Rig mit Craw in Wasserpflanzen: Fische biss in der 3.-4. Wurf, Rig durch Kraut schleifen; scharfe Steinkanten machten viele Abrisse. Dropshot am Ufer und Wurfweite begrenzen den effektiven Bereich.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "_3q7LTU9aoM",
+     "titel": "FAT fish from the shore! Finesse fishing in Norway",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=_3q7LTU9aoM"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF42",
+   "kategorie": "andere_fischart",
+   "titel": "Auf einen 4-cm-Metalljig (2-7 g) biss am ersten Spot ein Rapfen von 66 cm (eigentlich…",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": [
+    "fluss_gross",
+    "see_natuerlich"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Sonnig, Fruehjahr"
+   },
+   "aussage": "Auf einen 4-cm-Metalljig (2-7 g) biss am ersten Spot ein Rapfen von 66 cm (eigentlich Barsch geplant). Wie bei der frueheren Rivertour mit diesem Koeder viel gefangen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "Vvs1EBm8WDg",
+     "titel": "EVERY fish = bigger bait... until it gets out of hand",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=Vvs1EBm8WDg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF43",
+   "kategorie": "andere_fischart",
+   "titel": "Rapfen nie in die Kiemen greifen, weil das einreisst und fuer den Fisch schlecht ist",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": [
+    "sonstige"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Rapfen landen"
+   },
+   "aussage": "Rapfen nie in die Kiemen greifen, weil das einreisst und fuer den Fisch schlecht ist.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "Vvs1EBm8WDg",
+     "titel": "EVERY fish = bigger bait... until it gets out of hand",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=Vvs1EBm8WDg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF44",
+   "kategorie": "andere_fischart",
+   "titel": "Bei Topwater das Fluorocarbon-Vorfach mit etwas Fett (Lippenstift) einfetten, damit es…",
+   "fischarten": [
+    "wolfsbarsch"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Fluorocarbon-Vorfach, Topwater"
+   },
+   "aussage": "Bei Topwater das Fluorocarbon-Vorfach mit etwas Fett (Lippenstift) einfetten, damit es nicht absinkt; Topwater an Steinschuettung brachte einen Wolfsbarsch.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "2CApU4d-y2Y",
+     "titel": "Finale at Europe's MOST DANGEROUS spot - can we even catch anything here?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=2CApU4d-y2Y"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Nordsee NL; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF45",
+   "kategorie": "andere_fischart",
+   "titel": "Untermassige Wolfsbarsche (Mindestmass 42 cm) wurden zuruckgesetzt",
+   "fischarten": [
+    "wolfsbarsch"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Untermass"
+   },
+   "aussage": "Untermassige Wolfsbarsche (Mindestmass 42 cm) wurden zuruckgesetzt.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "2CApU4d-y2Y",
+     "titel": "Finale at Europe's MOST DANGEROUS spot - can we even catch anything here?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=2CApU4d-y2Y"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Nordsee NL; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF46",
+   "kategorie": "andere_fischart",
+   "titel": "Auf Dorsch (bis 75 cm) funktionierten helle/weisse Gummifische in 10-15 m Tiefe in der…",
+   "fischarten": [
+    "dorsch"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Januar, Gezeit, Tiefe 10-15 m"
+   },
+   "aussage": "Auf Dorsch (bis 75 cm) funktionierten helle/weisse Gummifische in 10-15 m Tiefe in der guten Tide; die kleinen und flacheren Fische waren schlanker, tiefer stehende rote Dorsche groesser.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "aFf90cQ3hDY",
+     "titel": "Fishing with MONTEZ... then our boat breaks down in the middle of the sea",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=aFf90cQ3hDY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen, Meer; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF47",
+   "kategorie": "andere_fischart",
+   "titel": "Heilbutt stand an sandigen, flach abfallenden Kanten eines Unterwasserberges (30 auf 10 m)…",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Inselgruppe, Rinnen"
+   },
+   "aussage": "Heilbutt stand an sandigen, flach abfallenden Kanten eines Unterwasserberges (30 auf 10 m) in Rinnen zwischen Inseln; Spot per Tiefenkarte gefunden.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "UhvRy9XeZjs",
+     "titel": "Halibuts in SIGHT - Heilbutt vom Kajak (UpNorth 3.0 Teil 2)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=UhvRy9XeZjs"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF48",
+   "kategorie": "andere_fischart",
+   "titel": "Heilbutt nimmt Koeder zuerst ins Maul und beisst erst spaeter zu;",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Bissverhalten"
+   },
+   "aussage": "Heilbutt nimmt Koeder zuerst ins Maul und beisst erst spaeter zu; nicht zu frueh anschlagen, sonst Fehlbisse; schwarzer 20-cm-Gummifisch am schweren Jig.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "UhvRy9XeZjs",
+     "titel": "Halibuts in SIGHT - Heilbutt vom Kajak (UpNorth 3.0 Teil 2)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=UhvRy9XeZjs"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF49",
+   "kategorie": "andere_fischart",
+   "titel": "Bei zunehmendem Wind wurde das Kajakfischen riskant;",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "starker Wind"
+   },
+   "aussage": "Bei zunehmendem Wind wurde das Kajakfischen riskant; geschuetzte Seite hinter Inseln suchen oder abbrechen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "UhvRy9XeZjs",
+     "titel": "Halibuts in SIGHT - Heilbutt vom Kajak (UpNorth 3.0 Teil 2)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=UhvRy9XeZjs"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF50",
+   "kategorie": "andere_fischart",
+   "titel": "Heilbutt: Koeder auf Grund sinken lassen, langsam einkurbeln;",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Heilbutt vom Kajak"
+   },
+   "aussage": "Heilbutt: Koeder auf Grund sinken lassen, langsam einkurbeln; nicht anschlagen beim ersten Gewichtsgefuehl, erst wenn es immer schwerer wird, dann hart. Stillwasser bei Gezeitenwechsel nicht befischen, beste Phase davor/danach.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "QA05nTGBxqI",
+     "titel": "Here swim 200 KG monsters - Road Trip to Norway (UpNorth 3.0 Teil 6)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=QA05nTGBxqI"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF51",
+   "kategorie": "andere_fischart",
+   "titel": "Am Saltstraum fingen rote Dorsche (60-75 cm) auf Craw am Rand der…",
+   "fischarten": [
+    "dorsch"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Gezeitenstrom, Rueckstroemung"
+   },
+   "aussage": "Am Saltstraum fingen rote Dorsche (60-75 cm) auf Craw am Rand der Rueckstroemung/Stroemungskante, nachdem Kunstkoeder ohne Erfolg waren; Fuehrung wie beim Zander.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "ZTWWOMwu_OY",
+     "titel": "Hunting Deep-Sea Giants from the Shore (UpNorth 2.0 Teil 4)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=ZTWWOMwu_OY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF52",
+   "kategorie": "andere_fischart",
+   "titel": "In Skandinavien war es spaeter im Jahr schwieriger, weil die Wassertemperaturen hoeher…",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Spaeter im Jahr"
+   },
+   "aussage": "In Skandinavien war es spaeter im Jahr schwieriger, weil die Wassertemperaturen hoeher waren (Forelle/Saibling); Aesche stieg an Oberflaechenringen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "8fIKNwO6GBU",
+     "titel": "Monster-Fische, Pleiten, Pech und Pannen: unser Angeljahr 2022",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=8fIKNwO6GBU"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Schweden/Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF53",
+   "kategorie": "andere_fischart",
+   "titel": "Wenn viel Algen am Boden liegen, faengt der Kunstkoeder nur Algen;",
+   "fischarten": [
+    "plattfisch"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Algen am Grund"
+   },
+   "aussage": "Wenn viel Algen am Boden liegen, faengt der Kunstkoeder nur Algen; der Wurmkoeder kann einfach liegen bleiben und fing deutlich mehr Plattfisch.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "HpLfbOBCO58",
+     "titel": "Natural baits vs. artificial baits! Fishing for seatrout and flatfish in Germany",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=HpLfbOBCO58"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostsee; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF54",
+   "kategorie": "andere_fischart",
+   "titel": "Meerforellen jagten aktiv;",
+   "fischarten": [
+    "meerforelle"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Aktive Fische an der Oberflaeche, Wechsel am Nachmittag"
+   },
+   "aussage": "Meerforellen jagten aktiv; auf einen grossen Wobbler (MD MX) kamen in vier Wuerfen zwei Meerforellen, eine 55-60 cm; Hunger nach inaktivem Vortag vermutet.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "HpLfbOBCO58",
+     "titel": "Natural baits vs. artificial baits! Fishing for seatrout and flatfish in Germany",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=HpLfbOBCO58"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostsee Daenemark/Deutschland; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF55",
+   "kategorie": "andere_fischart",
+   "titel": "Am letzten Spot kam der Rapfen (71 cm) beim ersten Wurf;",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Ploetzlich mehr Stroemung aus Turbine/Wehr"
+   },
+   "aussage": "Am letzten Spot kam der Rapfen (71 cm) beim ersten Wurf; kurz danach stieg die Stroemung, weil Wasser abgelassen wurde; Guide sagt, deshalb war der Rapfen da.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "6-7NE1LBI64",
+     "titel": "No one has fished here since 1991 – until we came",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=6-7NE1LBI64"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Berlin/Brandenburg; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF56",
+   "kategorie": "andere_fischart",
+   "titel": "Meerforellen kommen in die Muendung, um Nahrung (Sandaale, Flohkrebse) zu fangen;",
+   "fischarten": [
+    "meerforelle"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Flussmuendung, Brackwasser"
+   },
+   "aussage": "Meerforellen kommen in die Muendung, um Nahrung (Sandaale, Flohkrebse) zu fangen; Brackwasser ist je nach Wind und Stroemung salzig oder suess; Wassertiefe 1,5-3 m, Plateau nahe 7 m; Biss beim Spinnstopp.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "uel2_uX_rLY",
+     "titel": "No one will believe us: Caught a monster fish in the city. Catch & Cook",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=uel2_uX_rLY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostsee; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF57",
+   "kategorie": "andere_fischart",
+   "titel": "Nach Einbruch der Dunkelheit wurde mit Wurm am Grund ein Aal gefangen",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "hafen_stadt"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Dunkelheit, Wurm"
+   },
+   "aussage": "Nach Einbruch der Dunkelheit wurde mit Wurm am Grund ein Aal gefangen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "oGtjpNj4kBI",
+     "titel": "Perch from a houseboat in the city + Catch & Cook",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=oGtjpNj4kBI"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Spree Berlin; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF58",
+   "kategorie": "andere_fischart",
+   "titel": "Bei den Aufraeumaktionen in der Spree kommen im Winter oefter Aale und Grundeln aus dem Muell;",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "hafen_stadt"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Winter"
+   },
+   "aussage": "Bei den Aufraeumaktionen in der Spree kommen im Winter oefter Aale und Grundeln aus dem Muell; ein Aal pro Jahr zwei bis drei, im Sommer vermutlich aktiver unterwegs.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "MONyt4QoxfI",
+     "titel": "SCHOCKIERENDER Fund! Was wirklich in der Spree schwimmt",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=MONyt4QoxfI"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Spree Berlin; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF59",
+   "kategorie": "andere_fischart",
+   "titel": "Vom Ufer am Fjord fingen sie Pollack und Dorsch an steil abfallenden Felskanten;",
+   "fischarten": [
+    "pollack"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Ufer, Strömung, Tide"
+   },
+   "aussage": "Vom Ufer am Fjord fingen sie Pollack und Dorsch an steil abfallenden Felskanten; die Fische standen in der Strömung. Laut Gezeitenkalender war die Zeit mit Stillstand die schlechteste, trotzdem gab es Pollack. Beim Wechsel an einen Spot mit mehr Strömung wurden die Bisse kraeftiger.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "lXg-txY5tdk",
+     "titel": "Shore fishing for cod & pollack in NORWAY - UpNorth Tour (5)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=lXg-txY5tdk"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen Fjord; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF60",
+   "kategorie": "andere_fischart",
+   "titel": "Gefangen wurden Pollack auf 3,5-Zoll-Shad (Predator 10,01), Crank, Texas-Rig in Rot (mit…",
+   "fischarten": [
+    "pollack"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Ufer, helle Naechte"
+   },
+   "aussage": "Gefangen wurden Pollack auf 3,5-Zoll-Shad (Predator 10,01), Crank, Texas-Rig in Rot (mit rotem Koeder) und einen grossen Mad Max in Pollackfarbe; ein Dorsch von etwa einem Meter fiel auf einen Gummi an einer Stelle mit Gras/Tang. Bei tiefstehender Sonne (Mitternachtssonne) bis 23 Uhr aktiv.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "lXg-txY5tdk",
+     "titel": "Shore fishing for cod & pollack in NORWAY - UpNorth Tour (5)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=lXg-txY5tdk"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen Fjord; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF61",
+   "kategorie": "andere_fischart",
+   "titel": "Koederfisch an Circle Hook (12/0), ca",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Koederfisch"
+   },
+   "aussage": "Koederfisch an Circle Hook (12/0), ca. 450 g, einzelner Haken, kein Anhieb; Koeder nicht direkt am Grund, sondern knapp darueber, weil Heilbutt nach oben schaut; im Drill staendig Druck, mit Kopf pumpen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "FAXQyTxPKRw",
+     "titel": "THE STRONGEST fish he's ever had on his line! UpNorth 2.0 (3)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=FAXQyTxPKRw"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Lofoten, Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF62",
+   "kategorie": "andere_fischart",
+   "titel": "Abends in der Dunkelheit, 7 Grad Wasser, bissen grosse Pollacks auf Koederfisch;",
+   "fischarten": [
+    "pollack"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Abend, Wind"
+   },
+   "aussage": "Abends in der Dunkelheit, 7 Grad Wasser, bissen grosse Pollacks auf Koederfisch; Katch&Cook mit 5-Zoll-Gummi, kleinere Pollack zum Essen an Spot.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "FAXQyTxPKRw",
+     "titel": "THE STRONGEST fish he's ever had on his line! UpNorth 2.0 (3)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=FAXQyTxPKRw"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Lofoten, Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF63",
+   "kategorie": "andere_fischart",
+   "titel": "Kleine Fluesse mit viel Sauerstoff, Pools und kleinen Wasserfaellen halten Forellen und…",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "kleiner Fluss, Pools"
+   },
+   "aussage": "Kleine Fluesse mit viel Sauerstoff, Pools und kleinen Wasserfaellen halten Forellen und Saiblinge; mit kleinem Crank gab es sofort Bisse (Bachforellen, ein Saibling).",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "2BsxmfjVJqo",
+     "titel": "The 24-Hour Challenge: How Many Fish Species Can We Catch? UpNorth 3.0 (3)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=2BsxmfjVJqo"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Schweden; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF64",
+   "kategorie": "andere_fischart",
+   "titel": "Am Fjord vom Ufer: roter CRW/Predator an 40-g-Kopf bei starker Stroemung und Regen;",
+   "fischarten": [
+    "dorsch"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Regen, Strömung"
+   },
+   "aussage": "Am Fjord vom Ufer: roter CRW/Predator an 40-g-Kopf bei starker Stroemung und Regen; Dorsch (ca. 70 cm) und kleine Tang-Dorsche.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "2BsxmfjVJqo",
+     "titel": "The 24-Hour Challenge: How Many Fish Species Can We Catch? UpNorth 3.0 (3)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=2BsxmfjVJqo"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF65",
+   "kategorie": "andere_fischart",
+   "titel": "Rapfen jagten im Berliner Umland an der Oberflaeche;",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Oberflaeche, Daemmerung"
+   },
+   "aussage": "Rapfen jagten im Berliner Umland an der Oberflaeche; ein 10-g-Blinker (Blade Runner) bzw. Spin Jack wurde sehr schnell unter/an der Oberflaeche eingeholt, auch im Mittelwasser. Dabei die Bremse leicht offen lassen, weil Rapfen mit viel Kraft einschlagen und die Schnur reisst.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "KZEeQ5iDhu0",
+     "titel": "TOTAL ESCALATION - The BEST Asp fishing day of my life",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=KZEeQ5iDhu0"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Berlin/Havel; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF66",
+   "kategorie": "andere_fischart",
+   "titel": "Rapfen von 67 bis 73 cm wurden vom Ufer gefangen;",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Ufer, Rapfen jagen aktiv"
+   },
+   "aussage": "Rapfen von 67 bis 73 cm wurden vom Ufer gefangen; sie kaempften sofort stark und wurden teils mit Sicht auf den anziehenden Fisch gedrillt. Kein Detail zu Wetter oder Zeit.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "chaV-5XLlp4",
+     "titel": "The Fishing YouTuber DUEL | Who can FISH BETTER?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=chaV-5XLlp4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Niederlande; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF67",
+   "kategorie": "andere_fischart",
+   "titel": "Rapfen stehen auf ganz flachen Kiesbaenken, die sich bei starker Stroemung mitten in der…",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "starke Strömung, Fahrrinne"
+   },
+   "aussage": "Rapfen stehen auf ganz flachen Kiesbaenken, die sich bei starker Stroemung mitten in der Fahrrinne auftuermen; gefangen mit Metal (45) und schnell durchgezogenem Popper (macht Blasen). Spot ist stressig, Bootsfahrer kann kaum selbst angeln.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "r2zxaiO4QQc",
+     "titel": "The Rhine is going crazy - best fishing day in ages!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=r2zxaiO4QQc"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Rhein; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF68",
+   "kategorie": "andere_fischart",
+   "titel": "Abends wurden Aalruten mit Tauwurm (nur Wurm, kein Fischfetzen) auf Pose/Grund ausgelegt;",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Nacht/Abend am Ankerplatz"
+   },
+   "aussage": "Abends wurden Aalruten mit Tauwurm (nur Wurm, kein Fischfetzen) auf Pose/Grund ausgelegt; nach einiger Wartezeit biss ein ca. 65 cm Aal. Erfolg erst spaet am Abend.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "r2zxaiO4QQc",
+     "titel": "The Rhine is going crazy - best fishing day in ages!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=r2zxaiO4QQc"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Rhein; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF69",
+   "kategorie": "andere_fischart",
+   "titel": "6,5-Zoll-Gummifisch (Venom) reicht fuer Wels vom Ufer;",
+   "fischarten": [
+    "wels"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Hitze ~36 Grad, truebes Wasser, Steine"
+   },
+   "aussage": "6,5-Zoll-Gummifisch (Venom) reicht fuer Wels vom Ufer; groessere Koeder seien nicht noetig. Schwarze Farbe lief im truben Wasser, Wirkung auf Wels unsicher.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "BM-pTzmxfjY",
+     "titel": "The Ultimate RIVER MONSTER Challenge",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=BM-pTzmxfjY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Spanien; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF70",
+   "kategorie": "andere_fischart",
+   "titel": "Beim Driften ueber tiefem Wasser wurden 6,5-Zoll-Gummis ca",
+   "fischarten": [
+    "pollack"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Bootsdrift in 60 m Tiefe"
+   },
+   "aussage": "Beim Driften ueber tiefem Wasser wurden 6,5-Zoll-Gummis ca. 60 m abgelassen, dann nur wenige Kurbelumdrehungen; Pollack bis 115 cm bissen kraeftig. Fisch Koeder lange fressen lassen bis die Rute krumm ist.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "t0DevM7XUXw",
+     "titel": "There Are 8-Foot Monsters Swimming Here! Fishing in Norway. UpNorth 2.0 (2)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=t0DevM7XUXw"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF71",
+   "kategorie": "andere_fischart",
+   "titel": "Vom Ufer: Köderfischmontagen liessen sich mit Kurzruten nicht weit genug werfen und Tang…",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Ufer, Tang, Stroemung"
+   },
+   "aussage": "Vom Ufer: Köderfischmontagen liessen sich mit Kurzruten nicht weit genug werfen und Tang verursachte staendige Haenger; ohne Bisse auf Köderfisch, nur kleine Dorschartige auf Kunstkoeder.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "t0DevM7XUXw",
+     "titel": "There Are 8-Foot Monsters Swimming Here! Fishing in Norway. UpNorth 2.0 (2)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=t0DevM7XUXw"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF72",
+   "kategorie": "andere_fischart",
+   "titel": "Forellen stehen hinter Steinen im Strömungsschatten, wo es tiefer ausgespuelt ist;",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Stroemung bricht an Steinen"
+   },
+   "aussage": "Forellen stehen hinter Steinen im Strömungsschatten, wo es tiefer ausgespuelt ist; dorthin werfen, gegen die Stroemung kurz kurbeln, mit der Stroemung nicht absinken lassen sondern direkt einkurbeln.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "7aHga6PMIpw",
+     "titel": "This creek is full of fish! (+Catch&Cook)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=7aHga6PMIpw"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Oesterreich; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF73",
+   "kategorie": "andere_fischart",
+   "titel": "Aeschen und Forellen bissen auf Spinner (Blade Runner 10 g) und auf einen auf Grund…",
+   "fischarten": [
+    "aesche"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Grundnah"
+   },
+   "aussage": "Aeschen und Forellen bissen auf Spinner (Blade Runner 10 g) und auf einen auf Grund gejiggten Gummi-Raven; Aesche ging auf Grund.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "7aHga6PMIpw",
+     "titel": "This creek is full of fish! (+Catch&Cook)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=7aHga6PMIpw"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Oesterreich; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF74",
+   "kategorie": "andere_fischart",
+   "titel": "Unterhalb einer Staumauer stieg der Pegel innerhalb von Minuten um 1,5 bis 2 m, weil ein…",
+   "fischarten": [
+    "wels"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "unterhalb Staumauer, Pegel"
+   },
+   "aussage": "Unterhalb einer Staumauer stieg der Pegel innerhalb von Minuten um 1,5 bis 2 m, weil ein Schieber geoeffnet wurde, und schnitt Rueckweg ab; Warnung vor Pegelrisiko an Wehren und Schleusen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "QfzyrolrBzk",
+     "titel": "This flooded village is FULL of MONSTER fish!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=QfzyrolrBzk"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Spanien; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF75",
+   "kategorie": "andere_fischart",
+   "titel": "Heilbutt standen in einer flachen Rinne/Meerenge mit Stroemung und Sand in ca",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "flache Meerenge, Stroemung, 10-15 m, Sand"
+   },
+   "aussage": "Heilbutt standen in einer flachen Rinne/Meerenge mit Stroemung und Sand in ca. 10-15 m; Biss oft direkt unterm Boot beim Anheben. Der Autor vermutet, dass die Stroemung Futterfische durchdrueckt.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "z60CE63lViA",
+     "titel": "To the edge of Europe. For the fish of a LIFETIME.",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=z60CE63lViA"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF76",
+   "kategorie": "andere_fischart",
+   "titel": "Quappen (Aalquappe) bissen an der Oder kurz nach Sonnenuntergang (ca",
+   "fischarten": [
+    "quappe"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Dunkelheit, Wurm am Grund, Oder"
+   },
+   "aussage": "Quappen (Aalquappe) bissen an der Oder kurz nach Sonnenuntergang (ca. 15:50 Uhr) bei beginnender Dunkelheit auf Tauwurm am Grund; ein Fisch ca. 59,5 cm, harter Biss, spaeter Brasse. Theorie: Quappen wandern flussabwaerts, deshalb Ruten auf Zug zur Kante auslegen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "dF5NO-cHunA",
+     "titel": "WINTER CAMPING at an abandoned forest lake. What lives here?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=dF5NO-cHunA"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Oder (Ostdeutschland); Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF77",
+   "kategorie": "andere_fischart",
+   "titel": "Am norwegischen Fjord fingen sie nachts vom Ufer Dorsche auf einen leichten…",
+   "fischarten": [
+    "dorsch"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "nachts steigendes Wasser, Ufer"
+   },
+   "aussage": "Am norwegischen Fjord fingen sie nachts vom Ufer Dorsche auf einen leichten Naturkoeder-Gummi (7 g Kopf), langsam eingeleiert; bei steigendem Wasser wurde der Spot schwerer zu befischen (Wasser arbeitet gegen die Wurfweite).",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "6wTXniqftIQ",
+     "titel": "We FISH Our Way from a FOREST LAKE to the ATLANTIC!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=6wTXniqftIQ"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF78",
+   "kategorie": "andere_fischart",
+   "titel": "Beim Topwater-Fischen kein Fluorocarbon als Vorfach/Hauptschnur nehmen (sinkt und stoert…",
+   "fischarten": [
+    "smallmouth bass"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Topwater"
+   },
+   "aussage": "Beim Topwater-Fischen kein Fluorocarbon als Vorfach/Hauptschnur nehmen (sinkt und stoert den Lauf des Oberflaechenkoeders); wenn doch, das Vorfach anfetten.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "wy5VZ3lDQDE",
+     "titel": "We Found an SOS on a Deserted Island!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=wy5VZ3lDQDE"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: USA; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF79",
+   "kategorie": "andere_fischart",
+   "titel": "Guide: im Uebergang Sommer-Herbst fressen Smallmouths wieder deutlich mehr und mästen sich…",
+   "fischarten": [
+    "smallmouth bass"
+   ],
+   "gewaessertyp": [
+    "see_natuerlich"
+   ],
+   "jahreszeit": [
+    "herbst"
+   ],
+   "bedingung": {
+    "text": "Spaetsommer/Herbstuebergang"
+   },
+   "aussage": "Guide: im Uebergang Sommer-Herbst fressen Smallmouths wieder deutlich mehr und mästen sich fuer den Winter; im Sommer sind die Fische schlanker.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "wy5VZ3lDQDE",
+     "titel": "We Found an SOS on a Deserted Island!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=wy5VZ3lDQDE"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: USA (Guide); Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF80",
+   "kategorie": "andere_fischart",
+   "titel": "Fuer Heilbutt vom Ufer wurde Spot mit tiefem Wasser (40-50 m) in Wurfweite gesucht,…",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Felskueste"
+   },
+   "aussage": "Fuer Heilbutt vom Ufer wurde Spot mit tiefem Wasser (40-50 m) in Wurfweite gesucht, zugleich zu Fuss erreichbar; viele Inseln waren zu steil.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "89UzuKbxwCo",
+     "titel": "We have to survive 48 hours on this LONELY ISLAND! UpNorth 2.0 (1)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=89UzuKbxwCo"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Lofoten (Norwegen); Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF81",
+   "kategorie": "andere_fischart",
+   "titel": "Gewichte von 100 g und mehr sind noetig (80 g zu leicht), bei zunehmender Stroemung 175 g;",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "starke Stroemung, tiefes Wasser"
+   },
+   "aussage": "Gewichte von 100 g und mehr sind noetig (80 g zu leicht), bei zunehmender Stroemung 175 g; starkes Fluorocarbon-Vorfach (1,1 mm) und FG-Knoten gegen Abrisse.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "89UzuKbxwCo",
+     "titel": "We have to survive 48 hours on this LONELY ISLAND! UpNorth 2.0 (1)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=89UzuKbxwCo"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Lofoten (Norwegen); Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF82",
+   "kategorie": "andere_fischart",
+   "titel": "Dichter Tang bis zur Oberflaeche verursacht staendige Haenger und Koederverluste;",
+   "fischarten": [
+    "heilbutt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Tang/Kelp, geringe Stroemung"
+   },
+   "aussage": "Dichter Tang bis zur Oberflaeche verursacht staendige Haenger und Koederverluste; bei Stroemung wird er niedergedrueckt, deshalb kaum Ufer-Angler an solchen Stellen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "89UzuKbxwCo",
+     "titel": "We have to survive 48 hours on this LONELY ISLAND! UpNorth 2.0 (1)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=89UzuKbxwCo"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Lofoten (Norwegen); Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF83",
+   "kategorie": "andere_fischart",
+   "titel": "Nach extremen Unwettern waren Kleinseen kaffeebraun mit ca",
+   "fischarten": [
+    "schwarzbarsch"
+   ],
+   "gewaessertyp": [
+    "teich",
+    "see_natuerlich"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Hochwasser nach Unwettern, braunes Wasser"
+   },
+   "aussage": "Nach extremen Unwettern waren Kleinseen kaffeebraun mit ca. 2 cm Sicht und nicht befischbar; ein groesserer, klarerer Stausee brachte Bisse.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "FthVqnXvbXs",
+     "titel": "We trusted Google Maps – that was a BIG MISTAKE!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=FthVqnXvbXs"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Portugal; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF84",
+   "kategorie": "andere_fischart",
+   "titel": "Der 49-cm-Schwarzbarsch kam an einem Park-Gewaesser voller Binsen und Cover mit Skirted Jig…",
+   "fischarten": [
+    "schwarzbarsch"
+   ],
+   "gewaessertyp": [
+    "hafen_stadt",
+    "teich"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "krautiger Park-Teich mit Binsen/Cover"
+   },
+   "aussage": "Der 49-cm-Schwarzbarsch kam an einem Park-Gewaesser voller Binsen und Cover mit Skirted Jig (Nays VPR), nachdem der erste Park nur Kleinfische brachte; dunkle Farbe wird bei Truebung bevorzugt.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "X2auieAv6gY",
+     "titel": "What's Swimming in the Middle of a Major City?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=X2auieAv6gY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: New York (USA); Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF85",
+   "kategorie": "andere_fischart",
+   "titel": "Beim Kuerzen der Skirts die Reste ueber einer Tasche abschneiden, damit nichts in die Natur…",
+   "fischarten": [
+    "schwarzbarsch"
+   ],
+   "gewaessertyp": [
+    "hafen_stadt"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Gummikoeder kuerzen"
+   },
+   "aussage": "Beim Kuerzen der Skirts die Reste ueber einer Tasche abschneiden, damit nichts in die Natur gelangt; im Park galt Catch and Release.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "X2auieAv6gY",
+     "titel": "What's Swimming in the Middle of a Major City?",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=X2auieAv6gY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: New York (USA); Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF86",
+   "kategorie": "andere_fischart",
+   "titel": "Meerforelle und Pollack bissen oft direkt vor den Fuessen: kurze Wuerfe, Koeder absinken…",
+   "fischarten": [
+    "meerforelle"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Hafen und Kuestenspots"
+   },
+   "aussage": "Meerforelle und Pollack bissen oft direkt vor den Fuessen: kurze Wuerfe, Koeder absinken lassen; Meerforelle auf schnell gefuehrte Blinker/Blade.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "qfklSeYmoVg",
+     "titel": "Which FISH live in this NORWEGIAN Fjord? UPNORTH-Tour (6)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=qfklSeYmoVg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norwegen; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  }
+ ]
+}
