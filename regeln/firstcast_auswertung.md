@@ -1,17 +1,20 @@
 # First Cast TV: Auswertung (Stand 01.12.2026)
 
-Indexiert: 196 · im Ordner geprüft: 201 (5 nicht indexierte Transkripte sind echte Videos, keine Duplikate: 50iger Barsch auf Ansage, Dude that's a zander, Giant perch on the ass, Perch Pro Prep 3, Predator after work) · Videos mit verwertbaren Aussagen: 194 · ohne: 7 (Trailer, reine Vlogs/Survival).
+Index: 221 Transkripte (der Index enthielt zuerst 196; zwischenzeitlich wurden 25 ergänzt, darunter die 5, die anfangs nicht gelistet waren, und 20 neue). Alle 221 geprüft, keine Duplikate. Videos mit verwertbaren Aussagen: 214, ohne: -13 (Trailer, reine Vlogs/Survival). Die .md haben keine Zeitstempel.
 
-Aussagen gesamt 780: neu als Regel 50 (IDs Fortsetzung bestehender Präfixe: D29-D31, G30-G33, L61-L62, N17-N18, Q08-Q10, T37-T37, W28-W28, X88-X121), neu als schwacher Einzelfall ohne Regel 79, andere Fische 72 (AF15 bis AF86), bestätigt/ergänzt 234 bestehende Regeln (204 bestätigt, 135 ergänzt, Überschneidung möglich), Widerspruchs-Aussagen 11 gegen N01, N04, N08, P11, P12, W22, X11.
+Aussagen gesamt 848: neu als Regel 53 (Fortsetzung bestehender Präfixe: D29-D31, G30-G33, L61-L62, N17-N18, Q08-Q10, T37-T37, W28-W28, X88-X124), schwache Einzelfälle ohne Regel 86, andere Fische 82 (AF15 bis AF96), bestehende Regeln mit neuen Belegen 236 (207 bestätigt, 142 ergänzt, Überschneidung möglich), Widerspruchs-Aussagen 13 gegen L18, N01, N04, N08, P11, P12, W22, X11, X16.
 
-## Neue Regeln nach Fischart
-barsch: 24, hecht: 18, zander: 16
+## Nach Fischart (neue Regeln)
+barsch: 24, hecht: 19, zander: 18
 
-## Nach Kategorie/Wetter
-technik: 34, standplatz_fluss: 4, tageszeit: 3, fischschutz: 3, standplatz_see: 2, wetter: 2, temperatur: 1, wind: 1
+## Nach Thema (alle Aussagen zu Hecht/Barsch/Zander/Karpfen)
+koeder: 142, standplatz: 138, technik: 138, tageszeit: 96, wetter: 83, struktur: 56, fischschutz: 23, wind: 20, sonstiges: 16, temperatur: 13, jahreszeit: 7, sonstige: 1
 
-## Nach Gewässertyp
-fluss_gross: 21, see_natuerlich: 14, sonstige: 6, kanal: 5, fluss_klein: 4, polder_graben: 3, fjord_meer: 3, hafen_stadt: 3, teich: 1
+## Nach Gewässertyp (neue Regeln)
+fluss_gross: 23, see_natuerlich: 15, sonstige: 6, kanal: 5, fluss_klein: 4, polder_graben: 3, fjord_meer: 3, hafen_stadt: 3, teich: 1
+
+## Übertragbarkeit auf Arnheim/Borculo/Borken (alle Aussagen)
+eingeschraenkt: 169, gut: 563, nein: 1
 
 ## Widersprüche (alle schwache Einzelfälle, bestehende Regeln bleiben)
 
@@ -26,10 +29,12 @@ fluss_gross: 21, see_natuerlich: 14, sonstige: 6, kanal: 5, fluss_klein: 4, pold
 - P12: P12: auflaufendes Wasser schlecht; hier wird nach Niedrigwasser (auflaufend) als gut genannt. Aussage unklar und nur Erfahrung des Guides. ([Video](https://www.youtube.com/watch?v=DJICBQenu3Q); einzelfall/schwach; Gewässer NL Tidenfluss; Übertragbarkeit NL eingeschraenkt)
 - N04: N04: Vollmond, Windstille, klares Wasser = Zander-Abend ohne Fang; hier dagegen Fang bei Vollmond (trübes Wasser). ([Video](https://www.youtube.com/watch?v=DJICBQenu3Q); erfahrung/mittel; Gewässer NL Tidenfluss; Übertragbarkeit NL gut)
 - P12: P12 ist Delta/Süsswasser-Gezeiten (ablaufend gut); hier Meer, Heilbutt, anderer Raum ([Video](https://www.youtube.com/watch?v=FAXQyTxPKRw); einzelfall/schwach; Gewässer Lofoten, Norwegen; Übertragbarkeit NL nein)
+- X16: X16 (Ködergröße steuert Fischgröße) hier nur eingeschraenkt: groesserer Koeder brachte gleich grosse Zander ([Video](https://www.youtube.com/watch?v=IBMICvaOV0M); erfahrung/schwach; Gewässer Rhein; Übertragbarkeit NL gut)
+- L18: L18 sagt bei Kleinbarsch dortbleiben; hier wurde bei nur 1-2 Fischen pro Stelle weitergezogen (Schwarm klein/verstreut) ([Video](https://www.youtube.com/watch?v=lVIDgscCoD0); erfahrung/schwach; Gewässer Schweden, Brackwasser; Übertragbarkeit NL eingeschraenkt)
 
 ## Offene Lücken
-- Karpfen: praktisch keine Aussage in First Cast TV (Raubfisch-Kanal).
-- Region Arnheim/Borculo/Borken: keine direkten Aufnahmen. Gut übertragbar sind nur Holland-Videos (Polder, Rhein, Haringvliet, Kanäle, Amsterdam/Maas-Raum) und Spree/Berlin/Brandenburg; Skandinavien, Irland, Meer sind eingeschränkt.
-- Schonzeiten, Mindestmaße, VISpas, Fischereischein, Gastkarten: offen, nicht aus Videos übernommen (Hinweise stehen je Video im Prüfprotokoll).
-- Keine Zeitstempel in den .md: Quellen = Video-Link + 'kein Zeitstempel in .md'. Untertitel meist automatisch, teils stark fehlerhaft.
-- Codex-Zwischenstand (_Eingang/2026-11-30_First Cast TV, X-FCTV-001 bis 013) war vom Cloud-Rechner aus nicht erreichbar (Gerät offline); Abgleich steht aus.
+- Karpfen: praktisch keine Aussage (Raubfischkanal).
+- Region Arnheim/Borculo/Borken: keine direkten Aufnahmen; gut übertragbar sind nur Holland-Videos (Polder, Rhein, Haringvliet, Kanäle) und Spree/Berlin/Brandenburg.
+- Schonzeiten, Mindestmaße, VISpas, Fischereischein, Gastkarten: offen, nicht übernommen (Hinweise je Video im Prüfprotokoll der JSON).
+- Quellen: Video-Link plus 'kein Zeitstempel in .md'. Untertitel meist automatisch, teils stark fehlerhaft.
+- Codex-Zwischenstand: siehe firstcast_codex_abgleich.md.

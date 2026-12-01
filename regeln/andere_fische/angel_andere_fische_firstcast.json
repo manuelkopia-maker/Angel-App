@@ -2718,6 +2718,368 @@
     "art": "Erfahrungswissen First Cast TV",
     "sicherheit": "nur ein Video"
    }
+  },
+  {
+   "id": "AF87",
+   "kategorie": "andere_fischart",
+   "titel": "Zuerst wird der Naturein fluss (Wind) eingeschaetzt: bei viel Wind Powerfishing mit…",
+   "fischarten": [
+    "schwarzbarsch"
+   ],
+   "gewaessertyp": [
+    "see_natuerlich"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Turniertag, Wind"
+   },
+   "aussage": "Zuerst wird der Naturein fluss (Wind) eingeschaetzt: bei viel Wind Powerfishing mit Crankbaits und Spinnerbaits, viel Strecke machen um Fische zu finden; bei wenig Wind Spots gezielt befischen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "7bt868Dtn-w",
+     "titel": "Black Bass Championship: The Final (1)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=7bt868Dtn-w"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Unklar, Ausland; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF88",
+   "kategorie": "andere_fischart",
+   "titel": "Anhieb direkt unter der Spitze der Rute (zu fruehes Anschlagen) ist ein Fehler;",
+   "fischarten": [
+    "schwarzbarsch"
+   ],
+   "gewaessertyp": [
+    "see_natuerlich"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Fehlbisse"
+   },
+   "aussage": "Anhieb direkt unter der Spitze der Rute (zu fruehes Anschlagen) ist ein Fehler; Fische stehen extrem an der Struktur und ziehen den Koeder sofort in die Hoehle zurueck.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "7bt868Dtn-w",
+     "titel": "Black Bass Championship: The Final (1)",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=7bt868Dtn-w"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Unklar, Ausland; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF89",
+   "kategorie": "andere_fischart",
+   "titel": "Beim Streamerfischen reagierten Forellen auf Schwarz nicht, auf Silber etwas, auf Weiss…",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "fluss_klein",
+    "see_natuerlich"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Streamerfarben"
+   },
+   "aussage": "Beim Streamerfischen reagierten Forellen auf Schwarz nicht, auf Silber etwas, auf Weiss aggressiv; drei Forellen biss auf weisse Streamer. Nachlaeufer ohne Biss waren haeufig.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "9uumXgqrZnY",
+     "titel": "Crash course in fly waving",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=9uumXgqrZnY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Brandenburg; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF90",
+   "kategorie": "andere_fischart",
+   "titel": "Ein Gewaesser mit vielen Seerosen erschwert Fliegenfischen;",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "fluss_klein",
+    "see_natuerlich"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Gewaesserwahl"
+   },
+   "aussage": "Ein Gewaesser mit vielen Seerosen erschwert Fliegenfischen; ein breiterer Fluss mit mehr Platz und weniger Seerosen brachte nach kurzer Zeit Fisch (Bisse nach etwa dem vierten Wurf).",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "9uumXgqrZnY",
+     "titel": "Crash course in fly waving",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=9uumXgqrZnY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Brandenburg; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF91",
+   "kategorie": "andere_fischart",
+   "titel": "Auch flache Bereiche mit Kraut und Holz halten Forellen;",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Flaches, krautiges Gewaesser"
+   },
+   "aussage": "Auch flache Bereiche mit Kraut und Holz halten Forellen; erfahrene Angler nutzen flache Zonen aus der Brandenburger Hochebene. Hinter Hindernissen im breiteren Wasser stehen die groesseren Fische.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "teye3xELe5s",
+     "titel": "Monsterforelle XXL",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=teye3xELe5s"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Suedbayern/Brandenburg; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF92",
+   "kategorie": "andere_fischart",
+   "titel": "Bei strengem Catch and Release Einzelhaken (statt Drillinge) und Kescher benutzen, Fische…",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Strenges Catch and Release"
+   },
+   "aussage": "Bei strengem Catch and Release Einzelhaken (statt Drillinge) und Kescher benutzen, Fische schnell zuruecksetzen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "teye3xELe5s",
+     "titel": "Monsterforelle XXL",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=teye3xELe5s"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Suedbayern; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF93",
+   "kategorie": "andere_fischart",
+   "titel": "Beim Black Bass den Fisch den Koeder erst nehmen lassen: Fluorocarbon-Hauptschnur (etwa…",
+   "fischarten": [
+    "schwarzbarsch"
+   ],
+   "gewaessertyp": [
+    "see_natuerlich"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Rubber Jig/Texas Rig/Spinnerbait"
+   },
+   "aussage": "Beim Black Bass den Fisch den Koeder erst nehmen lassen: Fluorocarbon-Hauptschnur (etwa 0,25 mm an der Stationaerrolle, 0,30+ an der Baitcaster) dehnt, daher Rutenspitze kurz absenken, Schnur aufladen, dann voll anziehen; weniger Aussteiger im Drill.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "xHynb96204Q",
+     "titel": "Perch vs. Bass!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=xHynb96204Q"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Spanien, Stausee; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF94",
+   "kategorie": "andere_fischart",
+   "titel": "Der Guide sagt, es sei gut, besonders frueh rauszugehen, weil die GT dann besonders gut…",
+   "fischarten": [
+    "gt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Frueh morgens"
+   },
+   "aussage": "Der Guide sagt, es sei gut, besonders frueh rauszugehen, weil die GT dann besonders gut beissen, aber nicht an jedem Tag; ablaufendes Wasser/Strom war am Ufer nicht optimal.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "zuGFyiDNwZ0",
+     "titel": "This FISH almost drags anglers into the water! The GT Safari - next level",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=zuGFyiDNwZ0"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ausland, Meer; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF95",
+   "kategorie": "andere_fischart",
+   "titel": "Der Guide empfahl, nah an die Felswand zu werfen und den Koeder bis zum Boden zu ziehen,…",
+   "fischarten": [
+    "gt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Felswand, Boot"
+   },
+   "aussage": "Der Guide empfahl, nah an die Felswand zu werfen und den Koeder bis zum Boden zu ziehen, weil die Fische folgen und sich oft erst spaet greifen; bei tiefem Wasser sofort schnell zurueckkurbeln, damit der Koeder nicht ins Riff geraet.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "zuGFyiDNwZ0",
+     "titel": "This FISH almost drags anglers into the water! The GT Safari - next level",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=zuGFyiDNwZ0"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ausland, Meer; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF96",
+   "kategorie": "andere_fischart",
+   "titel": "Gefischt wurde ueber einem Riff in etwa 50 m Tiefe, mit Driften und Oberflaechenkoedern;",
+   "fischarten": [
+    "gt"
+   ],
+   "gewaessertyp": [
+    "fjord_meer"
+   ],
+   "jahreszeit": [],
+   "bedingung": {
+    "text": "Driften ueber Riff, 50 m"
+   },
+   "aussage": "Gefischt wurde ueber einem Riff in etwa 50 m Tiefe, mit Driften und Oberflaechenkoedern; Barrakudas bissen viele teure Koeder ab.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "RwLwPdk_IHo",
+     "titel": "On Monster GT in Oman!",
+     "kanal": "First Cast TV",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=RwLwPdk_IHo"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Oman, Meer; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen First Cast TV",
+    "sicherheit": "nur ein Video"
+   }
   }
  ]
 }
