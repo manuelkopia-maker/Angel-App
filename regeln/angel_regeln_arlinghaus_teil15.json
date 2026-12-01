@@ -1,0 +1,623 @@
+{
+ "meta": {
+  "titel": "Angel-App: Hinweise aus der Forschung von Robert Arlinghaus (Teil 15)",
+  "erstellt": "2026-12-01",
+  "quelle_kanaele": [
+   "Robert Arlinghaus (IGB/HU Berlin)"
+  ],
+  "quellen_geprueft": 11,
+  "aussagen_neu_regel": 9,
+  "bestehende_regeln_bestaetigt_oder_ergaenzt": 8,
+  "widerspruchs_aussagen": 1,
+  "hinweise": [
+   "Quelle sind Studien, Berichte und Broschüren, keine Videos. Feld zeitstempel leer, DOI im Feld doi.",
+   "Alle neuen Regeln sind effekt=hinweis, gewichtung=0 und fließen nicht in die Spot-Bewertung ein (Manuel, 01.12.2026: aufnehmen).",
+   "Nur gelesene Aussagen aufgenommen; Teile, die nur als Zusammenfassung vorlagen, stehen unter einzelbelege_ohne_regel.",
+   "Bericht mit allen Quellen: recherche/robert_arlinghaus_quellen.md.",
+   "Q03 nennt bereits eine Arlinghaus-Studie (Tiefe/Sterblichkeit) über einen Moderator; diese Studie wurde hier nicht geprüft."
+  ]
+ },
+ "bestaetigte_bestehende_regeln": [
+  {
+   "regel": "T02",
+   "neue_quellen": [
+    "doi:10.1051/kmae/2011072"
+   ],
+   "status": "bestaetigt_teilweise",
+   "notiz": "Döllnsee: Schwimmaktivität der Hechte stieg mit der Wassertemperatur und hing von einem kombinierten Wetterfaktor (Wind, Luftdruck, Sonne, Regen) ab. Keine Schwelle von 15–16 °C genannt, Einzelfaktoren nicht getrennt."
+  },
+  {
+   "regel": "L13",
+   "neue_quellen": [
+    "doi:10.1111/fme.12769",
+    "doi:10.1051/kmae/2011072"
+   ],
+   "status": "bestaetigt (für Hecht übertragen)",
+   "notiz": "Angeldruck senkt Beißbereitschaft auch beim Hecht: 3- bis 4-fache Fangraten in Schutzgebieten, gestörte Hechte weniger aktiv."
+  },
+  {
+   "regel": "J02",
+   "neue_quellen": [
+    "C1",
+    "C2"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Hecht laicht auf überfluteten Wiesen und flachen, bewachsenen Ufern bzw. in geschützten Buchten."
+  },
+  {
+   "regel": "T01",
+   "neue_quellen": [
+    "C2",
+    "C1"
+   ],
+   "status": "bestaetigt_teilweise",
+   "notiz": "Laichzeit je nach Temperatur Februar bis Mai (Bodden) bzw. März bis Mai; keine Temperaturschwelle genannt."
+  },
+  {
+   "regel": "J25",
+   "neue_quellen": [
+    "C2"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Laichbeginn richtet sich nach der Temperatur, nicht nach dem Kalender (Februar bis Mai)."
+  },
+  {
+   "regel": "Q13",
+   "neue_quellen": [
+    "doi:10.1016/j.fishres.2009.02.005",
+    "doi:10.1051/kmae/2011072"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Zurückgesetzte Hechte überleben meist (siehe Q23)."
+  },
+  {
+   "regel": "Q12",
+   "neue_quellen": [
+    "doi:10.7717/peerj.4744"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Kleine, sich lösende Drillinge verkürzen das Abhaken deutlich (siehe Q24)."
+  },
+  {
+   "regel": "L11",
+   "neue_quellen": [
+    "doi:10.1051/kmae/2011072"
+   ],
+   "status": "bestaetigt_teilweise",
+   "notiz": "Hechte nutzen Unterwasserpflanzen und Schilf; Kanten selbst nicht getrennt untersucht."
+  }
+ ],
+ "widersprueche": [
+  {
+   "regeln": [
+    "J44",
+    "L65"
+   ],
+   "video_id": "doi:10.1051/kmae/2011072",
+   "video": "Klefoth, Kobler, Arlinghaus 2011: Verhalten und Wachstum von Hechten unter Angeldruck (Kleiner Döllnsee)",
+   "link": "https://doi.org/10.1051/kmae/2011072",
+   "fisch": "hecht",
+   "notiz": "J44/L65 beschreiben Hechte im Freiwasser; im Döllnsee mieden besenderte Hechte das Freiwasser. Kleiner, flacher See (max. 7,8 m) – in großen, tiefen Seen kann das anders sein.",
+   "aussage": "Besenderte Hechte mieden Freiwasser und pflanzenarme Flächen.",
+   "einordnung": "Studie/hoch; Gewässer Brandenburg, flach; Übertragbarkeit auf große tiefe Seen offen"
+  }
+ ],
+ "abgleich_startregeln": [],
+ "einzelbelege_ohne_regel": [
+  {
+   "video_id": "C1",
+   "link": "https://dafv.de/images/dafv/fisch_des_jahres/fdj_2016_-_broschuere_-_hecht-lq.pdf",
+   "fisch": "hecht",
+   "kategorie": "temperatur",
+   "gewaessertyp": [
+    "alle"
+   ],
+   "jahreszeit": [
+    "fruehjahr",
+    "sommer",
+    "herbst",
+    "winter"
+   ],
+   "aussage": "Hecht wächst am besten um 20 °C; Grenztemperaturen 0,1 und 29,4 °C. Bis etwa 55 cm an Pflanzen gebunden.",
+   "gewaesser_land": "Literatur",
+   "uebertragbar_nl": "ja"
+  },
+  {
+   "video_id": "BAGGERSEE-Broschuere",
+   "link": "https://www.igb-berlin.de/sites/default/files/media-files/download-files/Brosch%C3%BCre_Baggersee_Web_IGB.pdf",
+   "fisch": "barsch",
+   "kategorie": "struktur",
+   "gewaessertyp": [
+    "baggersee"
+   ],
+   "jahreszeit": [
+    "fruehjahr",
+    "sommer",
+    "herbst",
+    "winter"
+   ],
+   "aussage": "Totholz-Astbündel in Baggerseen: Hecht und Barsch halten sich dort auf, Barsch auch im Winter. Nur aus einer Zusammenfassung gelesen, deshalb noch keine Regel; Wortlaut prüfen.",
+   "gewaesser_land": "Niedersachsen",
+   "uebertragbar_nl": "ja"
+  }
+ ],
+ "pruefprotokoll_videos": [],
+ "regeln": [
+  {
+   "id": "H17",
+   "kategorie": "standplatz_hecht",
+   "titel": "Hechte stehen am Schilf und in Unterwasserpflanzen, Freiwasser und kahle Flächen meiden sie",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see_natuerlich"
+   ],
+   "jahreszeit": [
+    "fruehjahr",
+    "sommer",
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Flacher, krautreicher See mit Schilfgürtel"
+   },
+   "aussage": "Im Döllnsee-Versuch (25 ha, im Mittel 4 m tief) wählten besenderte Hechte das Schilf. Ungestörte Hechte nutzten zusätzlich Unterwasserpflanzen. Freiwasser und Flächen mit kaum Pflanzen (0 bis 5 % Bewuchs) wurden gemieden.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "typ": "studie",
+     "video_id": "doi:10.1051/kmae/2011072",
+     "titel": "Klefoth, Kobler, Arlinghaus 2011: Verhalten und Wachstum von Hechten unter Angeldruck (Kleiner Döllnsee)",
+     "autoren": "Klefoth T, Kobler A, Arlinghaus R",
+     "jahr": 2011,
+     "doi": "10.1051/kmae/2011072",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2011",
+     "zeitstempel": "",
+     "link": "https://doi.org/10.1051/kmae/2011072",
+     "art": "Ganzsee-Experiment, Telemetrie, 20 Hechte, begutachtet"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer: Kleiner Döllnsee, Brandenburg (flacher Natursee). Übertragbarkeit auf flache NL-Seen und Plassen gut, auf tiefe Baggerseen eingeschränkt (dort fehlt Schilf/Kraut oft). Gilt für den untersuchten Zeitraum, nicht nach Jahreszeit getrennt.",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (Manuel: Arlinghaus-Aussagen als Hinweise aufnehmen, 01.12.2026).",
+   "belegstaerke": {
+    "anzahl_quellen": 1,
+    "art": "Studie (Ganzsee-Experiment, Telemetrie)",
+    "sicherheit": "hoch"
+   }
+  },
+  {
+   "id": "H18",
+   "kategorie": "hecht",
+   "titel": "Angeldruck macht Hechte scheu: wenig beangelte Bereiche bringen deutlich mehr und größere Hechte",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see_natuerlich",
+    "baggersee",
+    "kuestengewaesser"
+   ],
+   "jahreszeit": [
+    "fruehjahr",
+    "sommer",
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Stark beangelte Gewässerteile im Vergleich zu ruhigen"
+   },
+   "aussage": "Gestörte Hechte bewegten sich nach einem Fang weniger und zogen sich mit steigendem Angeldruck ins Schilf zurück. Auf Rügen lagen die Fangraten in wenig beangelten Schutzgebieten im Mittel 3- bis 4-mal höher, große Hechte waren dort häufiger; Hechte aus beangelten Gebieten drehten nach dem Anschauen des Köders öfter ab und schlitzten öfter aus. Aktive Hechte werden zuerst gefangen, übrig bleiben eher passive Fische. Folgerung für die App: ruhige, abgelegene Uferabschnitte höher bewerten als bekannte, viel befischte Stellen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "typ": "studie",
+     "video_id": "doi:10.1051/kmae/2011072",
+     "titel": "Klefoth, Kobler, Arlinghaus 2011: Verhalten und Wachstum von Hechten unter Angeldruck (Kleiner Döllnsee)",
+     "autoren": "Klefoth T, Kobler A, Arlinghaus R",
+     "jahr": 2011,
+     "doi": "10.1051/kmae/2011072",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2011",
+     "zeitstempel": "",
+     "link": "https://doi.org/10.1051/kmae/2011072",
+     "art": "Ganzsee-Experiment, Telemetrie, 20 Hechte, begutachtet"
+    },
+    {
+     "typ": "studie",
+     "video_id": "doi:10.1111/fme.12769",
+     "titel": "Roser, Radinger, Feldhege, Braun, Arlinghaus 2024: Rückgang der Boddenhecht-Fänge, Schutz- vs. Angelgebiete",
+     "autoren": "Roser P, Radinger J, Feldhege F, Braun M, Arlinghaus R",
+     "jahr": 2024,
+     "doi": "10.1111/fme.12769",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2024",
+     "zeitstempel": "",
+     "link": "https://www.igb-berlin.de/en/news/declining-coastal-pike-catches-around-rugen-germany",
+     "art": "Vergleichsangeln in 3 Gebietspaaren; nur IGB-Meldung gelesen"
+    },
+    {
+     "typ": "studie",
+     "video_id": "doi:10.1073/pnas.2009451118",
+     "titel": "Monk u. a. 2021: Angeln begünstigt kleine, scheue Hechte (PNAS)",
+     "autoren": "Monk CT u. a. (Projektleitung Arlinghaus)",
+     "jahr": 2021,
+     "doi": "10.1073/pnas.2009451118",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2021",
+     "zeitstempel": "",
+     "link": "https://www.igb-berlin.de/en/news/fishing-promotes-small-shy-fish",
+     "art": "Telemetrie + Genetik, 4 Jahre; nur IGB-Meldung gelesen"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer: Döllnsee (Brandenburg) und Bodden Rügen (Brackwasser). Prinzip gut übertragbar auf viel beangelte NL-Gewässer. Die Folgerung zur Bewertung ist eigene Ableitung, nicht Studienaussage.",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (Manuel: Arlinghaus-Aussagen als Hinweise aufnehmen, 01.12.2026).",
+   "belegstaerke": {
+    "anzahl_quellen": 3,
+    "art": "Studien (Telemetrie, Vergleichsangeln)",
+    "sicherheit": "hoch"
+   }
+  },
+  {
+   "id": "L66",
+   "kategorie": "standplatz_see",
+   "titel": "Baggersee: Flachwasserzonen sind das entscheidende Habitat, Uferstrukturen wirken stärker als im Natursee",
+   "fischarten": [
+    "hecht",
+    "barsch",
+    "zander",
+    "karpfen"
+   ],
+   "gewaessertyp": [
+    "baggersee"
+   ],
+   "jahreszeit": [
+    "fruehjahr",
+    "sommer",
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Baggersee mit steilen Ufern und wenig Struktur"
+   },
+   "aussage": "Im Projekt BAGGERSEE war Flachwasser das begrenzende Habitat für die Fische. In strukturarmen, steilen Baggerseen hängt die Fischhäufigkeit viel stärker an den Uferhabitaten als in Naturseen. Die Wirkung von eingebrachtem Totholz schwankte stark von See zu See. Folgerung für die App: In Baggerseen die wenigen Flachzonen und Uferstrukturen zuerst prüfen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "typ": "studie",
+     "video_id": "doi:10.4126/FRL01-006452830",
+     "titel": "Arlinghaus u. a. 2023: Biodiversität, Angeln und Gesellschaft – Empfehlungen für Baggerseen (IGB-Bericht 32)",
+     "autoren": "Arlinghaus R, Klefoth T, Matern S, Radinger J, Nikolaus R u. a.",
+     "jahr": 2023,
+     "doi": "10.4126/FRL01-006452830",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2023",
+     "zeitstempel": "",
+     "link": "https://www.igb-berlin.de/sites/default/files/media-files/download-files/IGB_Bericht_Baggersee_2023.pdf",
+     "art": "Projekt BAGGERSEE, viele Baggerseen in Niedersachsen, Ergebnisbuch"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer: Baggerseen in Niedersachsen. Übertragbarkeit auf Het Hilgelo und NL-Zandwinplassen gut. Kapitel zu Einzelarten (Totholz, Flachwasser je Fischart) noch nicht gelesen. Folgerung ist eigene Ableitung.",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (Manuel: Arlinghaus-Aussagen als Hinweise aufnehmen, 01.12.2026).",
+   "belegstaerke": {
+    "anzahl_quellen": 1,
+    "art": "Projektbericht, viele Seen",
+    "sicherheit": "hoch"
+   }
+  },
+  {
+   "id": "L67",
+   "kategorie": "standplatz_see",
+   "titel": "Ältere Barsche ziehen weit umher und sind nicht standorttreu, junge stehen im Schwarm",
+   "fischarten": [
+    "barsch"
+   ],
+   "gewaessertyp": [
+    "see_natuerlich",
+    "baggersee",
+    "fluss_gross",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "fruehjahr",
+    "sommer",
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Allgemein"
+   },
+   "aussage": "Junge Barsche leben im Schwarm, ältere eher einzeln. Barsche jagen in Gruppen, ziehen weit umher und sind nicht an einen Platz gebunden; sie sind neugierig und schwimmen auf Veränderungen im Wasser zu. Neue Baggerseen besiedeln sie schnell. Folgerung: Bleibt ein Platz ohne Biss, eher wechseln als warten.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "typ": "studie",
+     "video_id": "D1",
+     "titel": "DAFV 2023: Fisch des Jahres – Der Flussbarsch (Arlinghaus Kapitelautor)",
+     "autoren": "DAFV, Kapitelautoren u. a. Arlinghaus",
+     "jahr": 2023,
+     "doi": "",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2023",
+     "zeitstempel": "",
+     "link": "https://www.DAFV.de/images/dafv/fisch_des_jahres/broschuere_-_flussbarsch_-_fisch_des_jahres_2023.pdf",
+     "art": "Broschüre, Fakten aus Literatur"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Allgemeine Biologie, gut übertragbar. Folgerung ist eigene Ableitung.",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (Manuel: Arlinghaus-Aussagen als Hinweise aufnehmen, 01.12.2026).",
+   "belegstaerke": {
+    "anzahl_quellen": 1,
+    "art": "Broschüre (Kapitel mit Arlinghaus)",
+    "sicherheit": "mittel"
+   }
+  },
+  {
+   "id": "J45",
+   "kategorie": "jahreszeit",
+   "titel": "Barsch laicht von März bis Juni an Pflanzen",
+   "fischarten": [
+    "barsch"
+   ],
+   "gewaessertyp": [
+    "see_natuerlich",
+    "baggersee",
+    "fluss_gross",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "März bis Juni"
+   },
+   "aussage": "Flussbarsche laichen zwischen März und Juni und legen ihre Laichschnüre an Pflanzen ab. Männchen werden im zweiten, Weibchen im zweiten bis vierten Jahr geschlechtsreif.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "typ": "studie",
+     "video_id": "D1",
+     "titel": "DAFV 2023: Fisch des Jahres – Der Flussbarsch (Arlinghaus Kapitelautor)",
+     "autoren": "DAFV, Kapitelautoren u. a. Arlinghaus",
+     "jahr": 2023,
+     "doi": "",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2023",
+     "zeitstempel": "",
+     "link": "https://www.DAFV.de/images/dafv/fisch_des_jahres/broschuere_-_flussbarsch_-_fisch_des_jahres_2023.pdf",
+     "art": "Broschüre, Fakten aus Literatur"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Allgemeine Biologie. Laichtemperatur im Freiland nicht angegeben. NL-Schonzeiten nicht geprüft.",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (Manuel: Arlinghaus-Aussagen als Hinweise aufnehmen, 01.12.2026).",
+   "belegstaerke": {
+    "anzahl_quellen": 1,
+    "art": "Broschüre",
+    "sicherheit": "mittel"
+   }
+  },
+  {
+   "id": "KT50",
+   "kategorie": "technik",
+   "titel": "Karpfen lernen Hakenköder zu meiden; die mutigsten werden zuerst gefangen, danach sinkt die Fangrate",
+   "fischarten": [
+    "karpfen"
+   ],
+   "gewaessertyp": [
+    "teich_graefte",
+    "see_natuerlich"
+   ],
+   "jahreszeit": [
+    "fruehjahr",
+    "sommer",
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Wiederholt befischte Futterstelle"
+   },
+   "aussage": "Im Döllnsee lernten Karpfen, Köder mit Haken von Ködern ohne Haken zu unterscheiden; sie fraßen direkt daneben weiter, ihre Fangbarkeit sank aber. Im Teichversuch wurden mutige Karpfen, die häufiger an die Futterstellen kamen, zuerst gefangen: in 7 Tagen 40 %, in 20 Tagen 53 % der Fische, die Fangrate fiel von 0,46 auf 0,21 Fische pro Stunde.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "typ": "studie",
+     "video_id": "doi:10.1126/science.abg1780",
+     "titel": "IGB 2022 zur Science-Übersicht Hochauflösungs-Telemetrie: Karpfen lernen Hakenköder zu meiden",
+     "autoren": "Science-Übersicht, Arlinghaus Mitautor",
+     "jahr": 2022,
+     "doi": "10.1126/science.abg1780",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2022",
+     "zeitstempel": "",
+     "link": "https://www.igb-berlin.de/en/news/we-are-looking-you-fish",
+     "art": "Ganzsee-Telemetrie Döllnsee; nur IGB-Meldung gelesen"
+    },
+    {
+     "typ": "studie",
+     "video_id": "doi:10.1111/eva.12504",
+     "titel": "Klefoth, Skov, Kuparinen, Arlinghaus 2017: Mut (Boldness) bestimmt die Fangbarkeit von Karpfen",
+     "autoren": "Klefoth T, Skov C, Kuparinen A, Arlinghaus R",
+     "jahr": 2017,
+     "doi": "10.1111/eva.12504",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2017",
+     "zeitstempel": "",
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5680629",
+     "art": "Teichversuch, 94 junge Karpfen, begutachtet"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Teich (junge Karpfen um 20 cm) und Döllnsee. Prinzip übertragbar, Zahlen nicht. Was daraus für Montage oder Platzwahl folgt, sagen die Quellen nicht.",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (Manuel: Arlinghaus-Aussagen als Hinweise aufnehmen, 01.12.2026).",
+   "belegstaerke": {
+    "anzahl_quellen": 2,
+    "art": "Studien",
+    "sicherheit": "mittel"
+   }
+  },
+  {
+   "id": "Q22",
+   "kategorie": "fischschutz",
+   "titel": "Hecht nach dem Fang höchstens 5 Minuten an der Luft lassen",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "alle"
+   ],
+   "jahreszeit": [
+    "fruehjahr",
+    "sommer",
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Zurücksetzen"
+   },
+   "aussage": "Hechte, die 300 Sekunden an der Luft waren, verhielten sich in der ersten Stunde nach dem Zurücksetzen auffällig. Die Autoren empfehlen, die Luftzeit unter 300 Sekunden zu halten. Der Versuch lief bei 14 bis 17 °C Wassertemperatur mit 60 Sekunden Drill.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "typ": "studie",
+     "video_id": "doi:10.1016/j.fishres.2009.02.005",
+     "titel": "Arlinghaus, Klefoth, Cooke, Gingerich, Suski 2009: Folgen von Catch & Release beim Hecht",
+     "autoren": "Arlinghaus R, Klefoth T, Cooke SJ, Gingerich A, Suski C",
+     "jahr": 2009,
+     "doi": "10.1016/j.fishres.2009.02.005",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2009",
+     "zeitstempel": "",
+     "link": "https://doi.org/10.1016/j.fishres.2009.02.005",
+     "art": "Feld- und Laborversuch, Lake Opinicon (Kanada), begutachtet"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Versuch in Kanada bei mäßiger Temperatur; bei warmem Wasser eher kürzer halten (siehe Q06). Gut übertragbar.",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (Manuel: Arlinghaus-Aussagen als Hinweise aufnehmen, 01.12.2026).",
+   "belegstaerke": {
+    "anzahl_quellen": 1,
+    "art": "Studie (Feld + Labor)",
+    "sicherheit": "hoch"
+   }
+  },
+  {
+   "id": "Q23",
+   "kategorie": "fischschutz",
+   "titel": "Zurückgesetzte Hechte überleben meist; Sterblichkeit im Döllnsee-Versuch rund 12 %",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see_natuerlich"
+   ],
+   "jahreszeit": [
+    "fruehjahr",
+    "sommer",
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Zurücksetzen"
+   },
+   "aussage": "Nach kurzem Drill und bis zu 5 Minuten Luft starb in Kanada in drei Wochen kein Hecht. Im Döllnsee lag die geschätzte Gesamtsterblichkeit nach dem Zurücksetzen bei 12,5 % (± 9,1), darunter Fische mit verzögerter Hakensterblichkeit. Beangelte Hechte wuchsen dort langsamer als ungestörte.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "typ": "studie",
+     "video_id": "doi:10.1016/j.fishres.2009.02.005",
+     "titel": "Arlinghaus, Klefoth, Cooke, Gingerich, Suski 2009: Folgen von Catch & Release beim Hecht",
+     "autoren": "Arlinghaus R, Klefoth T, Cooke SJ, Gingerich A, Suski C",
+     "jahr": 2009,
+     "doi": "10.1016/j.fishres.2009.02.005",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2009",
+     "zeitstempel": "",
+     "link": "https://doi.org/10.1016/j.fishres.2009.02.005",
+     "art": "Feld- und Laborversuch, Lake Opinicon (Kanada), begutachtet"
+    },
+    {
+     "typ": "studie",
+     "video_id": "doi:10.1051/kmae/2011072",
+     "titel": "Klefoth, Kobler, Arlinghaus 2011: Verhalten und Wachstum von Hechten unter Angeldruck (Kleiner Döllnsee)",
+     "autoren": "Klefoth T, Kobler A, Arlinghaus R",
+     "jahr": 2011,
+     "doi": "10.1051/kmae/2011072",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2011",
+     "zeitstempel": "",
+     "link": "https://doi.org/10.1051/kmae/2011072",
+     "art": "Ganzsee-Experiment, Telemetrie, 20 Hechte, begutachtet"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Zwei Studien mit unterschiedlichem Ergebnis; Sterblichkeit hängt von Haken, Verletzung und Temperatur ab.",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (Manuel: Arlinghaus-Aussagen als Hinweise aufnehmen, 01.12.2026).",
+   "belegstaerke": {
+    "anzahl_quellen": 2,
+    "art": "Studien",
+    "sicherheit": "hoch"
+   }
+  },
+  {
+   "id": "Q24",
+   "kategorie": "fischschutz",
+   "titel": "Release-Rig mit kleinen Drillingen: mehr gelandete Hechte, weniger Verletzungen",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "kuestengewaesser",
+    "see_natuerlich"
+   ],
+   "jahreszeit": [
+    "fruehjahr",
+    "sommer",
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Kunstköder auf Hecht"
+   },
+   "aussage": "Mit einer Montage aus kleinen Drillingen (Größe 6 bis 4), die sich beim Biss vom Köder lösen, wurden 85 % statt 45 % der gebissenen Hechte gelandet. Das Abhaken dauerte bei Hardbaits 4 statt 17 Sekunden, 96 % der Hechte bluteten nicht. Die Wassertemperatur hatte keinen Einfluss auf die Landerate.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "typ": "studie",
+     "video_id": "doi:10.7717/peerj.4744",
+     "titel": "Bursell, Arlinghaus 2018: Release-Rig beim Ostseehecht (PeerJ)",
+     "autoren": "Bursell JJ, Arlinghaus R",
+     "jahr": 2018,
+     "doi": "10.7717/peerj.4744",
+     "kanal": "Robert Arlinghaus (IGB/HU Berlin)",
+     "veroeffentlicht": "2018",
+     "zeitstempel": "",
+     "link": "https://doi.org/10.7717/peerj.4744",
+     "art": "Bürgerdaten, kein Experiment, begutachtet"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Bürgerdaten von der Ostsee, kein kontrolliertes Experiment; Hakengröße und Montage lassen sich nicht trennen.",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (Manuel: Arlinghaus-Aussagen als Hinweise aufnehmen, 01.12.2026).",
+   "belegstaerke": {
+    "anzahl_quellen": 1,
+    "art": "Studie (Bürgerdaten)",
+    "sicherheit": "mittel"
+   }
+  }
+ ]
+}
