@@ -1,0 +1,2925 @@
+{
+ "meta": {
+  "titel": "Angel-App: Regeln aus Angeln Maximal (Teil 14)",
+  "erstellt": "2026-12-01",
+  "quelle_kanaele": [
+   "Angeln Maximal"
+  ],
+  "transkripte_geprueft": 30,
+  "transkripte_mit_verwertbaren_aussagen": 30,
+  "aussagen_gesamt": 144,
+  "aussagen_neu_regel": 21,
+  "aussagen_neu_einzelfall_ohne_regel": 16,
+  "aussagen_neu_andere_fische": 0,
+  "bestehende_regeln_bestaetigt_oder_ergaenzt": 129,
+  "widerspruchs_aussagen": 3,
+  "hinweise": [
+   "Alle neuen Regeln sind effekt=hinweis, gewichtung=0 (jeweils nur ein Video) und fließen nicht in die Spot-Bewertung ein, bis sie bestätigt sind.",
+   "Transkripte ohne Zeitstempel: Quelle ist Video-Link plus 'kein Zeitstempel'. Aussagen in eigenen Worten, keine Zitate.",
+   "Regionale Übertragbarkeit steht je Regel im Feld unsicherheit. Keine Aufnahmen aus Arnheim/Borculo/Borken.",
+   "Schonzeiten, Mindestmaße, VISpas, Fischereischein, Gastkarten bleiben offen (Hinweise nur im Prüfprotokoll unter offen_erlaubnis).",
+   "Schwache Einzelfälle wurden nicht zu Regeln, sondern stehen unter einzelbelege_ohne_regel."
+  ]
+ },
+ "bestaetigte_bestehende_regeln": [
+  {
+   "regel": "D20",
+   "neue_quellen": [
+    "N0DO1VAN8DI",
+    "kwd1FEz_qzY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Sommer läuft es nach Erfahrung des Sprechers mitten in der Nacht, im Stockfinsteren, am… | Zander am Tag in der Berliner Innenstadt ist laut Sprecher unwahrscheinlich;"
+  },
+  {
+   "regel": "T14",
+   "neue_quellen": [
+    "N0DO1VAN8DI",
+    "LHx2_DgBZnA",
+    "LvqQ1ZIYgtA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Sommer stehen Zander ganz flach, direkt unter der Oberfläche oder im Flachwasser: dort… | Neue Gewässer am besten im Frühjahr oder Herbst testen;"
+  },
+  {
+   "regel": "X82",
+   "neue_quellen": [
+    "MytC37z3ymg",
+    "xqVROZCBf2s",
+    "6kTspUcesDs",
+    "pAcoX1DFAjA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Nach dem Laichen sind die Männchen territorial und aggressiv, die Weibchen fressen im… | Kurz vor und nach dem Laichen (etwa Februar bis April) sind Hechte territorial und…"
+  },
+  {
+   "regel": "J01",
+   "neue_quellen": [
+    "MytC37z3ymg",
+    "xqVROZCBf2s",
+    "RUA29nns1H4",
+    "6kTspUcesDs"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Nach dem Laichen sind die Männchen territorial und aggressiv, die Weibchen fressen im… | Kurz vor und nach dem Laichen (etwa Februar bis April) sind Hechte territorial und…"
+  },
+  {
+   "regel": "T23",
+   "neue_quellen": [
+    "MytC37z3ymg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Flach und warm ist das Leitmotiv: Flachwasser erwärmt sich am schnellsten, bis etwa 15 bis…"
+  },
+  {
+   "regel": "T08",
+   "neue_quellen": [
+    "MytC37z3ymg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Flach und warm ist das Leitmotiv: Flachwasser erwärmt sich am schnellsten, bis etwa 15 bis…"
+  },
+  {
+   "regel": "W20",
+   "neue_quellen": [
+    "MytC37z3ymg",
+    "UJJPHL5tGpI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Frühjahr auf der windzugewandten Seite angeln: dort ist das Oberflächenwasser wärmer,… | Im Winter stehen Fische manchmal auf der windabgewandten Seite, wo konstanter wärmeres…"
+  },
+  {
+   "regel": "W01",
+   "neue_quellen": [
+    "MytC37z3ymg",
+    "UJJPHL5tGpI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Frühjahr auf der windzugewandten Seite angeln: dort ist das Oberflächenwasser wärmer,… | Auf großen Gewässern sammelt sich Futter am angewehten Ufer und die Fische stehen dort;"
+  },
+  {
+   "regel": "H01",
+   "neue_quellen": [
+    "MytC37z3ymg",
+    "xqVROZCBf2s",
+    "pAcoX1DFAjA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Hechte greifen von unten nach oben an: lieber über dem Fisch fischen, zu flach statt zu… | Typischer Fehler: unter dem Hecht fischen"
+  },
+  {
+   "regel": "H09",
+   "neue_quellen": [
+    "MytC37z3ymg",
+    "pAcoX1DFAjA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Hechte greifen von unten nach oben an: lieber über dem Fisch fischen, zu flach statt zu… | In großen tiefen Seen können Hechte im Freiwasser (ab ca"
+  },
+  {
+   "regel": "J02",
+   "neue_quellen": [
+    "MytC37z3ymg",
+    "pAcoX1DFAjA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Gute Spots sind Stellen, an denen Kraut hochkommt, Kleinfische sammeln, erste Seerosen und… | Direkt nach der Schonzeit stehen Hechte superflach (ab ca"
+  },
+  {
+   "regel": "L04",
+   "neue_quellen": [
+    "MytC37z3ymg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Gute Spots sind Stellen, an denen Kraut hochkommt, Kleinfische sammeln, erste Seerosen und…"
+  },
+  {
+   "regel": "X79",
+   "neue_quellen": [
+    "MytC37z3ymg",
+    "6kTspUcesDs",
+    "pAcoX1DFAjA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Frühjahr sind Twitchbait (Platz 1), Jerkbait (v | Suspendierender Twitchbait (ca"
+  },
+  {
+   "regel": "T12",
+   "neue_quellen": [
+    "MytC37z3ymg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Frühjahr sind Twitchbait (Platz 1), Jerkbait (v"
+  },
+  {
+   "regel": "X86",
+   "neue_quellen": [
+    "MytC37z3ymg",
+    "6kTspUcesDs"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Vorfach: Hartmono oder Fluorocarbon ab etwa 0,9 bis 1 mm gilt als hechtsicher genug,… | Vorfach dünn (ca"
+  },
+  {
+   "regel": "L08",
+   "neue_quellen": [
+    "MytC37z3ymg",
+    "LHx2_DgBZnA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Gewässer mit Satellitenbild (Google/Apple) lesen, Tiefenkarten und Community-Karten… | Auf Satellitenbild (Google und Apple vergleichen) lohnen Kanten durch Farbwechsel (hell zu…"
+  },
+  {
+   "regel": "X25",
+   "neue_quellen": [
+    "-ecunxcTPbc",
+    "ygxy4VzVS5I",
+    "ayKVXJFhAmA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Bei klarem Wasser und aggressiven Barschen den Gummifisch bewusst überschwer führen (18 bis… | Mit einem spitzen Darter-Jigkopf und Shad mit V-Schwanz kräftige Schläge in die Rute geben:…"
+  },
+  {
+   "regel": "X85",
+   "neue_quellen": [
+    "-ecunxcTPbc"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Bei klarem Wasser und aggressiven Barschen den Gummifisch bewusst überschwer führen (18 bis…"
+  },
+  {
+   "regel": "T23",
+   "neue_quellen": [
+    "xqVROZCBf2s"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Als Winterangeln auf Hecht zählt der Sprecher alles bis etwa 10 °C Wassertemperatur;"
+  },
+  {
+   "regel": "J26",
+   "neue_quellen": [
+    "xqVROZCBf2s",
+    "RUA29nns1H4",
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im kalten Wasser stehen Hechte oft noch tief, da bei etwa 4 °C das Wasser am dichtesten… | Mit fortschreitendem Winter (Januar/Februar) ziehen Hechte zu abgestorbenen Krautfeldern…"
+  },
+  {
+   "regel": "H11",
+   "neue_quellen": [
+    "xqVROZCBf2s"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im kalten Wasser stehen Hechte oft noch tief, da bei etwa 4 °C das Wasser am dichtesten…"
+  },
+  {
+   "regel": "L21",
+   "neue_quellen": [
+    "xqVROZCBf2s",
+    "RUA29nns1H4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Mit fortschreitendem Winter (Januar/Februar) ziehen Hechte zu abgestorbenen Krautfeldern… | Winter in zwei Phasen: zuerst stehen Hechte tief an Kanten bei Futterfischschwärmen;"
+  },
+  {
+   "regel": "J16",
+   "neue_quellen": [
+    "xqVROZCBf2s"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Fluss gibt es kaum tiefe Stellen: beruhigte Buchten, kleine Seiten- und Nebenarme und…"
+  },
+  {
+   "regel": "Q03",
+   "neue_quellen": [
+    "z2yy66EEgpM",
+    "2JztsJLXE1k",
+    "Yf3LmZx5c20"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Aus Tiefen über etwa 8 bis 10 m Barsche sehr langsam kurbeln und beim Zurücksetzen tief… | Ab etwa 8 bis 9 m Tiefe wird das Zurücksetzen kritisch (Druckausgleich), bei Zander noch…"
+  },
+  {
+   "regel": "K06",
+   "neue_quellen": [
+    "z2yy66EEgpM",
+    "TPzzFUPdlh4"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Häfen sind im Winter erste Wahl: Weißfische sammeln sich dort, es ist etwas wärmer, ohne… | Im Winter ziehen sich Fische (Weißfische, Räuber) in ruhige, strömungsarme oder wärmere…"
+  },
+  {
+   "regel": "D14",
+   "neue_quellen": [
+    "z2yy66EEgpM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Häfen sind im Winter erste Wahl: Weißfische sammeln sich dort, es ist etwas wärmer, ohne…"
+  },
+  {
+   "regel": "L27",
+   "neue_quellen": [
+    "z2yy66EEgpM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "In kleinen Seen sammeln sich Winterbarsche (mit den Weißfischen) in den tiefen Löchern und…"
+  },
+  {
+   "regel": "X34",
+   "neue_quellen": [
+    "z2yy66EEgpM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Winter sind kleine Köder (2,5 bis 3 Zoll) in knalligen Farben (z | Dropshot ist im Winter oft unschlagbar: der Köder steht auf der Stelle über Grund;"
+  },
+  {
+   "regel": "X16",
+   "neue_quellen": [
+    "z2yy66EEgpM",
+    "2JztsJLXE1k"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Winter sind kleine Köder (2,5 bis 3 Zoll) in knalligen Farben (z | Der Jig (Shaker-Gummi am schweren 14-g-Kopf) brachte im Vergleich die größeren Barsche und…"
+  },
+  {
+   "regel": "X06",
+   "neue_quellen": [
+    "z2yy66EEgpM",
+    "m_gzaXBA658"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Dropshot ist im Winter oft unschlagbar: der Köder steht auf der Stelle über Grund; | Bei Eiseskälte Mikro-Nedrig-Köder (kleine Würmer/Larven, 2-3 g Köpfe) und winzige Gummis am…"
+  },
+  {
+   "regel": "X51",
+   "neue_quellen": [
+    "z2yy66EEgpM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Am Grund mit Texas-Rig, Jig oder Krebsgummi sehr langsam schleifen und zwischendurch 2 bis…"
+  },
+  {
+   "regel": "X22",
+   "neue_quellen": [
+    "z2yy66EEgpM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Am Grund mit Texas-Rig, Jig oder Krebsgummi sehr langsam schleifen und zwischendurch 2 bis…"
+  },
+  {
+   "regel": "L13",
+   "neue_quellen": [
+    "TtVG6xdXNq4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Große, tiefe Gewässer haben mehr Volumen und Futter (Freiwasserfische wie Maränen), daher…"
+  },
+  {
+   "regel": "Q05",
+   "neue_quellen": [
+    "TtVG6xdXNq4",
+    "t1y2l6UZsoY",
+    "sfxhAmFjWPM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Barsche sind Sichtjäger und kommen in klaren Gewässern häufiger vor; | Der Oder-Havel-Kanal war früher wegen sehr klarem Wasser deutlich schlechter für Zander und…"
+  },
+  {
+   "regel": "L33",
+   "neue_quellen": [
+    "TtVG6xdXNq4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Barsche sind Sichtjäger und kommen in klaren Gewässern häufiger vor;"
+  },
+  {
+   "regel": "X17",
+   "neue_quellen": [
+    "t1y2l6UZsoY",
+    "ygxy4VzVS5I"
+   ],
+   "status": "ergaenzt",
+   "notiz": "UV-aktive Köder lohnen sich bei bedecktem Himmel und trübem Wasser, weil die Fische sie… | Knallige Farben im Freiwasser des klaren Sees;"
+  },
+  {
+   "regel": "S05",
+   "neue_quellen": [
+    "t1y2l6UZsoY",
+    "ygxy4VzVS5I"
+   ],
+   "status": "ergaenzt",
+   "notiz": "UV-aktive Köder lohnen sich bei bedecktem Himmel und trübem Wasser, weil die Fische sie… | Knallige Farben im Freiwasser des klaren Sees;"
+  },
+  {
+   "regel": "S02",
+   "neue_quellen": [
+    "t1y2l6UZsoY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Der Oder-Havel-Kanal war früher wegen sehr klarem Wasser deutlich schlechter für Zander und…"
+  },
+  {
+   "regel": "J09",
+   "neue_quellen": [
+    "kwd1FEz_qzY",
+    "sfxhAmFjWPM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Bei sehr warmem Wasser Stellen mit Strömung und Bewegung (Wehr, Brücken) wegen Sauerstoff… | Brücken ziehen Zander an: Schattenbereiche mit Kleinfischen im Hellen, Futter und Insekten…"
+  },
+  {
+   "regel": "P05",
+   "neue_quellen": [
+    "kwd1FEz_qzY"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Bei sehr warmem Wasser Stellen mit Strömung und Bewegung (Wehr, Brücken) wegen Sauerstoff…"
+  },
+  {
+   "regel": "T14",
+   "neue_quellen": [
+    "kwd1FEz_qzY"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Bei sehr warmem Wasser Stellen mit Strömung und Bewegung (Wehr, Brücken) wegen Sauerstoff…"
+  },
+  {
+   "regel": "J14",
+   "neue_quellen": [
+    "2JztsJLXE1k",
+    "7oHS4GlDfCU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Barsche standen auf den Winterplätzen in 6 bis 8 m direkt bei großen Futterfischschwärmen; | Große Barsche stehen nur an wenigen Stellen: zuerst Futterfisch finden (Kanten, an die Wind…"
+  },
+  {
+   "regel": "Q04",
+   "neue_quellen": [
+    "2JztsJLXE1k"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Barsche standen auf den Winterplätzen in 6 bis 8 m direkt bei großen Futterfischschwärmen;"
+  },
+  {
+   "regel": "X05",
+   "neue_quellen": [
+    "2JztsJLXE1k"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Auch am Barschplatz im klaren Wasser nehmen Hechte den Jig;"
+  },
+  {
+   "regel": "L07",
+   "neue_quellen": [
+    "LHx2_DgBZnA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Auf Satellitenbild (Google und Apple vergleichen) lohnen Kanten durch Farbwechsel (hell zu…"
+  },
+  {
+   "regel": "N06",
+   "neue_quellen": [
+    "LHx2_DgBZnA",
+    "RUA29nns1H4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Neue Gewässer am besten im Frühjahr oder Herbst testen; | Im Winter sind etwa 95 % eines Sees fischleer;"
+  },
+  {
+   "regel": "S04",
+   "neue_quellen": [
+    "LHx2_DgBZnA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Verschiedene Gummimischungen und Köderfarben (Natur gegen Schockfarbe, Fire Tiger gegen…"
+  },
+  {
+   "regel": "H06",
+   "neue_quellen": [
+    "UQGYKwsMOLc",
+    "pAcoX1DFAjA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Große Hechte halten sich in großen Seen oft ganzjährig im Freiwasser über tiefem Wasser auf… | Lieblingsplatz des Autors: Flachwasser mit Kraut (ca"
+  },
+  {
+   "regel": "X28",
+   "neue_quellen": [
+    "UQGYKwsMOLc",
+    "pAcoX1DFAjA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Große Hechte halten sich in großen Seen oft ganzjährig im Freiwasser über tiefem Wasser auf… | Swimbaits (Softbait, ca"
+  },
+  {
+   "regel": "L02",
+   "neue_quellen": [
+    "UQGYKwsMOLc",
+    "7oHS4GlDfCU",
+    "ygxy4VzVS5I"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Freiwasser an Kanten, Tiefenübergängen und flacheren Rücken orientieren (Fänge lagen auf… | Große Barsche stehen nur an wenigen Stellen: zuerst Futterfisch finden (Kanten, an die Wind…"
+  },
+  {
+   "regel": "L10",
+   "neue_quellen": [
+    "UQGYKwsMOLc",
+    "RUA29nns1H4",
+    "7oHS4GlDfCU",
+    "3m16gh04qtY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Freiwasser an Kanten, Tiefenübergängen und flacheren Rücken orientieren (Fänge lagen auf… | Im Winter sind etwa 95 % eines Sees fischleer;"
+  },
+  {
+   "regel": "H01",
+   "neue_quellen": [
+    "UQGYKwsMOLc"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Köder erst sinken lassen und stufenweise immer höher durch die Wassersäule fischen, um die…"
+  },
+  {
+   "regel": "H09",
+   "neue_quellen": [
+    "UQGYKwsMOLc"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Köder erst sinken lassen und stufenweise immer höher durch die Wassersäule fischen, um die…"
+  },
+  {
+   "regel": "X71",
+   "neue_quellen": [
+    "RUA29nns1H4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Entweder groß und langsam (20 cm und mehr) als leichte Beute, weil sich Fische im Winter…"
+  },
+  {
+   "regel": "X72",
+   "neue_quellen": [
+    "RUA29nns1H4",
+    "ygxy4VzVS5I",
+    "aiM0yghTJnI",
+    "ayKVXJFhAmA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Entweder groß und langsam (20 cm und mehr) als leichte Beute, weil sich Fische im Winter… | Mit einem spitzen Darter-Jigkopf und Shad mit V-Schwanz kräftige Schläge in die Rute geben:…"
+  },
+  {
+   "regel": "K06",
+   "neue_quellen": [
+    "RUA29nns1H4",
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Häfen ziehen Hechte im Winter an (wärmer, Schutz, friert nicht zu); | Im Winter ziehen sich Fische häufig in die Städte (Kanal/Hafen) zurück;"
+  },
+  {
+   "regel": "X77",
+   "neue_quellen": [
+    "RUA29nns1H4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Häfen ziehen Hechte im Winter an (wärmer, Schutz, friert nicht zu);"
+  },
+  {
+   "regel": "K02",
+   "neue_quellen": [
+    "sfxhAmFjWPM",
+    "obAMvu4tvjM",
+    "aiM0yghTJnI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Spundwände sind Zander-Spots, weil dort Bewuchs, Krebstierchen und Kleinfische stehen; | Steinpackung ist ein langgezogener Hotspot mit Krebsen, Grundeln und Kleinfisch;"
+  },
+  {
+   "regel": "K08",
+   "neue_quellen": [
+    "sfxhAmFjWPM",
+    "obAMvu4tvjM",
+    "aiM0yghTJnI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Spundwände sind Zander-Spots, weil dort Bewuchs, Krebstierchen und Kleinfische stehen; | Steinpackung ist ein langgezogener Hotspot mit Krebsen, Grundeln und Kleinfisch;"
+  },
+  {
+   "regel": "X54",
+   "neue_quellen": [
+    "sfxhAmFjWPM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Spundwände sind Zander-Spots, weil dort Bewuchs, Krebstierchen und Kleinfische stehen;"
+  },
+  {
+   "regel": "K04",
+   "neue_quellen": [
+    "sfxhAmFjWPM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Steinpackungen sind noch ergiebiger als Spundwände, aber schwerer zu befischen (Hänger,…"
+  },
+  {
+   "regel": "K09",
+   "neue_quellen": [
+    "sfxhAmFjWPM",
+    "obAMvu4tvjM",
+    "aiM0yghTJnI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Steinpackungen sind noch ergiebiger als Spundwände, aber schwerer zu befischen (Hänger,… | Steinpackung ist ein langgezogener Hotspot mit Krebsen, Grundeln und Kleinfisch;"
+  },
+  {
+   "regel": "K07",
+   "neue_quellen": [
+    "sfxhAmFjWPM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Brücken ziehen Zander an: Schattenbereiche mit Kleinfischen im Hellen, Futter und Insekten…"
+  },
+  {
+   "regel": "G05",
+   "neue_quellen": [
+    "sfxhAmFjWPM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Brücken ziehen Zander an: Schattenbereiche mit Kleinfischen im Hellen, Futter und Insekten… | Strömungskanten sind Nr"
+  },
+  {
+   "regel": "P03",
+   "neue_quellen": [
+    "sfxhAmFjWPM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Strömungskanten sind Nr"
+  },
+  {
+   "regel": "G01",
+   "neue_quellen": [
+    "sfxhAmFjWPM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Strömungskanten sind Nr"
+  },
+  {
+   "regel": "G04",
+   "neue_quellen": [
+    "sfxhAmFjWPM",
+    "aiM0yghTJnI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Strömungskanten sind Nr | Stellen mit Strukturwechsel suchen: Übergang Spundwand zu Steinpackung, Kreuzungen,…"
+  },
+  {
+   "regel": "L02",
+   "neue_quellen": [
+    "sfxhAmFjWPM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im See sind Kanten (steil von flach zu tief) mit Kiesgrund (mit schwerem Blei am Echolot…"
+  },
+  {
+   "regel": "L37",
+   "neue_quellen": [
+    "sfxhAmFjWPM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im See sind Kanten (steil von flach zu tief) mit Kiesgrund (mit schwerem Blei am Echolot…"
+  },
+  {
+   "regel": "L35",
+   "neue_quellen": [
+    "LvqQ1ZIYgtA",
+    "pAcoX1DFAjA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Sommer sind warme, bedeckte und windige Tage die besten für Hecht: Wellen brechen das… | Lieblingsplatz des Autors: Flachwasser mit Kraut (ca"
+  },
+  {
+   "regel": "L35",
+   "neue_quellen": [
+    "LvqQ1ZIYgtA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Sommer Hechte an krautigen Stellen mit Versteckmöglichkeit suchen: über und neben…"
+  },
+  {
+   "regel": "L29",
+   "neue_quellen": [
+    "LvqQ1ZIYgtA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Sommer Hechte an krautigen Stellen mit Versteckmöglichkeit suchen: über und neben…"
+  },
+  {
+   "regel": "T12",
+   "neue_quellen": [
+    "LvqQ1ZIYgtA",
+    "ayKVXJFhAmA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Sommer kleinere Köder (12 bis 20 cm statt 20 bis 25 cm wie im Herbst/Winter) und… | Beim normalen Gewässer zu große Köder meiden: meist 3-4 Zoll (ca"
+  },
+  {
+   "regel": "X27",
+   "neue_quellen": [
+    "LvqQ1ZIYgtA",
+    "ayKVXJFhAmA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Sommer kleinere Köder (12 bis 20 cm statt 20 bis 25 cm wie im Herbst/Winter) und… | Beim normalen Gewässer zu große Köder meiden: meist 3-4 Zoll (ca"
+  },
+  {
+   "regel": "W14",
+   "neue_quellen": [
+    "UJJPHL5tGpI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Wind ist positiv: Sauerstoffeintrag, Futter von Ufer/Bäumen ins Wasser, gebrochenes Licht…"
+  },
+  {
+   "regel": "W12",
+   "neue_quellen": [
+    "UJJPHL5tGpI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Wind ist positiv: Sauerstoffeintrag, Futter von Ufer/Bäumen ins Wasser, gebrochenes Licht…"
+  },
+  {
+   "regel": "W02",
+   "neue_quellen": [
+    "UJJPHL5tGpI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Auf großen Gewässern sammelt sich Futter am angewehten Ufer und die Fische stehen dort;"
+  },
+  {
+   "regel": "W04",
+   "neue_quellen": [
+    "UJJPHL5tGpI"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Ostwind schlechter Ruf ist begründet über das mitgebrachte Wetter: im Winter Kälte, im…"
+  },
+  {
+   "regel": "W22",
+   "neue_quellen": [
+    "UJJPHL5tGpI"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Ostwind schlechter Ruf ist begründet über das mitgebrachte Wetter: im Winter Kälte, im…"
+  },
+  {
+   "regel": "J07",
+   "neue_quellen": [
+    "obAMvu4tvjM"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Steinpackung ist ein langgezogener Hotspot mit Krebsen, Grundeln und Kleinfisch;"
+  },
+  {
+   "regel": "X52",
+   "neue_quellen": [
+    "obAMvu4tvjM",
+    "aiM0yghTJnI"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Gummifische an Jigkopf sowie Texas- und Carolina-Rig sind am Kanal-Grund hängerarm und… | Zander brauchen Zeit: Köder nicht zu hoch über den Kopf führen (mit Livescope gesehen),…"
+  },
+  {
+   "regel": "X53",
+   "neue_quellen": [
+    "obAMvu4tvjM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Gummifische an Jigkopf sowie Texas- und Carolina-Rig sind am Kanal-Grund hängerarm und…"
+  },
+  {
+   "regel": "X65",
+   "neue_quellen": [
+    "obAMvu4tvjM",
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Gummifische an Jigkopf sowie Texas- und Carolina-Rig sind am Kanal-Grund hängerarm und… | Dropshot mit Krebs-/Larven-/Creature-Imitaten (7-10 g nur bei Tiefe) ist in der Stadt oft…"
+  },
+  {
+   "regel": "L04",
+   "neue_quellen": [
+    "7oHS4GlDfCU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Große Barsche stehen nur an wenigen Stellen: zuerst Futterfisch finden (Kanten, an die Wind…"
+  },
+  {
+   "regel": "L09",
+   "neue_quellen": [
+    "7oHS4GlDfCU",
+    "3m16gh04qtY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Zum Suchen schnelle Köder verwenden (Spinner, Cicada, Crankbaits, Jerkbaits/Shads) und… | In strukturarmen Seen sind Steinfelder die Nummer-Eins-Struktur: Muscheln, Flohkrebse,…"
+  },
+  {
+   "regel": "X46",
+   "neue_quellen": [
+    "7oHS4GlDfCU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Zum Suchen schnelle Köder verwenden (Spinner, Cicada, Crankbaits, Jerkbaits/Shads) und…"
+  },
+  {
+   "regel": "D04",
+   "neue_quellen": [
+    "7oHS4GlDfCU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Beste Fressphase im Sommer morgens, abends auch gut;"
+  },
+  {
+   "regel": "D16",
+   "neue_quellen": [
+    "7oHS4GlDfCU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Beste Fressphase im Sommer morgens, abends auch gut;"
+  },
+  {
+   "regel": "J02",
+   "neue_quellen": [
+    "6kTspUcesDs",
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Nach der Laichzeit sind Hechte im schnell erwärmenden Flachwasser hungrig und aggressiv,… | In Bodengewässern (Brackwasser) stehen Hechte im Winter ganz flach in geschützten Buchten…"
+  },
+  {
+   "regel": "H08",
+   "neue_quellen": [
+    "6kTspUcesDs"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Nach der Laichzeit sind Hechte im schnell erwärmenden Flachwasser hungrig und aggressiv,… | Im Frühjahr kann Sonne im klaren Flachwasser gut funktionieren, ideal ist ein Sonne-Wolken-Mix;"
+  },
+  {
+   "regel": "X60",
+   "neue_quellen": [
+    "6kTspUcesDs"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Nach der Laichzeit sind Hechte im schnell erwärmenden Flachwasser hungrig und aggressiv,…"
+  },
+  {
+   "regel": "X12",
+   "neue_quellen": [
+    "6kTspUcesDs"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Suspendierender Twitchbait (ca"
+  },
+  {
+   "regel": "J27",
+   "neue_quellen": [
+    "6kTspUcesDs"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Frühjahr kann Sonne im klaren Flachwasser gut funktionieren, ideal ist ein Sonne-Wolken-Mix;"
+  },
+  {
+   "regel": "X20",
+   "neue_quellen": [
+    "6kTspUcesDs"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Vorfach dünn (ca"
+  },
+  {
+   "regel": "N02",
+   "neue_quellen": [
+    "2siNKxhUGHs"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Kurzzeitiger Luftdruckabfall (z"
+  },
+  {
+   "regel": "N08",
+   "neue_quellen": [
+    "2siNKxhUGHs"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Kurzzeitiger Luftdruckabfall (z"
+  },
+  {
+   "regel": "X14",
+   "neue_quellen": [
+    "DT5SJCH0-s0"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Beim Nachtangeln keine Lampe zum Wasser, Kontakt über die Rute halten;"
+  },
+  {
+   "regel": "G12",
+   "neue_quellen": [
+    "DT5SJCH0-s0"
+   ],
+   "status": "ergaenzt",
+   "notiz": "An Wehren/Schleusen stehen Zander auch in sehr starker Strömung;"
+  },
+  {
+   "regel": "P14",
+   "neue_quellen": [
+    "DT5SJCH0-s0",
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "An Wehren/Schleusen stehen Zander auch in sehr starker Strömung; | Strömungskanten an Hafen-/Mündungen und Wehren sind manche Winter zuverlässig Zanderstellen…"
+  },
+  {
+   "regel": "X57",
+   "neue_quellen": [
+    "m_gzaXBA658"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Bei Eiseskälte Mikro-Nedrig-Köder (kleine Würmer/Larven, 2-3 g Köpfe) und winzige Gummis am…"
+  },
+  {
+   "regel": "X38",
+   "neue_quellen": [
+    "m_gzaXBA658"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Bei Eiseskälte Mikro-Nedrig-Köder (kleine Würmer/Larven, 2-3 g Köpfe) und winzige Gummis am…"
+  },
+  {
+   "regel": "T11",
+   "neue_quellen": [
+    "m_gzaXBA658"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Winterbarsche und deren Beute sind träge: Köder mit viel Aktion oder flach liegende…"
+  },
+  {
+   "regel": "X22",
+   "neue_quellen": [
+    "m_gzaXBA658"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Winterbarsche und deren Beute sind träge: Köder mit viel Aktion oder flach liegende…"
+  },
+  {
+   "regel": "L11",
+   "neue_quellen": [
+    "ygxy4VzVS5I"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Einsatzorte: abbrechende Krautfelder, Berge, unter Fischschwärmen, flach (meist unter 5 m);"
+  },
+  {
+   "regel": "S06",
+   "neue_quellen": [
+    "aiM0yghTJnI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Stellen mit Strukturwechsel suchen: Übergang Spundwand zu Steinpackung, Kreuzungen,…"
+  },
+  {
+   "regel": "D22",
+   "neue_quellen": [
+    "aiM0yghTJnI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Zander sind nachtaktiv: in den meisten Gewässern fing der Autor 99 % im Dunkeln;"
+  },
+  {
+   "regel": "D23",
+   "neue_quellen": [
+    "aiM0yghTJnI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Zander sind nachtaktiv: in den meisten Gewässern fing der Autor 99 % im Dunkeln;"
+  },
+  {
+   "regel": "D01",
+   "neue_quellen": [
+    "aiM0yghTJnI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Zander sind nachtaktiv: in den meisten Gewässern fing der Autor 99 % im Dunkeln;"
+  },
+  {
+   "regel": "S02",
+   "neue_quellen": [
+    "aiM0yghTJnI",
+    "3m16gh04qtY"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Zander sind nachtaktiv: in den meisten Gewässern fing der Autor 99 % im Dunkeln; | Zander brauchen trübes Wasser zum Vermehren und Jagen;"
+  },
+  {
+   "regel": "Z01",
+   "neue_quellen": [
+    "aiM0yghTJnI",
+    "Yf3LmZx5c20"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Zander brauchen Zeit: Köder nicht zu hoch über den Kopf führen (mit Livescope gesehen),… | Beim Vertikalangeln Köder 30-50 cm über Grund fast stillstehen lassen (Bootsbewegung…"
+  },
+  {
+   "regel": "X69",
+   "neue_quellen": [
+    "aiM0yghTJnI",
+    "Yf3LmZx5c20"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Zander brauchen Zeit: Köder nicht zu hoch über den Kopf führen (mit Livescope gesehen),… | Beim Vertikalangeln Köder 30-50 cm über Grund fast stillstehen lassen (Bootsbewegung…"
+  },
+  {
+   "regel": "X75",
+   "neue_quellen": [
+    "aiM0yghTJnI"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Langsames, stumpfes Durchleiern von Suspender-Wobblern bringt mehr Bisse als Twitchen: bei…"
+  },
+  {
+   "regel": "X55",
+   "neue_quellen": [
+    "aiM0yghTJnI"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Langsames, stumpfes Durchleiern von Suspender-Wobblern bringt mehr Bisse als Twitchen: bei…"
+  },
+  {
+   "regel": "J19",
+   "neue_quellen": [
+    "3m16gh04qtY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im flachen trüben Natursee standen Zander noch flach (2-3 m) an Schilf und kleinen Plateaus…"
+  },
+  {
+   "regel": "Z05",
+   "neue_quellen": [
+    "3m16gh04qtY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im flachen trüben Natursee standen Zander noch flach (2-3 m) an Schilf und kleinen Plateaus…"
+  },
+  {
+   "regel": "L30",
+   "neue_quellen": [
+    "3m16gh04qtY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im flachen trüben Natursee standen Zander noch flach (2-3 m) an Schilf und kleinen Plateaus… | Im Winter stehen Zander im See in den tiefsten Löchern (leichter zu finden);"
+  },
+  {
+   "regel": "K04",
+   "neue_quellen": [
+    "3m16gh04qtY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "In strukturarmen Seen sind Steinfelder die Nummer-Eins-Struktur: Muscheln, Flohkrebse,…"
+  },
+  {
+   "regel": "L61",
+   "neue_quellen": [
+    "3m16gh04qtY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Mit Side Imaging (Perspective-Modus) im Flachen einzelne Fische finden statt klassischem…"
+  },
+  {
+   "regel": "Q05",
+   "neue_quellen": [
+    "3m16gh04qtY"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Zander brauchen trübes Wasser zum Vermehren und Jagen;"
+  },
+  {
+   "regel": "L33",
+   "neue_quellen": [
+    "3m16gh04qtY"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Zander brauchen trübes Wasser zum Vermehren und Jagen;"
+  },
+  {
+   "regel": "J11",
+   "neue_quellen": [
+    "3m16gh04qtY",
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Winter stehen Zander im See in den tiefsten Löchern (leichter zu finden); | Im großen tiefen See stehen Fische mitten im Winter (Mitte Dezember bis Februar) meist nahe…"
+  },
+  {
+   "regel": "G04",
+   "neue_quellen": [
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Markante Stellen anwerfen: Einfahrten, Brücken, Bootsanleger, Stege, überhängende/ins…"
+  },
+  {
+   "regel": "G05",
+   "neue_quellen": [
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Markante Stellen anwerfen: Einfahrten, Brücken, Bootsanleger, Stege, überhängende/ins…"
+  },
+  {
+   "regel": "J09",
+   "neue_quellen": [
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Markante Stellen anwerfen: Einfahrten, Brücken, Bootsanleger, Stege, überhängende/ins…"
+  },
+  {
+   "regel": "L38",
+   "neue_quellen": [
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Markante Stellen anwerfen: Einfahrten, Brücken, Bootsanleger, Stege, überhängende/ins…"
+  },
+  {
+   "regel": "X48",
+   "neue_quellen": [
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Dropshot mit Krebs-/Larven-/Creature-Imitaten (7-10 g nur bei Tiefe) ist in der Stadt oft…"
+  },
+  {
+   "regel": "X24",
+   "neue_quellen": [
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Dropshot mit Krebs-/Larven-/Creature-Imitaten (7-10 g nur bei Tiefe) ist in der Stadt oft…"
+  },
+  {
+   "regel": "X54",
+   "neue_quellen": [
+    "DcPs6Z4U_EM",
+    "Yf3LmZx5c20"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Vertikalangeln an tiefer Spundwand (ab ca | Schwebender/suspendierender kleiner Crankbait entlang der Spundwand ziehen, Stopps einbauen;"
+  },
+  {
+   "regel": "K07",
+   "neue_quellen": [
+    "DcPs6Z4U_EM",
+    "Yf3LmZx5c20"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Vertikalangeln an tiefer Spundwand (ab ca | Spundwände sind für Vertikalangeln am Ufer prädestiniert: langsam abgehen, alle paar…"
+  },
+  {
+   "regel": "K08",
+   "neue_quellen": [
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Vertikalangeln an tiefer Spundwand (ab ca"
+  },
+  {
+   "regel": "K09",
+   "neue_quellen": [
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Schwebender/suspendierender kleiner Crankbait entlang der Spundwand ziehen, Stopps einbauen;"
+  },
+  {
+   "regel": "X67",
+   "neue_quellen": [
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Schwebender/suspendierender kleiner Crankbait entlang der Spundwand ziehen, Stopps einbauen;"
+  },
+  {
+   "regel": "J22",
+   "neue_quellen": [
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Winter ziehen sich Fische häufig in die Städte (Kanal/Hafen) zurück;"
+  },
+  {
+   "regel": "G13",
+   "neue_quellen": [
+    "DcPs6Z4U_EM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Winter ziehen sich Fische häufig in die Städte (Kanal/Hafen) zurück;"
+  },
+  {
+   "regel": "J04",
+   "neue_quellen": [
+    "pAcoX1DFAjA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Lieblingsplatz des Autors: Flachwasser mit Kraut (ca"
+  },
+  {
+   "regel": "L41",
+   "neue_quellen": [
+    "pAcoX1DFAjA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Lieblingsplatz des Autors: Flachwasser mit Kraut (ca"
+  },
+  {
+   "regel": "J01",
+   "neue_quellen": [
+    "pAcoX1DFAjA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Direkt nach der Schonzeit stehen Hechte superflach (ab ca"
+  },
+  {
+   "regel": "L14",
+   "neue_quellen": [
+    "pAcoX1DFAjA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "In großen tiefen Seen können Hechte im Freiwasser (ab ca"
+  },
+  {
+   "regel": "X116",
+   "neue_quellen": [
+    "pAcoX1DFAjA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Swimbaits (Softbait, ca"
+  },
+  {
+   "regel": "X11",
+   "neue_quellen": [
+    "ayKVXJFhAmA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Köderführung ständig variieren: im Winter passiv am Grund (Dropshot, Texas, Ned), im Sommer…"
+  },
+  {
+   "regel": "X15",
+   "neue_quellen": [
+    "ayKVXJFhAmA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Immer Fluorocarbon-Vorfach (ca"
+  },
+  {
+   "regel": "X05",
+   "neue_quellen": [
+    "ayKVXJFhAmA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Immer Fluorocarbon-Vorfach (ca"
+  },
+  {
+   "regel": "X50",
+   "neue_quellen": [
+    "ayKVXJFhAmA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Immer Fluorocarbon-Vorfach (ca"
+  },
+  {
+   "regel": "X16",
+   "neue_quellen": [
+    "ayKVXJFhAmA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Beim normalen Gewässer zu große Köder meiden: meist 3-4 Zoll (ca"
+  },
+  {
+   "regel": "X90",
+   "neue_quellen": [
+    "ayKVXJFhAmA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Wenn ein Gewässer keine Barsche über ca"
+  },
+  {
+   "regel": "X111",
+   "neue_quellen": [
+    "ayKVXJFhAmA"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Wenn ein Gewässer keine Barsche über ca"
+  },
+  {
+   "regel": "G13",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Winter ziehen sich Fische (Weißfische, Räuber) in ruhige, strömungsarme oder wärmere…"
+  },
+  {
+   "regel": "P14",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Winter ziehen sich Fische (Weißfische, Räuber) in ruhige, strömungsarme oder wärmere…"
+  },
+  {
+   "regel": "K11",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Winter ziehen sich Fische (Weißfische, Räuber) in ruhige, strömungsarme oder wärmere…"
+  },
+  {
+   "regel": "P08",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Strömungskanten an Hafen-/Mündungen und Wehren sind manche Winter zuverlässig Zanderstellen…"
+  },
+  {
+   "regel": "G09",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Strömungskanten an Hafen-/Mündungen und Wehren sind manche Winter zuverlässig Zanderstellen…"
+  },
+  {
+   "regel": "T26",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Bei Wassertemperaturen unter 4 °C stehen Fische am Grund (dort ca"
+  },
+  {
+   "regel": "J10",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Bei Wassertemperaturen unter 4 °C stehen Fische am Grund (dort ca"
+  },
+  {
+   "regel": "Z03",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Bei Wassertemperaturen unter 4 °C stehen Fische am Grund (dort ca | Zander und Hecht gehen ab Dezember/Januar bis Mitte Februar (Zander später als Hecht) in…"
+  },
+  {
+   "regel": "L27",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im großen tiefen See stehen Fische mitten im Winter (Mitte Dezember bis Februar) meist nahe…"
+  },
+  {
+   "regel": "Z08",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im großen tiefen See stehen Fische mitten im Winter (Mitte Dezember bis Februar) meist nahe…"
+  },
+  {
+   "regel": "Q03",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im großen tiefen See stehen Fische mitten im Winter (Mitte Dezember bis Februar) meist nahe…"
+  },
+  {
+   "regel": "T04",
+   "neue_quellen": [
+    "TPzzFUPdlh4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Zander und Hecht gehen ab Dezember/Januar bis Mitte Februar (Zander später als Hecht) in…"
+  }
+ ],
+ "widersprueche": [
+  {
+   "regeln": [
+    "D21"
+   ],
+   "video_id": "LvqQ1ZIYgtA",
+   "video": "Hechtangeln im Hochsommer So habt ihr trotzdem Erfog!",
+   "link": "https://www.youtube.com/watch?v=LvqQ1ZIYgtA",
+   "fisch": "hecht",
+   "notiz": "D21: große Hechte schlafen aus und beginnen später; hier wird gerade der frühe Morgen und die Nacht empfohlen, abhängig vom Gewässer.",
+   "aussage": "Sehr früh aufstehen (ab 4 bis 5 Uhr am Wasser) und abends angeln, weil tagsüber bei Hitze schwierig; auch nachts mitten in der Dunkelheit (z. B. 3 Uhr) lief es an manchen Gewässern, wenn Hechte tagsüber nicht bissen, dann mit auffälligen, UV-aktiven Ködern und etwas leichterem Gerät.",
+   "einordnung": "mehrfach/mittel; Gewässer Brandenburg; Übertragbarkeit NL gut"
+  },
+  {
+   "regeln": [
+    "N03"
+   ],
+   "video_id": "DT5SJCH0-s0",
+   "video": "SO fangt ihr Zander im Dunkeln",
+   "link": "https://www.youtube.com/watch?v=DT5SJCH0-s0",
+   "fisch": "zander",
+   "notiz": "N03: drei Tage vor bis zwei nach Vollmond für große Hechte und Zander; hier gegenteilige Erfahrung (Einzelfall)",
+   "aussage": "Bei 100 % Vollmond liefen Bisse und Ausstiege schlecht; der Autor hat nie bessere, eher schlechtere Fänge bei Vollmond erlebt.",
+   "einordnung": "einzelfall/mittel; Gewässer Deutschland (Spree/Berlin); Übertragbarkeit NL gut"
+  },
+  {
+   "regeln": [
+    "X72",
+    "X76"
+   ],
+   "video_id": "pAcoX1DFAjA",
+   "video": "Vermeide UNBEDINGT diese 5 FEHLER beim Hechtangeln",
+   "link": "https://www.youtube.com/watch?v=pAcoX1DFAjA",
+   "fisch": "hecht",
+   "notiz": "X72: Hecht wechselhaft/Pausen als Superreiz; hier das Gegenteil bei trägen Hechten (Einzelmeinung mit Livescope-Beobachtung)",
+   "aussage": "Stumpfes gleichmäßiges Einleiern (Steady Retrieve) wirkt beim Hecht meist am besten: bei Stopps, Absinken oder Hochkommen drehen träge Hechte laut Livescope oft ab; auch Spinnerbait, Chatterbait und Jerkbait einfach durchkurbeln.",
+   "einordnung": "mehrfach/stark; Gewässer Deutschland (Berlin/Brandenburg); Übertragbarkeit NL gut"
+  }
+ ],
+ "abgleich_startregeln": [],
+ "einzelbelege_ohne_regel": [
+  {
+   "video_id": "-ecunxcTPbc",
+   "link": "https://www.youtube.com/watch?v=-ecunxcTPbc",
+   "fisch": "barsch",
+   "kategorie": "struktur",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "aussage": "Barsche standen an einer Kante von 0,5 auf etwa 4 m mit viel Windströmung; die großen Fische in 2 bis 3 m.",
+   "gewaesser_land": "Bodden Stralsund",
+   "uebertragbar_nl": "eingeschraenkt"
+  },
+  {
+   "video_id": "-ecunxcTPbc",
+   "link": "https://www.youtube.com/watch?v=-ecunxcTPbc",
+   "fisch": "barsch",
+   "kategorie": "koeder",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "aussage": "Als Alternative funktionieren laute Lipless-Cranks (rasselnd); an manchen Tagen top, an anderen gar nicht. Farben: Blau-Weiß, Motoroil, abends knallige Farben.",
+   "gewaesser_land": "Bodden Stralsund",
+   "uebertragbar_nl": "eingeschraenkt"
+  },
+  {
+   "video_id": "TtVG6xdXNq4",
+   "link": "https://www.youtube.com/watch?v=TtVG6xdXNq4",
+   "fisch": "barsch",
+   "kategorie": "struktur",
+   "gewaessertyp": [
+    "see",
+    "kiesgrube"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "aussage": "Große Barsche brauchen Laichstrukturen (Schilf, Totholz, Bäume im Wasser, Kraut) und eine abwechslungsreiche Gewässerstruktur mit Kanten und Bergen; Baggerseen bieten das oft.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "TtVG6xdXNq4",
+   "link": "https://www.youtube.com/watch?v=TtVG6xdXNq4",
+   "fisch": "barsch",
+   "kategorie": "sonstiges",
+   "gewaessertyp": [
+    "see",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "aussage": "Gewässer, die von Pächtern/Berufsfischern statt Verbänden bewirtschaftet werden, haben nach Einschätzung des Sprechers oft bessere Bestände; Flussmündungen und Brackwasser wie das Rheindelta in Holland haben extrem gute Barschbestände.",
+   "gewaesser_land": "Deutschland/Holland",
+   "uebertragbar_nl": "eingeschraenkt"
+  },
+  {
+   "video_id": "t1y2l6UZsoY",
+   "link": "https://www.youtube.com/watch?v=t1y2l6UZsoY",
+   "fisch": "zander",
+   "kategorie": "koeder",
+   "gewaessertyp": [
+    "kanal",
+    "fluss_gross",
+    "see"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "aussage": "Nachts bringt UV laut Sprecher nichts Messbares (Mond reflektiert maximal etwa 3 % der Sonnen-UV); eher zählen dunkle Farben oder Grün/Gelb, die Zander gut wahrnehmen, vor allem wenn Laternen oder Mondlicht ins Wasser fallen.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "t1y2l6UZsoY",
+   "link": "https://www.youtube.com/watch?v=t1y2l6UZsoY",
+   "fisch": "hecht",
+   "kategorie": "koeder",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "aussage": "Fire-Tiger-Dekor fängt Hechte im Freiwasser gut, weil sie die Köder über etwa 10 m sehen und gezielt angreifen.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "SQrwjMJCsyg",
+   "link": "https://www.youtube.com/watch?v=SQrwjMJCsyg",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "aussage": "Die Bissqualität zeigt die Aktivität: aggressive Attacken vom Grund und Nachläufer bei hoher Aktivität, bei niedriger nur zaghafte Anstupser und Kontakte; ein Fisch nach abgebrochener Attacke kommt selten sofort wieder.",
+   "gewaesser_land": "Deutschland, See",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "SQrwjMJCsyg",
+   "link": "https://www.youtube.com/watch?v=SQrwjMJCsyg",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "aussage": "Ausdauer lohnt: Nach einem ganzen Tag mit nur einem Biss kam bei gleicher Wetterlage am Ende ein Großhecht um 1 m; Spots, an denen schon Großfische kamen, erneut anwerfen.",
+   "gewaesser_land": "Deutschland, See",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "2JztsJLXE1k",
+   "link": "https://www.youtube.com/watch?v=2JztsJLXE1k",
+   "fisch": "barsch",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "herbst"
+   ],
+   "aussage": "Das Carolina-Rig lief bei 14 °C und aktiven Fischen nicht; der Sprecher hält es für eine langsame Methode, die erst bei kälterem Wasser oder bei Krebsfressern punktet.",
+   "gewaesser_land": "Brandenburg",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "LHx2_DgBZnA",
+   "link": "https://www.youtube.com/watch?v=LHx2_DgBZnA",
+   "fisch": "hecht",
+   "kategorie": "standplatz",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "aussage": "Vom Ufer sind kleinere Gewässer besser, weil große Seen Berge, Krautbänke und Freiwasserfische außerhalb der Reichweite haben; Bäume und Seerosen lassen sich vom Ufer oder mit Wathose befischen, Schilfkanten dagegen kaum.",
+   "gewaesser_land": "Brandenburg",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "LHx2_DgBZnA",
+   "link": "https://www.youtube.com/watch?v=LHx2_DgBZnA",
+   "fisch": "hecht",
+   "kategorie": "standplatz",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "aussage": "Große Hechte sind oft im Freiwasser unterwegs; mit Echolot Fischschwärme oder Löcher im Freiwasser suchen, auch Angler, die mitten auf dem See stehen, zeigen oft einen Berg an.",
+   "gewaesser_land": "Brandenburg",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "UJJPHL5tGpI",
+   "link": "https://www.youtube.com/watch?v=UJJPHL5tGpI",
+   "fisch": "zander",
+   "kategorie": "wind",
+   "gewaessertyp": [
+    "kuestengewaesser",
+    "brackwasser"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "aussage": "Bei Brackwasser kann Wind zu viel Salzwasser in Buchten drücken; dann in kleine Buchten mit wenig Salz ausweichen, wo sich Süßwasserfische sammeln.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "eingeschraenkt"
+  },
+  {
+   "video_id": "7oHS4GlDfCU",
+   "link": "https://www.youtube.com/watch?v=7oHS4GlDfCU",
+   "fisch": "barsch",
+   "kategorie": "temperatur",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "aussage": "Zu Sommerbeginn ziehen Barsche in die warme Schicht, bei Abkühlung wieder tiefer; Sprungschicht per Thermometer als Hinweis.",
+   "gewaesser_land": "Deutschland (Seen)",
+   "uebertragbar_nl": "eingeschraenkt"
+  },
+  {
+   "video_id": "m_gzaXBA658",
+   "link": "https://www.youtube.com/watch?v=m_gzaXBA658",
+   "fisch": "barsch",
+   "kategorie": "standplatz",
+   "gewaessertyp": [
+    "see",
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "aussage": "Bei Frost sind nur wenige Stellen eisfrei; bewegte, eisfreie Stellen aufsuchen, Barsche stehen in ruhigen Bereichen ohne viel Strömung.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "DcPs6Z4U_EM",
+   "link": "https://www.youtube.com/watch?v=DcPs6Z4U_EM",
+   "fisch": "barsch",
+   "kategorie": "fischschutz",
+   "gewaessertyp": [
+    "kanal",
+    "hafen"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "aussage": "Fische mit nassen Händen anfassen, nicht auf trockenen Boden fallen lassen, Wasser nah erreichbar machen; Fisch sofort ins Wasser zurück, wenn nicht verwertet.",
+   "gewaesser_land": "Deutschland (Berlin), Holland (Amsterdam, Rotterdam)",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "Yf3LmZx5c20",
+   "link": "https://www.youtube.com/watch?v=Yf3LmZx5c20",
+   "fisch": "zander",
+   "kategorie": "koeder",
+   "gewaessertyp": [
+    "see",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "aussage": "Weiche Gummis (5-6 Zoll, V-Schwanz oder Shad) an 15-30 g Köpfen vom Boot, 10-20 g vom Ufer; leichte Köpfe erleichtern das Einsaugen; Baitcaster mit kurzer Rute (1,80 m) und Daumen für Tiefenausgleich.",
+   "gewaesser_land": "Deutschland (Ostsee/Strelasund, Berlin)",
+   "uebertragbar_nl": "gut"
+  }
+ ],
+ "pruefprotokoll_videos": [
+  {
+   "video_id": "N0DO1VAN8DI",
+   "titel": "3 Geheimtipps für Zander im Sommer und Spätsommer",
+   "url": "https://www.youtube.com/watch?v=N0DO1VAN8DI",
+   "typ": "tipps",
+   "zielfische": [
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland, Spree/Berlin-Brandenburg (klares Flusswasser)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Im Sommer fängt der Sprecher Zander vor allem nachts und ganz flach; schwebende Hardbaits mit langen Pausen sind die Köderwahl, Badestellen mit Kante sind Hotspots.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "MytC37z3ymg",
+   "titel": "ANGELN auf HECHT - SO klappt's 100% zum Saisonstart!",
+   "url": "https://www.youtube.com/watch?v=MytC37z3ymg",
+   "typ": "tipps",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland, Brandenburg (kleine bis große Gewässer, Frühjahr)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Hecht-Saisonstart im Frühjahr: flach und warm, Windseite, über dem Fisch angeln; Köder-Top-5 (Twitchbait, Softswimbait, Jerkbait, Spinnerbait, Swimbait), Führungen, Gerät und Gewässerrecherche per Satellit und Apps.",
+   "offen_erlaubnis": "Schonzeit Hecht: in Brandenburg laut Sprecher schon seit 1. April vorbei, bei den meisten erst am 1. Mai; Angelkarte/Bewirtschafter über App-Infos prüfen.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "-ecunxcTPbc",
+   "titel": "Barschangeln im Hochsommer - Aggressive Führung bringt den Erfolg",
+   "url": "https://www.youtube.com/watch?v=-ecunxcTPbc",
+   "typ": "tipps",
+   "zielfische": [
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland, Bodden bei Stralsund (Brackwasser, Aug/Sep)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Bei sehr klarem Wasser und aggressiven Barschen in 2 bis 3 m bringen deutlich zu schwere Köpfe und schnelles Kurbeln Bisse; Kante von 0,5 auf 4 m, Wind und Strömung.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "xqVROZCBf2s",
+   "titel": "DAS macht den Unterschied! Köderführung beim Hechtangeln im Winter",
+   "url": "https://www.youtube.com/watch?v=xqVROZCBf2s",
+   "typ": "tipps",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland, Brandenburg/Berlin (Seen, Flüsse), Mitte Januar",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Hecht im Winter bis etwa 10 °C Wasser: Softswimbait stumpf einleiern, Gummi faulenzen in der Tiefe, Jerkbait über die Rolle mit langen Pausen; Twitchbait aggressiv kurz vor und nach dem Laichen; typische Fehler sind zu tief fischen, falsches Tempo und fehlende Tiefenanpassung.",
+   "offen_erlaubnis": "Schonzeit Hecht je Bundesland unterschiedlich (Sprecher mahnt, die Landesgesetze im Auge zu behalten).",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "z2yy66EEgpM",
+   "titel": "DICKE WINTERBARSCHE - TOP 3 Tipps! (Köder, Spots,Technik)",
+   "url": "https://www.youtube.com/watch?v=z2yy66EEgpM",
+   "typ": "tipps",
+   "zielfische": [
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland, Brandenburg/Berlin (Häfen, kleine Seen), Winter",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Winterbarsche: kleine Gewässer und Häfen, tiefe Kanten in kleinen Seen, kleine Köder in knalligen Farben mit Duftstoff, Dropshot und langsame Grundführung; große Tiefen beim Zurücksetzen vorsichtig behandeln.",
+   "offen_erlaubnis": "Barsch: laut Sprecher keine Schonzeit; Laichbarsche im März werden trotzdem kritisch gesehen.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "TtVG6xdXNq4",
+   "titel": "Das beste Gewässer für Riesen-Barsche!",
+   "url": "https://www.youtube.com/watch?v=TtVG6xdXNq4",
+   "typ": "tipps",
+   "zielfische": [
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland/Holland allgemein (große, klare, tiefe Seen; Brackwasser)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Große Barsche findet man eher in großen, tiefen, klaren Gewässern mit Struktur zum Laichen, bevorzugt in nicht stark beangelten Pachtgewässern statt Vereinsgewässern; Flussmündungen und Brackwasser haben oft extrem gute Bestände.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "t1y2l6UZsoY",
+   "titel": "Die WAHRHEIT über UV-aktive Köder!",
+   "url": "https://www.youtube.com/watch?v=t1y2l6UZsoY",
+   "typ": "tipps",
+   "zielfische": [
+    "zander",
+    "hecht",
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland, Oder-Havel-Kanal (Winter, trübes Wasser)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "UV-aktive Köder wirken bei bedecktem Wetter und trübem Wasser; nachts bringt UV laut Sprecher kaum etwas (Mond liefert nur wenige Prozent UV), selbstleuchtende Köder lehnt er ab; Grün/Gelb ist für Zander die gute Farbe.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "kwd1FEz_qzY",
+   "titel": "Die beste Montage im Sommer für Zander und Barsch!",
+   "url": "https://www.youtube.com/watch?v=kwd1FEz_qzY",
+   "typ": "fangbericht",
+   "zielfische": [
+    "barsch",
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland, Berlin (Spree, Kupfergraben, Parkgewässer, Stadtangeln im Hochsommer)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Test des Bungee-Rigs (Dropshot mit Gummizug) beim Stadtangeln in Berlin im Hochsommer: viele kleine Barsche, Zander am Tag unwahrscheinlich; Strömung, Sauerstoff und Brückenschatten werden als Faktoren genannt.",
+   "offen_erlaubnis": "Fischereischein nötig (online machbar), nur beiläufig erwähnt.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "SQrwjMJCsyg",
+   "titel": "Diese APP sagt dir genau WANN die Fische beißen!!",
+   "url": "https://www.youtube.com/watch?v=SQrwjMJCsyg",
+   "typ": "fangbericht",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland, größerer See (Hechtangeln vom Boot, Sommer, wechselnde Wetterlage)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Praxistest einer Beißzeit-App an zwei Tagen: Die Stundenvorhersage traf nicht zu, bei Windstille und Sonne lief es für Hecht schlecht; Fazit: App nicht blind folgen, Durchhalten brachte den Fisch.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "2JztsJLXE1k",
+   "titel": "Drop Shot vs. Jig vs. Carolina Rig - DAS ist die BESTE TECHNIK für Barsche im Herbst!",
+   "url": "https://www.youtube.com/watch?v=2JztsJLXE1k",
+   "typ": "fangbericht",
+   "zielfische": [
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland, Brandenburg, tiefer See vom Boot (November, ungewöhnlich warm: 22 °C Luft, 14 °C Wasser)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Vergleichstest im warmen Spätherbst: Der Jig mit Shaker bringt die größeren Barsche in 6 bis 8 m, Dropshot viele kleine, Carolina-Rig fängt nichts; Hinweis auf Tiefenlimit beim Zurücksetzen.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "LHx2_DgBZnA",
+   "titel": "ERFOLG ist kein Zufall - Finde das BESTE Gewässer in deiner Nähe!",
+   "url": "https://www.youtube.com/watch?v=LHx2_DgBZnA",
+   "typ": "tipps",
+   "zielfische": [
+    "hecht",
+    "barsch",
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland/Berlin-Brandenburg (Seen), Aufnahme in England",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Gewässersuche über Karten und Satellitenbilder, Hinweise von Anglern; Uferstrukturen (Bäume, Seerosen, Schilf, Abbruchkanten), Erkunden im Frühjahr und Herbst, Köderfarben je Gewässer durchprobieren.",
+   "offen_erlaubnis": "Berlin: Angeln vom Boot/Schwimmhilfe gilt laut Sprecher als erlaubt, wenn nicht ausdrücklich verboten; Gewässerkarte/Erlaubnis vorher klären.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "UQGYKwsMOLc",
+   "titel": "Endlich Monsterhechte fangen - hier findest du sie!",
+   "url": "https://www.youtube.com/watch?v=UQGYKwsMOLc",
+   "typ": "tipps",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland, Brandenburg, großer See (ca. 300 ha) vom Boot, Freiwasserangeln",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Freiwasserangeln auf Großhechte vom Boot über tiefem Wasser: an Kanten und Tiefenübergängen, mit großen auffälligen Ködern, stufenweise Tiefen absuchen; beste Zeit Mai bis November.",
+   "offen_erlaubnis": "Schleppangeln (Trolling) ist laut Sprecher in vielen Gebieten nicht erlaubt; Boot-/Schleppregeln vor Ort klären.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "RUA29nns1H4",
+   "titel": "Fette WINTERHECHTE garantiert! 5 Tipps zum Hechtangeln im Winter!",
+   "url": "https://www.youtube.com/watch?v=RUA29nns1H4",
+   "typ": "tipps",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland, Brandenburg, See (ca. 300 ha) und Häfen im Winter",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Fünf Winter-Tipps: erst tief an Futterfischen, später ins Flache zum Laichen; große langsame oder kleine aggressive Köder; Köderfisch im Hafen; kleine Gewässer wählen.",
+   "offen_erlaubnis": "Schonzeit Hecht: in Brandenburg laut Sprecher teils ausgesetzt/je nach Gewässer; im Video nur kurz erwähnt.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "sfxhAmFjWPM",
+   "titel": "HOTSPOTS für Zander!",
+   "url": "https://www.youtube.com/watch?v=sfxhAmFjWPM",
+   "typ": "tipps",
+   "zielfische": [
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland, Berlin (Kupfergraben, Spree), Elbe, Kanäle, Seen; Verweis auf Rotterdam",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Die vier Lieblingsplätze des Sprechers auf Zander: Spundwände, Steinpackungen, Brücken mit Pfeilern und vor allem Strömungskanten; im See Kanten mit Kiesgrund und Schilfkanten.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "LvqQ1ZIYgtA",
+   "titel": "Hechtangeln im Hochsommer So habt ihr trotzdem Erfog!",
+   "url": "https://www.youtube.com/watch?v=LvqQ1ZIYgtA",
+   "typ": "tipps",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland, Brandenburg (Seen), Hochsommer bei etwa 30 °C",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Hecht im Hochsommer: bedeckt, warm und windig ist ideal; sehr früh oder nachts angeln, an Kraut und schattigen überhängenden Bäumen, kleinere Köder (12 bis 20 cm).",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "2siNKxhUGHs",
+   "titel": "Die WAHRHEIT über den Luftdruck beim Angeln",
+   "url": "https://www.youtube.com/watch?v=2siNKxhUGHs",
+   "typ": "tipps",
+   "zielfische": [
+    "zander",
+    "barsch",
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (Spree, Strelasund)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Luftdruck beeinflusst Raubfische stärker als Friedfische (Schwimmblase): konstanter Druck ca. 1010-1015 hPa über 2-3 Tage am besten, Änderungen über 10 hPa verschieben Standorte; Praxisbeispiel Strelasund bei über 1030 hPa.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "6kTspUcesDs",
+   "titel": "SO fangt ihr Hechte im Frühjahr!",
+   "url": "https://www.youtube.com/watch?v=6kTspUcesDs",
+   "typ": "tipps",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (Seen)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Hecht im Saisonstart (April/Mai): Twitchbait aggressiv mit harten Schlägen im erwärmten Flachwasser; Sonne-Wolken-Mix ideal; Titan-Spitze als Vorfach.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "DT5SJCH0-s0",
+   "titel": "SO fangt ihr Zander im Dunkeln",
+   "url": "https://www.youtube.com/watch?v=DT5SJCH0-s0",
+   "typ": "fangbericht",
+   "zielfische": [
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland (Spree/Berlin)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Nachtangeln auf Zander in der Spree bei Vollmond: schwarze Gummis haben nachts den besten Kontrast, Rute/Bremse hart, Schnur absenken statt Licht; Vollmond brachte schwache Bisse; Zander an Wehr/Schleuse in Strömung.",
+   "offen_erlaubnis": "Fischerlaubnis/Karte online über Plattform erwähnt (keine Details)",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "m_gzaXBA658",
+   "titel": "SO fangt ihr jetzt GANZ EINFACH dicke Winterbarsche",
+   "url": "https://www.youtube.com/watch?v=m_gzaXBA658",
+   "typ": "tipps",
+   "zielfische": [
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Bei extremer Kälte funktionieren Mikro-Nedrig/Wurm-Imitate mit kaum Aktion am Grund; Köder lange liegen lassen, eisfreie bewegte Stellen suchen.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "aiM0yghTJnI",
+   "titel": "SO fängt JEDER Zander! 5 Fehler die du vermeiden MUSST",
+   "url": "https://www.youtube.com/watch?v=aiM0yghTJnI",
+   "typ": "tipps",
+   "zielfische": [
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland (Havel-/Elbe-Region, Kanal) / Holland",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Fünf Fehler beim Zanderangeln: falsches Gewässer/falsche Stellen, falsche Tageszeit (nachts), zu hoch/zu tief, zu schnell/zu schwer (Absinkphase ca. 3 s), falsches Gerät.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "ygxy4VzVS5I",
+   "titel": "SO machst du träge Barsche ULTRA AGGRESSIV",
+   "url": "https://www.youtube.com/watch?v=ygxy4VzVS5I",
+   "typ": "tipps",
+   "zielfische": [
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Sommer-Barsch im klaren Freiwasser: Darter-Jigkopf mit Shad, harte Rutenschläge lassen den Köder schnell durchs Wasser schießen; Gummi am Kopf sicher fixieren.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "3m16gh04qtY",
+   "titel": "So einfach fängst Du JETZT Zander im See",
+   "url": "https://www.youtube.com/watch?v=3m16gh04qtY",
+   "typ": "fangbericht",
+   "zielfische": [
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland (Berlin/Brandenburg, flacher trüber See)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Zander im flachen, trüben See Ende September: Suspender-Wobbler (Laydown Minnow) flach durchgeleiert, Side Imaging zum Finden einzelner Fische; achtfach geflochtene Schnur ist leiser; Steine als Top-Struktur.",
+   "offen_erlaubnis": "Entnahme eines Küchenzanders erwähnt (Mindestmaß/Schonzeit nicht Thema)",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "DcPs6Z4U_EM",
+   "titel": "So fängst du IMMER in der Stadt",
+   "url": "https://www.youtube.com/watch?v=DcPs6Z4U_EM",
+   "typ": "tipps",
+   "zielfische": [
+    "barsch",
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland (Berlin), Holland (Amsterdam, Rotterdam)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Street Fishing: erst suchen (kleine Cranks, Spinner, 5-g-Gummi), dann Dropshot mit Krebs-/Larvenimitat an markanten Stellen; vertikal an tiefer Spundwand, schwebender Hardbait an der Spundwand entlang; Winter: Fische ziehen in die Städte.",
+   "offen_erlaubnis": "Gewässerkarte/Fischerlaubnis für Stadtgewässer am Anfang kurz erwähnt (Karte vorab klären)",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "UJJPHL5tGpI",
+   "titel": "Spielt die Windrichtung beim Angeln wirklich eine Rolle?",
+   "url": "https://www.youtube.com/watch?v=UJJPHL5tGpI",
+   "typ": "tipps",
+   "zielfische": [
+    "hecht",
+    "zander",
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland (Küste/Bodden erwähnt)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Wind ist grundsätzlich positiv (Sauerstoff, Futter, gebrochenes Licht); die Windrichtung wirkt vor allem über das mitgebrachte Wetter (Luftdruck, Temperatur); auf großen Gewässern sammeln sich Fische am angewehten Ufer.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "pAcoX1DFAjA",
+   "titel": "Vermeide UNBEDINGT diese 5 FEHLER beim Hechtangeln",
+   "url": "https://www.youtube.com/watch?v=pAcoX1DFAjA",
+   "typ": "tipps",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (Berlin/Brandenburg)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Hecht-Fehler: falsche Stellen (Flachwasser mit Kraut statt nur Schilfkante/Futterfischschwarm), falscher Köder/Hakengröße, Bremse zu offen, zu viel Köderführung (stumpf einleiern wirkt am besten).",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "ayKVXJFhAmA",
+   "titel": "Vermeide UNBEDINGT diese 5 Fehler beim Barschangeln",
+   "url": "https://www.youtube.com/watch?v=ayKVXJFhAmA",
+   "typ": "tipps",
+   "zielfische": [
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland (Berlin/Brandenburg)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Barsch-Fehler: Köderführung nicht variieren, Fluorocarbon-Vorfach fehlt, falsche Rute (bis 20 g reicht), falsches Gewässer für Großbarsche, zu große Köder.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "Yf3LmZx5c20",
+   "titel": "Vertikalangeln auf Zander",
+   "url": "https://www.youtube.com/watch?v=Yf3LmZx5c20",
+   "typ": "tipps",
+   "zielfische": [
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland (Ostsee/Strelasund, Berlin)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Vertikalangeln auf Zander vom Boot oder an Spundwänden: Köder 30-50 cm über Grund fast regungslos stehen lassen, nur ganz leicht bewegen; Bisse kommen hart, Rute fest halten.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "TPzzFUPdlh4",
+   "titel": "WO stehen die FISCHE im Winter",
+   "url": "https://www.youtube.com/watch?v=TPzzFUPdlh4",
+   "typ": "tipps",
+   "zielfische": [
+    "hecht",
+    "zander",
+    "barsch",
+    "karpfen"
+   ],
+   "land_gewaesser": "Deutschland (Ostsee/Strelasund, Berlin)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Winterstandplätze: Fische suchen die wärmsten/ruhigsten Stellen (Warmwassereinleitung, Häfen, Seitenarme, Strömungskanten, tiefe Löcher im See); Brackwasser: Hechte flach; ab Jan/Feb Vorlaichphase im Flachen.",
+   "offen_erlaubnis": "Schutzgebiete (Vögel) im Flachwasser nur an der Grenze beangelbar, Regelung gewässerspezifisch prüfen",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "obAMvu4tvjM",
+   "titel": "Warum Kanal-Angeln so krass erfolgreich ist",
+   "url": "https://www.youtube.com/watch?v=obAMvu4tvjM",
+   "typ": "tipps",
+   "zielfische": [
+    "zander",
+    "barsch",
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (Kanal)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Kanalangeln: Steinpackung und Übergang Spundwand/Steinpackung als Hotspots, Gummis an Texas-/Carolina-Rig am Grund, Hardbaits flach nachts, leichte Ruten 2,10-2,40 m.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "7oHS4GlDfCU",
+   "titel": "Wo stehen die GROßEN Barsche im See",
+   "url": "https://www.youtube.com/watch?v=7oHS4GlDfCU",
+   "typ": "tipps",
+   "zielfische": [
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland (Seen)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Große Barsche finden: erst Futterfisch finden (Kanten, Kraut), dann harte Struktur/Totholz/Berge, im Sommer die warme Schicht, Suchköder, beste Beißphase morgens.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  }
+ ],
+ "regeln": [
+  {
+   "id": "G34",
+   "kategorie": "standplatz_fluss",
+   "titel": "Badestellen sind Top-Spots: tagsüber stehen Zander an der Kante im Tiefen, abends kommen…",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "see",
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Flacher Strand mit dahinter abfallender Kante, Badebetrieb"
+   },
+   "aussage": "Badestellen sind Top-Spots: tagsüber stehen Zander an der Kante im Tiefen, abends kommen die Kleinfische im aufgewühlten Flachen und die Zander ziehen zum Fressen hoch. Auch Steinpackungen mit Flachbereich funktionieren so.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "N0DO1VAN8DI",
+     "titel": "3 Geheimtipps für Zander im Sommer und Spätsommer",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=N0DO1VAN8DI"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Berlin/Brandenburg; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X198",
+   "kategorie": "technik",
+   "titel": "Im Flachen nachts schwebende/suspendende Hardbaits statt Gummi: Köder ruhig stehen lassen,…",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "fluss_gross",
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Nachts im knietiefen Flachwasser"
+   },
+   "aussage": "Im Flachen nachts schwebende/suspendende Hardbaits statt Gummi: Köder ruhig stehen lassen, wenige Kurbelumdrehungen, dann lange Pause; die Bisse kommen in der Pause und sind brutal.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "N0DO1VAN8DI",
+     "titel": "3 Geheimtipps für Zander im Sommer und Spätsommer",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=N0DO1VAN8DI"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Spree, Brandenburg; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X199",
+   "kategorie": "technik",
+   "titel": "Mit dem Softswimbait stumpf einleiern, Tempo leicht variieren;",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Beim Köderführen mit Swimbait"
+   },
+   "aussage": "Mit dem Softswimbait stumpf einleiern, Tempo leicht variieren; Stoppen, Absinkenlassen oder Verlangsamen fanden Hechte (laut Livescope-Beobachtung) meist uninteressant. Auch Jerkbait und Spinnerbait nur über die Rolle führen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "MytC37z3ymg",
+     "titel": "ANGELN auf HECHT - SO klappt's 100% zum Saisonstart!",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=MytC37z3ymg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Brandenburg; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X200",
+   "kategorie": "technik",
+   "titel": "Mit Polbrille Nachläufer sehen: Nachläufer zeigen, dass an der Stelle Fische stehen;",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Beim Erkunden vom Ufer oder Boot"
+   },
+   "aussage": "Mit Polbrille Nachläufer sehen: Nachläufer zeigen, dass an der Stelle Fische stehen; dann Köder, Tempo oder Farbe variieren statt den Platz zu verlassen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "MytC37z3ymg",
+     "titel": "ANGELN auf HECHT - SO klappt's 100% zum Saisonstart!",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=MytC37z3ymg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Brandenburg; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X201",
+   "kategorie": "technik",
+   "titel": "Softswimbait: nur werfen, auf die richtige Tiefe sinken lassen und stumpf langsam…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Winter, träge Fische"
+   },
+   "aussage": "Softswimbait: nur werfen, auf die richtige Tiefe sinken lassen und stumpf langsam einleiern, kaum Stopps; wichtiger als die Führung ist die korrekte Tiefe. In der Tiefe lieber Jigkopf mit 5 bis 7 Kurbelumdrehungen zwischen den Absinkphasen (Faulenzen), nicht hart am Grund.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "xqVROZCBf2s",
+     "titel": "DAS macht den Unterschied! Köderführung beim Hechtangeln im Winter",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=xqVROZCBf2s"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Brandenburg; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: mehrfach, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X202",
+   "kategorie": "technik",
+   "titel": "Jerkbait (suspendierend) im Winter nur über die Rolle führen, langsam und mit langen Pausen…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Winter, Fische langsam"
+   },
+   "aussage": "Jerkbait (suspendierend) im Winter nur über die Rolle führen, langsam und mit langen Pausen im Flachbereich an Krautfeldern und ruhigen Buchten; schwebender Köder darf lange stehen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "xqVROZCBf2s",
+     "titel": "DAS macht den Unterschied! Köderführung beim Hechtangeln im Winter",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=xqVROZCBf2s"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Brandenburg; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X203",
+   "kategorie": "technik",
+   "titel": "Bungee-Rig (Dropshot mit Gummizug zwischen Köder und Blei): Köder tänzelt mit schnellen…",
+   "fischarten": [
+    "barsch"
+   ],
+   "gewaessertyp": [
+    "kanal",
+    "fluss_gross",
+    "hafen"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Wenig Platz in der Stadt, Hochsommer"
+   },
+   "aussage": "Bungee-Rig (Dropshot mit Gummizug zwischen Köder und Blei): Köder tänzelt mit schnellen Zupfern lange auf der Stelle über dem Grund; dazu schweres Blei (ca. 12 g) damit nur der Gummizug arbeitet und der Köder liegen bleibt. Bisse oft beim zackigen Führen; Fehlhakungen außen am Körper möglich.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "kwd1FEz_qzY",
+     "titel": "Die beste Montage im Sommer für Zander und Barsch!",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=kwd1FEz_qzY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Berlin (Spree); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X204",
+   "kategorie": "technik",
+   "titel": "Eine Beißzeit-App (Index 1 bis 10 pro Stunde) lag im Test nicht zuverlässig richtig: am…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Beißzeit-App mit Stundenwerten"
+   },
+   "aussage": "Eine Beißzeit-App (Index 1 bis 10 pro Stunde) lag im Test nicht zuverlässig richtig: am ersten Tag brach die Aktivität trotz Spitzenwert ab, am Folgetag bissen Hechte trotz Index 10 kaum; der Tagesindex taugt allenfalls als Tendenz. Wegen der App nicht auf das Angeln verzichten.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "SQrwjMJCsyg",
+     "titel": "Diese APP sagt dir genau WANN die Fische beißen!!",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=SQrwjMJCsyg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland, See; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: mehrfach, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "W31",
+   "kategorie": "wind",
+   "titel": "Als der Wind komplett einschlief und die Sonne rauskam, hörten die Hechtbisse schlagartig auf;",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Wind schläft ein, Sonne"
+   },
+   "aussage": "Als der Wind komplett einschlief und die Sonne rauskam, hörten die Hechtbisse schlagartig auf; Windstille mit Sonne nennt der Sprecher das Schlimmste für Hecht, für Barsch sei Sonne dagegen kein Problem.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "SQrwjMJCsyg",
+     "titel": "Diese APP sagt dir genau WANN die Fische beißen!!",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=SQrwjMJCsyg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland, See; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: mehrfach, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "J44",
+   "kategorie": "jahreszeit",
+   "titel": "Freiwasserangeln funktioniert am besten von Mai bis November;",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer,herbst"
+   ],
+   "bedingung": {
+    "text": "Mai bis November"
+   },
+   "aussage": "Freiwasserangeln funktioniert am besten von Mai bis November; auch bei schönem Wetter mit Sonne und kaum Wind, wenn das Flachwasser nicht mehr läuft, bringen Freiwasserhechte noch Fische.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "UQGYKwsMOLc",
+     "titel": "Endlich Monsterhechte fangen - hier findest du sie!",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=UQGYKwsMOLc"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Brandenburg; Übertragbarkeit auf NL/Westmünsterland: eingeschraenkt. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X205",
+   "kategorie": "technik",
+   "titel": "Der Abstand der Steinkante ist im Kanal gleichbleibend: Einmal über die Steinpackung…",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Kanal, Steinpackung"
+   },
+   "aussage": "Der Abstand der Steinkante ist im Kanal gleichbleibend: Einmal über die Steinpackung werfen, Hänger zeigen den Steinbeginn, dann 80 % der Zeit genau in dieser Entfernung fischen; oft reichen kurze Würfe direkt vor die Füße.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "obAMvu4tvjM",
+     "titel": "Warum Kanal-Angeln so krass erfolgreich ist",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=obAMvu4tvjM"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Kanal); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: mehrfach, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X206",
+   "kategorie": "technik",
+   "titel": "Gerät: Ruten 2,10-2,40 m, kurze Wurfweiten;",
+   "fischarten": [
+    "barsch"
+   ],
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Kanal, wenig Strömung"
+   },
+   "aussage": "Gerät: Ruten 2,10-2,40 m, kurze Wurfweiten; leicht (bis ca. 10 g) für Barsch, bis ca. 28 g für Zander/Hardbaits; für die Gegenseite 2,70 m/50 g; Strömung gering, daher leichte Köpfe.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "obAMvu4tvjM",
+     "titel": "Warum Kanal-Angeln so krass erfolgreich ist",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=obAMvu4tvjM"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Kanal); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: mehrfach, Stärke: schwach. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X207",
+   "kategorie": "technik",
+   "titel": "Kanäle bieten fast alle Raubfischarten (Hecht, Zander, Barsch, Wels) und können vereinzelt…",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Kanal"
+   },
+   "aussage": "Kanäle bieten fast alle Raubfischarten (Hecht, Zander, Barsch, Wels) und können vereinzelt Fische aus großen Flüssen aufnehmen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "obAMvu4tvjM",
+     "titel": "Warum Kanal-Angeln so krass erfolgreich ist",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=obAMvu4tvjM"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Kanal); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: schwach. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "N24",
+   "kategorie": "wetter",
+   "titel": "Stabiler, normaler Luftdruck (um 1010-1015 hPa über zwei bis drei Tage) ist die beste Basis;",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "see",
+    "fluss_gross",
+    "kuestengewaesser"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Luftdruck konstant über 2-3 Tage, ca. 1010-1015 hPa"
+   },
+   "aussage": "Stabiler, normaler Luftdruck (um 1010-1015 hPa über zwei bis drei Tage) ist die beste Basis; Änderungen von mehr als etwa 10 hPa verändern Verhalten und Standort der Raubfische.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "2siNKxhUGHs",
+     "titel": "Die WAHRHEIT über den Luftdruck beim Angeln",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=2siNKxhUGHs"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Spree, Strelasund); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "N25",
+   "kategorie": "wetter",
+   "titel": "Bei Luftdruck über 1030 hPa standen die Fische weit höher im Wasser und fraßen nicht;",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "kuestengewaesser"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Extremer Hochdruck über 1030 hPa"
+   },
+   "aussage": "Bei Luftdruck über 1030 hPa standen die Fische weit höher im Wasser und fraßen nicht; Zander und Barsch litten stärker als Hecht (Strelasund, Nachtbisse deutlich schlechter als eine Woche zuvor).",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "2siNKxhUGHs",
+     "titel": "Die WAHRHEIT über den Luftdruck beim Angeln",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=2siNKxhUGHs"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Spree, Strelasund); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: stark. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "N26",
+   "kategorie": "wetter",
+   "titel": "Raubfische (Zander, Barsch) können den Druck nur über die Schwimmblase ausgleichen und…",
+   "fischarten": [
+    "barsch"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Luftdruckänderung"
+   },
+   "aussage": "Raubfische (Zander, Barsch) können den Druck nur über die Schwimmblase ausgleichen und reagieren stärker als Karpfenartige; bei steigendem Druck steigen die Fische, bei fallendem gehen sie tiefer. In flachen Gewässern ist das schwieriger.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "2siNKxhUGHs",
+     "titel": "Die WAHRHEIT über den Luftdruck beim Angeln",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=2siNKxhUGHs"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Spree, Strelasund); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X208",
+   "kategorie": "technik",
+   "titel": "Nachts Schwarz als Köderfarbe: schwarz bietet unter Wasser den stärksten Kontrast gegen den…",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Nacht, Restlicht"
+   },
+   "aussage": "Nachts Schwarz als Köderfarbe: schwarz bietet unter Wasser den stärksten Kontrast gegen den helleren Himmel; UV-Farben wirken nachts kaum, weil kaum UV-Licht vorhanden ist.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "DT5SJCH0-s0",
+     "titel": "SO fangt ihr Zander im Dunkeln",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=DT5SJCH0-s0"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Spree/Berlin); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: mehrfach, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X209",
+   "kategorie": "technik",
+   "titel": "Für gute Zanderfänge lieber weiter zum Gewässer mit hoher Zanderdichte fahren als am nahen…",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "kanal",
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Gewässerwahl"
+   },
+   "aussage": "Für gute Zanderfänge lieber weiter zum Gewässer mit hoher Zanderdichte fahren als am nahen Kanal mit geringer Dichte ewig erfolglos fischen; nicht zu lange an einem Gewässer festhalten.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "aiM0yghTJnI",
+     "titel": "SO fängt JEDER Zander! 5 Fehler die du vermeiden MUSST",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=aiM0yghTJnI"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Havel-/Elbe-Region, Kanal) / Holland; Übertragbarkeit auf NL/Westmünsterland: eingeschraenkt. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X210",
+   "kategorie": "technik",
+   "titel": "Zanderrute: straff, geflochtene Schnur, leichte Spitze;",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "kanal",
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Gerät"
+   },
+   "aussage": "Zanderrute: straff, geflochtene Schnur, leichte Spitze; 2,40-2,70 m, 30-60 g Wurfgewicht reicht; am Kanal teils nur 5 g Köpfe bei 12-cm-Köder; Spinnrolle zum Jiggen statt Baitcaster.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "aiM0yghTJnI",
+     "titel": "SO fängt JEDER Zander! 5 Fehler die du vermeiden MUSST",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=aiM0yghTJnI"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Havel-/Elbe-Region, Kanal) / Holland; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: mehrfach, Stärke: schwach. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X211",
+   "kategorie": "technik",
+   "titel": "Im stillen See reagieren Zander empfindlicher auf Geräusche;",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "stiller See, kaum Strömung/Geräusche"
+   },
+   "aussage": "Im stillen See reagieren Zander empfindlicher auf Geräusche; achtfach geflochtene (glatte) Schnur ist deutlich leiser als vierfach und fing bei einem Vergleich im Boot wesentlich besser.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "3m16gh04qtY",
+     "titel": "So einfach fängst Du JETZT Zander im See",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=3m16gh04qtY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Berlin/Brandenburg, flacher trüber See); Übertragbarkeit auf NL/Westmünsterland: eingeschraenkt. Belegart: mehrfach, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X212",
+   "kategorie": "technik",
+   "titel": "Bremse beim Hechtangeln fest zudrehen (Schnur/Vorfach entsprechend stark), erst im Drill…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Anhieb"
+   },
+   "aussage": "Bremse beim Hechtangeln fest zudrehen (Schnur/Vorfach entsprechend stark), erst im Drill öffnen; zu kleine Haken ausschlitzen, Drilling muss links/rechts am Köder überstehen; Drilling vorne und hinten reicht.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "pAcoX1DFAjA",
+     "titel": "Vermeide UNBEDINGT diese 5 FEHLER beim Hechtangeln",
+     "kanal": "Angeln Maximal",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .txt",
+     "link": "https://www.youtube.com/watch?v=pAcoX1DFAjA"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Berlin/Brandenburg); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Angeln Maximal",
+    "sicherheit": "nur ein Video"
+   }
+  }
+ ]
+}

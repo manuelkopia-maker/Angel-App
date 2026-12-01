@@ -1,0 +1,2594 @@
+{
+ "meta": {
+  "titel": "Angel-App: Regeln aus Raubfisch 1x1 (Teil 12)",
+  "erstellt": "2026-12-01",
+  "quelle_kanaele": [
+   "Raubfisch 1x1"
+  ],
+  "transkripte_geprueft": 37,
+  "transkripte_mit_verwertbaren_aussagen": 35,
+  "aussagen_gesamt": 131,
+  "aussagen_neu_regel": 14,
+  "aussagen_neu_einzelfall_ohne_regel": 15,
+  "aussagen_neu_andere_fische": 15,
+  "bestehende_regeln_bestaetigt_oder_ergaenzt": 134,
+  "widerspruchs_aussagen": 1,
+  "hinweise": [
+   "Alle neuen Regeln sind effekt=hinweis, gewichtung=0 (jeweils nur ein Video) und fließen nicht in die Spot-Bewertung ein, bis sie bestätigt sind.",
+   "Transkripte ohne Zeitstempel: Quelle ist Video-Link plus 'kein Zeitstempel'. Aussagen in eigenen Worten, keine Zitate.",
+   "Regionale Übertragbarkeit steht je Regel im Feld unsicherheit. Keine Aufnahmen aus Arnheim/Borculo/Borken.",
+   "Schonzeiten, Mindestmaße, VISpas, Fischereischein, Gastkarten bleiben offen (Hinweise nur im Prüfprotokoll unter offen_erlaubnis).",
+   "Schwache Einzelfälle wurden nicht zu Regeln, sondern stehen unter einzelbelege_ohne_regel."
+  ]
+ },
+ "bestaetigte_bestehende_regeln": [
+  {
+   "regel": "X27",
+   "neue_quellen": [
+    "ySW5pAcVirk"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Sommer deckt der Sprecher Barsch mit drei Boxen ab: Jigspinner als Suchköder (Druckreiz…"
+  },
+  {
+   "regel": "X114",
+   "neue_quellen": [
+    "ySW5pAcVirk",
+    "djg4oV5mqWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Sommer deckt der Sprecher Barsch mit drei Boxen ab: Jigspinner als Suchköder (Druckreiz… | Nach dem Laichen sind Barsche hungrig;"
+  },
+  {
+   "regel": "X04",
+   "neue_quellen": [
+    "ySW5pAcVirk",
+    "7AgmlI-Fbcc",
+    "eSotbHu2A-8"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Kleine Twitchbaits und Crankbaits dienen im Sommer zum Absuchen von Krautkanten und… | Popper: Pausen nach Impulsen bringen die meisten Attacken, oft am Heck/Feder am Drilling;"
+  },
+  {
+   "regel": "L22",
+   "neue_quellen": [
+    "ySW5pAcVirk",
+    "djg4oV5mqWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Kleine Twitchbaits und Crankbaits dienen im Sommer zum Absuchen von Krautkanten und… | Im frühen Herbst rotten sich Barsche an Strukturen (Brückenpfeiler, Spundwände, zerfallende…"
+  },
+  {
+   "regel": "X15",
+   "neue_quellen": [
+    "ySW5pAcVirk"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Beim Barschangeln immer ein kurzes dünnes Stahlvorfach (ca"
+  },
+  {
+   "regel": "X05",
+   "neue_quellen": [
+    "ySW5pAcVirk"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Beim Barschangeln immer ein kurzes dünnes Stahlvorfach (ca"
+  },
+  {
+   "regel": "W04",
+   "neue_quellen": [
+    "eozwn2685Wc"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Ostlagen mit hohem Luftdruck bringen zähere Beißphasen, passive Fische;"
+  },
+  {
+   "regel": "N10",
+   "neue_quellen": [
+    "eozwn2685Wc"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Ostlagen mit hohem Luftdruck bringen zähere Beißphasen, passive Fische;"
+  },
+  {
+   "regel": "W25",
+   "neue_quellen": [
+    "eozwn2685Wc"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Ostlagen mit hohem Luftdruck bringen zähere Beißphasen, passive Fische;"
+  },
+  {
+   "regel": "W06",
+   "neue_quellen": [
+    "eozwn2685Wc"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Westwind hängt meist mit Tiefdruck, Regen und Sauerstoffeintrag zusammen;"
+  },
+  {
+   "regel": "N11",
+   "neue_quellen": [
+    "eozwn2685Wc"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Westwind hängt meist mit Tiefdruck, Regen und Sauerstoffeintrag zusammen;"
+  },
+  {
+   "regel": "W05",
+   "neue_quellen": [
+    "eozwn2685Wc"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Windumschwünge (vor allem West auf Ost) sind die schlechteste Phase, Fische fahren runter…"
+  },
+  {
+   "regel": "W07",
+   "neue_quellen": [
+    "eozwn2685Wc"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Windumschwünge (vor allem West auf Ost) sind die schlechteste Phase, Fische fahren runter…"
+  },
+  {
+   "regel": "T18",
+   "neue_quellen": [
+    "eozwn2685Wc"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Windumschwünge (vor allem West auf Ost) sind die schlechteste Phase, Fische fahren runter…"
+  },
+  {
+   "regel": "N03",
+   "neue_quellen": [
+    "eozwn2685Wc"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Der Guide fängt kapitale Fische (Hecht, Zander, Wels, Karpfen) auffällig oft zwei Tage vor…"
+  },
+  {
+   "regel": "N13",
+   "neue_quellen": [
+    "eozwn2685Wc"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Der Guide fängt kapitale Fische (Hecht, Zander, Wels, Karpfen) auffällig oft zwei Tage vor…"
+  },
+  {
+   "regel": "J23",
+   "neue_quellen": [
+    "djg4oV5mqWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Barsche laichen bei 8-12 Grad (März/April) an Steinpackungen, altem Kraut und Totholz;"
+  },
+  {
+   "regel": "T06",
+   "neue_quellen": [
+    "djg4oV5mqWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Barsche laichen bei 8-12 Grad (März/April) an Steinpackungen, altem Kraut und Totholz;"
+  },
+  {
+   "regel": "J24",
+   "neue_quellen": [
+    "djg4oV5mqWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Nach dem Laichen sind Barsche hungrig;"
+  },
+  {
+   "regel": "J14",
+   "neue_quellen": [
+    "djg4oV5mqWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im frühen Herbst rotten sich Barsche an Strukturen (Brückenpfeiler, Spundwände, zerfallende…"
+  },
+  {
+   "regel": "J18",
+   "neue_quellen": [
+    "djg4oV5mqWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im frühen Herbst rotten sich Barsche an Strukturen (Brückenpfeiler, Spundwände, zerfallende…"
+  },
+  {
+   "regel": "T06",
+   "neue_quellen": [
+    "djg4oV5mqWU"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Bei deutlich unter 10 Grad die Führung verlangsamen: Carolina, Texas, Dropshot statisch am…"
+  },
+  {
+   "regel": "X22",
+   "neue_quellen": [
+    "djg4oV5mqWU"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Bei deutlich unter 10 Grad die Führung verlangsamen: Carolina, Texas, Dropshot statisch am…"
+  },
+  {
+   "regel": "X51",
+   "neue_quellen": [
+    "djg4oV5mqWU"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Bei deutlich unter 10 Grad die Führung verlangsamen: Carolina, Texas, Dropshot statisch am…"
+  },
+  {
+   "regel": "J01",
+   "neue_quellen": [
+    "jlCnosuZVPg",
+    "XTpmheuXkWU"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Frühjahr stehen Hechte nahe den Laichgründen auf flachen Plateaus (ca | Im Frühjahr ist flaches Angeln (ca"
+  },
+  {
+   "regel": "J02",
+   "neue_quellen": [
+    "jlCnosuZVPg",
+    "bzzyUiO8QQg",
+    "XTpmheuXkWU"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Frühjahr stehen Hechte nahe den Laichgründen auf flachen Plateaus (ca | Im Frühjahr stehen Hechte in flach auslaufenden, sich schnell erwärmenden Buchten (unter ca"
+  },
+  {
+   "regel": "H10",
+   "neue_quellen": [
+    "jlCnosuZVPg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Frühjahr stehen Hechte nahe den Laichgründen auf flachen Plateaus (ca"
+  },
+  {
+   "regel": "W20",
+   "neue_quellen": [
+    "jlCnosuZVPg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Wind bringt Sauerstoff und Futter an Kanten"
+  },
+  {
+   "regel": "X60",
+   "neue_quellen": [
+    "jlCnosuZVPg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Kantenangelei mit leichtem Jigkopf (ca"
+  },
+  {
+   "regel": "L02",
+   "neue_quellen": [
+    "jlCnosuZVPg",
+    "sIpbdLW9rvc"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Kantenangelei mit leichtem Jigkopf (ca | Im Winter folgen Hechte bevorzugten Routen an Kanten;"
+  },
+  {
+   "regel": "X76",
+   "neue_quellen": [
+    "jlCnosuZVPg",
+    "bzzyUiO8QQg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Kantenangelei mit leichtem Jigkopf (ca | Sehr flach laufende Köder statt Jigkopf-Gummis: kleine Glidebaits in Barsch- oder…"
+  },
+  {
+   "regel": "J26",
+   "neue_quellen": [
+    "sIpbdLW9rvc",
+    "MjFilA6WcDU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Winter folgen Hechte bevorzugten Routen an Kanten; | Nach der Vollzirkulation ist das Wasser klar, Fische und Futterfische ziehen in die…"
+  },
+  {
+   "regel": "T23",
+   "neue_quellen": [
+    "sIpbdLW9rvc"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Winter folgen Hechte bevorzugten Routen an Kanten;"
+  },
+  {
+   "regel": "D30",
+   "neue_quellen": [
+    "sIpbdLW9rvc"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Hafen mit sichtbarem Futterfisch nach 2-3 Stunden ohne Biss wechseln;"
+  },
+  {
+   "regel": "D29",
+   "neue_quellen": [
+    "sIpbdLW9rvc"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Hafen mit sichtbarem Futterfisch nach 2-3 Stunden ohne Biss wechseln;"
+  },
+  {
+   "regel": "T13",
+   "neue_quellen": [
+    "je2j6QwcRrg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Über etwa 21-22 Grad fahren Hechte runter, Sauerstoff reicht nicht, sie sind blass,…"
+  },
+  {
+   "regel": "Q06",
+   "neue_quellen": [
+    "je2j6QwcRrg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Über etwa 21-22 Grad fahren Hechte runter, Sauerstoff reicht nicht, sie sind blass,…"
+  },
+  {
+   "regel": "T02",
+   "neue_quellen": [
+    "je2j6QwcRrg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Sinkt die Wassertemperatur unter 20 bzw"
+  },
+  {
+   "regel": "T15",
+   "neue_quellen": [
+    "je2j6QwcRrg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Sinkt die Wassertemperatur unter 20 bzw"
+  },
+  {
+   "regel": "J17",
+   "neue_quellen": [
+    "je2j6QwcRrg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Sinkt die Wassertemperatur unter 20 bzw"
+  },
+  {
+   "regel": "T15",
+   "neue_quellen": [
+    "je2j6QwcRrg",
+    "IybyFX2qQh8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Hechte lauern oberhalb der Kantenstrukturen in den flachen, noch hohen Krautpartien, sind… | Wenn im Herbst Nachtkuehle und Wind die Sprungschicht aufloesen, ziehen Zander aus der…"
+  },
+  {
+   "regel": "J17",
+   "neue_quellen": [
+    "je2j6QwcRrg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Hechte lauern oberhalb der Kantenstrukturen in den flachen, noch hohen Krautpartien, sind…"
+  },
+  {
+   "regel": "L29",
+   "neue_quellen": [
+    "je2j6QwcRrg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Hechte lauern oberhalb der Kantenstrukturen in den flachen, noch hohen Krautpartien, sind…"
+  },
+  {
+   "regel": "L29",
+   "neue_quellen": [
+    "je2j6QwcRrg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Schlanker Gummifisch mit leichtem Jigkopf und großem Einzelhaken: hoher Rutenwinkel, die…"
+  },
+  {
+   "regel": "X61",
+   "neue_quellen": [
+    "je2j6QwcRrg",
+    "bzzyUiO8QQg",
+    "s9zGwF6E_7A"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Schlanker Gummifisch mit leichtem Jigkopf und großem Einzelhaken: hoher Rutenwinkel, die… | Sehr flach laufende Köder statt Jigkopf-Gummis: kleine Glidebaits in Barsch- oder…"
+  },
+  {
+   "regel": "W16",
+   "neue_quellen": [
+    "je2j6QwcRrg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Windbewegtes Wasser, das das Kraut umwälzt, macht Fische im Spätsommer/Frühherbst mobiler…"
+  },
+  {
+   "regel": "W14",
+   "neue_quellen": [
+    "je2j6QwcRrg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Windbewegtes Wasser, das das Kraut umwälzt, macht Fische im Spätsommer/Frühherbst mobiler…"
+  },
+  {
+   "regel": "AF57",
+   "neue_quellen": [
+    "lup9T7ZEilM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Aale sind bei schwülwarmem Wetter und vor/während Gewitter besonders aktiv;"
+  },
+  {
+   "regel": "N02",
+   "neue_quellen": [
+    "lup9T7ZEilM"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Aale sind bei schwülwarmem Wetter und vor/während Gewitter besonders aktiv;"
+  },
+  {
+   "regel": "X44",
+   "neue_quellen": [
+    "579wbPBi7Do"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Dropshot erreicht weite Ziele und lässt sich vor Spundwand, über Muschelbänken und an…"
+  },
+  {
+   "regel": "X54",
+   "neue_quellen": [
+    "579wbPBi7Do"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Dropshot erreicht weite Ziele und lässt sich vor Spundwand, über Muschelbänken und an…"
+  },
+  {
+   "regel": "X65",
+   "neue_quellen": [
+    "579wbPBi7Do"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Dropshot erreicht weite Ziele und lässt sich vor Spundwand, über Muschelbänken und an…"
+  },
+  {
+   "regel": "X34",
+   "neue_quellen": [
+    "579wbPBi7Do"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Pintail-Gummi an der Nosehook ist die erste Wahl auf Barsch;"
+  },
+  {
+   "regel": "X18",
+   "neue_quellen": [
+    "579wbPBi7Do"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Pintail-Gummi an der Nosehook ist die erste Wahl auf Barsch;"
+  },
+  {
+   "regel": "H01",
+   "neue_quellen": [
+    "bQRrKnBFSxM",
+    "MjFilA6WcDU",
+    "vytdswTCrdU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Mit rundem Posenkörper (Pikebob) werden Wellen auf den toten Köderfisch übertragen und… | Nach der Vollzirkulation ist das Wasser klar, Fische und Futterfische ziehen in die…"
+  },
+  {
+   "regel": "D01",
+   "neue_quellen": [
+    "bQRrKnBFSxM",
+    "yF2U6fSTCp4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Die erste halbe Stunde morgens und abends in der Dämmerung gilt als Top-Zeit; | An einer Kante, die von tiefem Wasser zum Ufer ansteigt, kommen Zander (und Aal) in der…"
+  },
+  {
+   "regel": "D02",
+   "neue_quellen": [
+    "yF2U6fSTCp4",
+    "fr66umbjZYw",
+    "ysObYGHka8Q"
+   ],
+   "status": "ergaenzt",
+   "notiz": "An einer Kante, die von tiefem Wasser zum Ufer ansteigt, kommen Zander (und Aal) in der… | Zum Saisonstart sucht der Guide kleine beruhigte Flussbereiche statt starker Strömung und…"
+  },
+  {
+   "regel": "H08",
+   "neue_quellen": [
+    "bzzyUiO8QQg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Frühjahr stehen Hechte in flach auslaufenden, sich schnell erwärmenden Buchten (unter ca"
+  },
+  {
+   "regel": "L41",
+   "neue_quellen": [
+    "bzzyUiO8QQg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Frühjahr stehen Hechte in flach auslaufenden, sich schnell erwärmenden Buchten (unter ca"
+  },
+  {
+   "regel": "G07",
+   "neue_quellen": [
+    "fr66umbjZYw"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Zum Saisonstart sucht der Guide kleine beruhigte Flussbereiche statt starker Strömung und…"
+  },
+  {
+   "regel": "G03",
+   "neue_quellen": [
+    "fr66umbjZYw"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Zum Saisonstart sucht der Guide kleine beruhigte Flussbereiche statt starker Strömung und…"
+  },
+  {
+   "regel": "X16",
+   "neue_quellen": [
+    "fr66umbjZYw"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Zum Saisonstart nur kleine Futterfische vorhanden, daher kleine Köder (Grundel- und…"
+  },
+  {
+   "regel": "X02",
+   "neue_quellen": [
+    "fr66umbjZYw"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Zum Saisonstart nur kleine Futterfische vorhanden, daher kleine Köder (Grundel- und…"
+  },
+  {
+   "regel": "S01",
+   "neue_quellen": [
+    "fr66umbjZYw"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Optimal wäre Licht von hinten, damit am Fuß der Kante Schatten liegt, in dem Zander…"
+  },
+  {
+   "regel": "S11",
+   "neue_quellen": [
+    "fr66umbjZYw"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Optimal wäre Licht von hinten, damit am Fuß der Kante Schatten liegt, in dem Zander…"
+  },
+  {
+   "regel": "T23",
+   "neue_quellen": [
+    "XTpmheuXkWU"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Frühjahr ist flaches Angeln (ca"
+  },
+  {
+   "regel": "T08",
+   "neue_quellen": [
+    "XTpmheuXkWU"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Frühjahr ist flaches Angeln (ca"
+  },
+  {
+   "regel": "T26",
+   "neue_quellen": [
+    "XTpmheuXkWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Nach kalten Nächten sind Hechte auf den flachen Strukturen vormittags weniger aktiv;"
+  },
+  {
+   "regel": "D19",
+   "neue_quellen": [
+    "XTpmheuXkWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Nach kalten Nächten sind Hechte auf den flachen Strukturen vormittags weniger aktiv;"
+  },
+  {
+   "regel": "S05",
+   "neue_quellen": [
+    "XTpmheuXkWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Weitfliegende, druckreiche Glidebaits in auffälligen Farben (Fire Tiger, Glam Perch)…"
+  },
+  {
+   "regel": "X82",
+   "neue_quellen": [
+    "XTpmheuXkWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Weitfliegende, druckreiche Glidebaits in auffälligen Farben (Fire Tiger, Glam Perch)…"
+  },
+  {
+   "regel": "Z06",
+   "neue_quellen": [
+    "XTpmheuXkWU",
+    "MjFilA6WcDU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Hechte rotten sich im Frühjahr im gleichen Raum zusammen; | Bei einem Bocken in der Schnur ohne Widerstand nicht anschlagen, einfach weiterfischen;"
+  },
+  {
+   "regel": "H03",
+   "neue_quellen": [
+    "XTpmheuXkWU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Hechte rotten sich im Frühjahr im gleichen Raum zusammen;"
+  },
+  {
+   "regel": "L21",
+   "neue_quellen": [
+    "s9zGwF6E_7A"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Seerosenfelder bieten Deckung, Nahrung und Schatten für Friedfische und Hechte;"
+  },
+  {
+   "regel": "L36",
+   "neue_quellen": [
+    "s9zGwF6E_7A"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Seerosenfelder bieten Deckung, Nahrung und Schatten für Friedfische und Hechte;"
+  },
+  {
+   "regel": "X117",
+   "neue_quellen": [
+    "s9zGwF6E_7A"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Spinnerbait (ca"
+  },
+  {
+   "regel": "H11",
+   "neue_quellen": [
+    "MjFilA6WcDU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Nach der Vollzirkulation ist das Wasser klar, Fische und Futterfische ziehen in die…"
+  },
+  {
+   "regel": "N06",
+   "neue_quellen": [
+    "MjFilA6WcDU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Bei einem Bocken in der Schnur ohne Widerstand nicht anschlagen, einfach weiterfischen;"
+  },
+  {
+   "regel": "X46",
+   "neue_quellen": [
+    "sQP_lFdUq-I",
+    "ZkiqXJQLKKo"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Bladed Jig (Jigkopf mit Blatt, Einzelhaken) sendet starken Druckreiz, deckt schnell viel… | Ein Jigspinner (5-10 g) in verschiedenen Schichten (zuegig oberflaechennah, am Boden,…"
+  },
+  {
+   "regel": "L28",
+   "neue_quellen": [
+    "sQP_lFdUq-I"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Leise und mit Abstand zum Ufer gehen, Wuerfe aus der Deckung und parallel zum Ufer;"
+  },
+  {
+   "regel": "S08",
+   "neue_quellen": [
+    "7AgmlI-Fbcc",
+    "bFlAHVTU_YY"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Sommer stehen Barsche bei Sonne im Schatten von Totholz, Steinen/Muscheln und unter Kraut; | Versunkene Baeume, Findlinge, Wurzelpartien, Steinpackungen und ueberhaengende Aeste…"
+  },
+  {
+   "regel": "D12",
+   "neue_quellen": [
+    "7AgmlI-Fbcc"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Abends in der Daemmerung jagen viele Barsche auf flachem, hochstehendem Kraut an der…"
+  },
+  {
+   "regel": "D04",
+   "neue_quellen": [
+    "7AgmlI-Fbcc",
+    "eSotbHu2A-8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Abends in der Daemmerung jagen viele Barsche auf flachem, hochstehendem Kraut an der… | Im Hochsommer morgens (ca"
+  },
+  {
+   "regel": "X12",
+   "neue_quellen": [
+    "7AgmlI-Fbcc"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Popper: Pausen nach Impulsen bringen die meisten Attacken, oft am Heck/Feder am Drilling;"
+  },
+  {
+   "regel": "D15",
+   "neue_quellen": [
+    "7AgmlI-Fbcc"
+   ],
+   "status": "bestaetigt",
+   "notiz": "In der prallen Mittagshitze reagierten die Barsche am Totholzplatz nicht auf den Popper"
+  },
+  {
+   "regel": "L04",
+   "neue_quellen": [
+    "vytdswTCrdU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Hechte jagen in kleinen Trupps (3-4 Fische) Weissfischschwaerme im Freiwasser und stehen…"
+  },
+  {
+   "regel": "L14",
+   "neue_quellen": [
+    "vytdswTCrdU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Hechte jagen in kleinen Trupps (3-4 Fische) Weissfischschwaerme im Freiwasser und stehen…"
+  },
+  {
+   "regel": "S05",
+   "neue_quellen": [
+    "vytdswTCrdU"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Bei Bedeckung und Wellen fing auffaelliges Firetiger an grossen Gummis Hechte, waehrend…"
+  },
+  {
+   "regel": "S04",
+   "neue_quellen": [
+    "vytdswTCrdU"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Bei Bedeckung und Wellen fing auffaelliges Firetiger an grossen Gummis Hechte, waehrend…"
+  },
+  {
+   "regel": "X08",
+   "neue_quellen": [
+    "l8y9JLfIJi8"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Dieselbe Methode (Boggy-Wurm auf Grund liegen lassen, lockere Schnur) fing in Schweden…"
+  },
+  {
+   "regel": "X07",
+   "neue_quellen": [
+    "l8y9JLfIJi8"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Dieselbe Methode (Boggy-Wurm auf Grund liegen lassen, lockere Schnur) fing in Schweden…"
+  },
+  {
+   "regel": "S06",
+   "neue_quellen": [
+    "2ugfludDyAw"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Zur Mittagszeit bei hellem Sonnenlicht bleiben Hechte ruhig im Einstand und sind schwer zu…"
+  },
+  {
+   "regel": "K06",
+   "neue_quellen": [
+    "ZkiqXJQLKKo",
+    "jJsfrbARueU",
+    "IybyFX2qQh8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Herbst und Winter konzentrieren sich Weissfische und damit Raeuber (Barsch, nachts… | Im Herbst ziehen sich Fische in urbane Bereiche zurueck (waermer, Futter durch Touristenbrot);"
+  },
+  {
+   "regel": "J08",
+   "neue_quellen": [
+    "ZkiqXJQLKKo",
+    "IybyFX2qQh8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Herbst und Winter konzentrieren sich Weissfische und damit Raeuber (Barsch, nachts… | Barsche rotten sich mit sinkender Temperatur an Bruecken, Buhnen, Steinpackungen und…"
+  },
+  {
+   "regel": "K11",
+   "neue_quellen": [
+    "ZkiqXJQLKKo",
+    "jJsfrbARueU"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Herbst und Winter konzentrieren sich Weissfische und damit Raeuber (Barsch, nachts… | Im Herbst ziehen sich Fische in urbane Bereiche zurueck (waermer, Futter durch Touristenbrot);"
+  },
+  {
+   "regel": "D09",
+   "neue_quellen": [
+    "ZkiqXJQLKKo"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Mit zunehmender Klarheit im Herbst gehen Zander tags auf Tauchstation und sind nur in…"
+  },
+  {
+   "regel": "J09",
+   "neue_quellen": [
+    "ZkiqXJQLKKo"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Spundwaende, Dalben, Stege, Bruecken und Kanalmuendungen sind die Staende;"
+  },
+  {
+   "regel": "K02",
+   "neue_quellen": [
+    "ZkiqXJQLKKo"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Spundwaende, Dalben, Stege, Bruecken und Kanalmuendungen sind die Staende;"
+  },
+  {
+   "regel": "G05",
+   "neue_quellen": [
+    "ZkiqXJQLKKo"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Spundwaende, Dalben, Stege, Bruecken und Kanalmuendungen sind die Staende;"
+  },
+  {
+   "regel": "X19",
+   "neue_quellen": [
+    "ZkiqXJQLKKo"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Ein Jigspinner (5-10 g) in verschiedenen Schichten (zuegig oberflaechennah, am Boden,…"
+  },
+  {
+   "regel": "P13",
+   "neue_quellen": [
+    "QpAph4cEd1Q"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Hinter dem Wehr stehen Zander am Boden im Rueckstrom/Schaumteppich, wo betaeubte Fische…"
+  },
+  {
+   "regel": "L31",
+   "neue_quellen": [
+    "QpAph4cEd1Q"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Hinter dem Wehr stehen Zander am Boden im Rueckstrom/Schaumteppich, wo betaeubte Fische…"
+  },
+  {
+   "regel": "G04",
+   "neue_quellen": [
+    "QpAph4cEd1Q"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Hinter dem Wehr stehen Zander am Boden im Rueckstrom/Schaumteppich, wo betaeubte Fische…"
+  },
+  {
+   "regel": "T14",
+   "neue_quellen": [
+    "QpAph4cEd1Q",
+    "eSotbHu2A-8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Hitze macht viele Angeltage schlecht (Fische fahren runter, wenig aktiv); | Im Hochsommer morgens (ca"
+  },
+  {
+   "regel": "P13",
+   "neue_quellen": [
+    "QpAph4cEd1Q",
+    "eSotbHu2A-8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Hitze macht viele Angeltage schlecht (Fische fahren runter, wenig aktiv); | Im Fluss Zander im Sommer mit schlankem Gummi dicht am Boden in der Vertiefung hinter der…"
+  },
+  {
+   "regel": "D16",
+   "neue_quellen": [
+    "3JccpSJbWik"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Bei Restlicht am Abend bissen Barsche noch auf Tauwurm;"
+  },
+  {
+   "regel": "Z02",
+   "neue_quellen": [
+    "3JccpSJbWik",
+    "ysObYGHka8Q",
+    "jJsfrbARueU"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Tote Grundel am Boden ist selektiver auf Aal und Zander, fing aber keinen Barsch; | Crankbait mit Bottom Bouncing (runterkurbeln, aufsetzen lassen, aufsteigen lassen) imitiert…"
+  },
+  {
+   "regel": "X09",
+   "neue_quellen": [
+    "3JccpSJbWik"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Tote Grundel am Boden ist selektiver auf Aal und Zander, fing aber keinen Barsch;"
+  },
+  {
+   "regel": "D01",
+   "neue_quellen": [
+    "3JccpSJbWik"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Nach Sonnenuntergang kommt das Leben im Wasser auf einen Schlag hoch: Weissfische an der…"
+  },
+  {
+   "regel": "D20",
+   "neue_quellen": [
+    "eSotbHu2A-8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Hochsommer morgens (ca"
+  },
+  {
+   "regel": "D02",
+   "neue_quellen": [
+    "eSotbHu2A-8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Sommer rutschen Zander in Seen im Dunkeln dicht unter Land in die erwaermten Flachzonen…"
+  },
+  {
+   "regel": "G01",
+   "neue_quellen": [
+    "eSotbHu2A-8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Fluss Zander im Sommer mit schlankem Gummi dicht am Boden in der Vertiefung hinter der…"
+  },
+  {
+   "regel": "W01",
+   "neue_quellen": [
+    "eSotbHu2A-8",
+    "Jh_1CSDwq5Q",
+    "IybyFX2qQh8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Wind drueckt auf die Kante: Barsche und kleine Hechte standen in einer kleinen dunklen… | Windbeeinflusste Ufer (auflandig) haben haerteren Grund, festeres Kraut, Sauerstoff und…"
+  },
+  {
+   "regel": "W15",
+   "neue_quellen": [
+    "eSotbHu2A-8",
+    "Jh_1CSDwq5Q"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Wind drueckt auf die Kante: Barsche und kleine Hechte standen in einer kleinen dunklen… | Windbeeinflusste Ufer (auflandig) haben haerteren Grund, festeres Kraut, Sauerstoff und…"
+  },
+  {
+   "regel": "X56",
+   "neue_quellen": [
+    "eSotbHu2A-8",
+    "ysObYGHka8Q"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Barsche aendern waehrend der Angelzeit ihr Verhalten: Bladed Jig bringt am Anfang Fische,… | Crankbait mit Bottom Bouncing (runterkurbeln, aufsetzen lassen, aufsteigen lassen) imitiert…"
+  },
+  {
+   "regel": "X37",
+   "neue_quellen": [
+    "eSotbHu2A-8"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Barsche aendern waehrend der Angelzeit ihr Verhalten: Bladed Jig bringt am Anfang Fische,…"
+  },
+  {
+   "regel": "Q06",
+   "neue_quellen": [
+    "eSotbHu2A-8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Der Sprecher beangelt Hecht ab ca"
+  },
+  {
+   "regel": "T13",
+   "neue_quellen": [
+    "eSotbHu2A-8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Der Sprecher beangelt Hecht ab ca"
+  },
+  {
+   "regel": "X55",
+   "neue_quellen": [
+    "ysObYGHka8Q"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Schlanker Zanderwobbler mit Auftrieb und wenig Vibration imitiert ein handlanges Rotauge,…"
+  },
+  {
+   "regel": "X41",
+   "neue_quellen": [
+    "ysObYGHka8Q"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Suspendender Twitchbait (schwebt in den Pausen, Zickzack bei Impuls in die lockere Schnur)…"
+  },
+  {
+   "regel": "X42",
+   "neue_quellen": [
+    "ysObYGHka8Q"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Suspendender Twitchbait (schwebt in den Pausen, Zickzack bei Impuls in die lockere Schnur)…"
+  },
+  {
+   "regel": "X75",
+   "neue_quellen": [
+    "ysObYGHka8Q"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Crankbait mit Bottom Bouncing (runterkurbeln, aufsetzen lassen, aufsteigen lassen) imitiert…"
+  },
+  {
+   "regel": "W02",
+   "neue_quellen": [
+    "Jh_1CSDwq5Q"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Windbeeinflusste Ufer (auflandig) haben haerteren Grund, festeres Kraut, Sauerstoff und…"
+  },
+  {
+   "regel": "W14",
+   "neue_quellen": [
+    "Jh_1CSDwq5Q"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Windbeeinflusste Ufer (auflandig) haben haerteren Grund, festeres Kraut, Sauerstoff und…"
+  },
+  {
+   "regel": "W12",
+   "neue_quellen": [
+    "Jh_1CSDwq5Q"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Bei starkem Wind auf flachen Strukturen laesst sich das niedergedrueckte Kraut gut ueberwerfen;"
+  },
+  {
+   "regel": "L10",
+   "neue_quellen": [
+    "bFlAHVTU_YY"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Nur ca"
+  },
+  {
+   "regel": "L08",
+   "neue_quellen": [
+    "bFlAHVTU_YY"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Nur ca"
+  },
+  {
+   "regel": "L30",
+   "neue_quellen": [
+    "bFlAHVTU_YY"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Nur ca"
+  },
+  {
+   "regel": "L26",
+   "neue_quellen": [
+    "bFlAHVTU_YY",
+    "AjDto-9LaEI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Versunkene Baeume, Findlinge, Wurzelpartien, Steinpackungen und ueberhaengende Aeste… | Kleine tiefe Steinfelder sind im Winter Magnete: Ruhezone, mehr Nahrung (Flohkrebse,…"
+  },
+  {
+   "regel": "J19",
+   "neue_quellen": [
+    "IybyFX2qQh8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Wenn im Herbst Nachtkuehle und Wind die Sprungschicht aufloesen, ziehen Zander aus der…"
+  },
+  {
+   "regel": "J28",
+   "neue_quellen": [
+    "IybyFX2qQh8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Wenn im Herbst Nachtkuehle und Wind die Sprungschicht aufloesen, ziehen Zander aus der…"
+  },
+  {
+   "regel": "W16",
+   "neue_quellen": [
+    "IybyFX2qQh8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Windseiten reichern sich schneller mit Sauerstoff an;"
+  },
+  {
+   "regel": "T03",
+   "neue_quellen": [
+    "IybyFX2qQh8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Hechte werden erst bei sinkender Wassertemperatur (ab ca"
+  },
+  {
+   "regel": "T24",
+   "neue_quellen": [
+    "IybyFX2qQh8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Hechte werden erst bei sinkender Wassertemperatur (ab ca"
+  },
+  {
+   "regel": "J22",
+   "neue_quellen": [
+    "IybyFX2qQh8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Barsche rotten sich mit sinkender Temperatur an Bruecken, Buhnen, Steinpackungen und…"
+  },
+  {
+   "regel": "S10",
+   "neue_quellen": [
+    "9R5HNmuhXX8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Kontrastreiche Zweifarb-Spoons;"
+  },
+  {
+   "regel": "J10",
+   "neue_quellen": [
+    "MxJzkJ-eEx8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Winter liegen Zander passiv am Kantenfuss (tiefste Stelle der Kante), weil die…"
+  },
+  {
+   "regel": "Z08",
+   "neue_quellen": [
+    "MxJzkJ-eEx8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Winter liegen Zander passiv am Kantenfuss (tiefste Stelle der Kante), weil die…"
+  },
+  {
+   "regel": "T26",
+   "neue_quellen": [
+    "MxJzkJ-eEx8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Winter liegen Zander passiv am Kantenfuss (tiefste Stelle der Kante), weil die…"
+  },
+  {
+   "regel": "X70",
+   "neue_quellen": [
+    "MxJzkJ-eEx8"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Leichter, kleiner Koepfchen (so leicht wie moeglich), langsames Kurbeln (halbe bis…"
+  },
+  {
+   "regel": "T11",
+   "neue_quellen": [
+    "MxJzkJ-eEx8"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Leichter, kleiner Koepfchen (so leicht wie moeglich), langsames Kurbeln (halbe bis…"
+  },
+  {
+   "regel": "X45",
+   "neue_quellen": [
+    "MxJzkJ-eEx8"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Leichter, kleiner Koepfchen (so leicht wie moeglich), langsames Kurbeln (halbe bis…"
+  },
+  {
+   "regel": "G09",
+   "neue_quellen": [
+    "MxJzkJ-eEx8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Auf freien monotonen Flaechen liegen einzelne Zander verteilt;"
+  },
+  {
+   "regel": "Q03",
+   "neue_quellen": [
+    "MxJzkJ-eEx8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Nicht in Tiefen ueber ca"
+  },
+  {
+   "regel": "J21",
+   "neue_quellen": [
+    "AjDto-9LaEI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Kleine tiefe Steinfelder sind im Winter Magnete: Ruhezone, mehr Nahrung (Flohkrebse,…"
+  },
+  {
+   "regel": "K04",
+   "neue_quellen": [
+    "AjDto-9LaEI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Kleine tiefe Steinfelder sind im Winter Magnete: Ruhezone, mehr Nahrung (Flohkrebse,…"
+  },
+  {
+   "regel": "X53",
+   "neue_quellen": [
+    "AjDto-9LaEI"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Dropshot auf Zander: grosser Haken (Nosehook), Vorfachlaenge zum Blei nur 25-30 cm,…"
+  },
+  {
+   "regel": "X48",
+   "neue_quellen": [
+    "AjDto-9LaEI"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Dropshot auf Zander: grosser Haken (Nosehook), Vorfachlaenge zum Blei nur 25-30 cm,…"
+  },
+  {
+   "regel": "X70",
+   "neue_quellen": [
+    "AjDto-9LaEI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Langsame Fuehrung mit kleinen Vibrationen, keine aggressiven Spruenge wie in waermeren…"
+  },
+  {
+   "regel": "T11",
+   "neue_quellen": [
+    "AjDto-9LaEI"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Langsame Fuehrung mit kleinen Vibrationen, keine aggressiven Spruenge wie in waermeren…"
+  }
+ ],
+ "widersprueche": [
+  {
+   "regeln": [
+    "S05"
+   ],
+   "video_id": "2ugfludDyAw",
+   "video": "Schockfarben bei Sonne | Die Sommer-Hechte drehen durch",
+   "link": "https://www.youtube.com/watch?v=2ugfludDyAw",
+   "fisch": "hecht",
+   "notiz": "S05 empfiehlt tagsueber gedeckte Farben; hier bringt bei Mittagssonne und glasklarem Wasser gerade Schockfarbe (Weiss/Firetiger) die Reaktion, gedeckt waere ignoriert worden. Einzelfall, Gegenposition.",
+   "aussage": "Mittags stehen Hechte inaktiv im Einstand; auffaellige Schockfarben (helles Weiss, UV, Firetiger) provozierten Nachlaeufer und einen Biss, wo natuerliche Dekore ignoriert wuerden.",
+   "einordnung": "einzelfall/mittel; Gewässer Deutschland Waldsee; Übertragbarkeit NL gut"
+  }
+ ],
+ "abgleich_startregeln": [],
+ "einzelbelege_ohne_regel": [
+  {
+   "video_id": "iNODcVGMZTU",
+   "link": "https://www.youtube.com/watch?v=iNODcVGMZTU",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "see",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "ganzjaehrig"
+   ],
+   "aussage": "Mit separatem Halte- und Fanghaken (zwei Haken) kann man sehr schnell anschlagen, weil auch ein nur vorn gepackter Köder greift; das ist laut Guide vor allem bei zickigen Fischen und größeren Köderfischen sinnvoll.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "sIpbdLW9rvc",
+   "link": "https://www.youtube.com/watch?v=sIpbdLW9rvc",
+   "fisch": "hecht",
+   "kategorie": "koeder",
+   "gewaessertyp": [
+    "see",
+    "kiesgrube"
+   ],
+   "jahreszeit": [
+    "winter",
+    "fruehjahr"
+   ],
+   "aussage": "Im Winter am Grund gern große Happen (Makrele), da träge Fische wenig Energie für fette Beute brauchen; im Frühjahr eher 15 cm Rotauge. Großer Köder mit großem Segel im Freiwasser hebt sich vom Schwarm ab, erhöht aber das Risiko von Fehlbissen.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "579wbPBi7Do",
+   "link": "https://www.youtube.com/watch?v=579wbPBi7Do",
+   "fisch": "barsch",
+   "kategorie": "jahreszeit",
+   "gewaessertyp": [
+    "kanal",
+    "hafen"
+   ],
+   "jahreszeit": [
+    "herbst"
+   ],
+   "aussage": "Im Herbst bei noch warmem Wasser sind Bisse verhalten und fassen oft nur den hinteren Köderteil; der Hakensitz verbessert sich im Verlauf der Herbstphase mit kälter werdendem Wasser, Dropshot gilt dann als sehr effektiv.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "bQRrKnBFSxM",
+   "link": "https://www.youtube.com/watch?v=bQRrKnBFSxM",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "polder_graben",
+    "kanal",
+    "see"
+   ],
+   "jahreszeit": [
+    "ganzjaehrig"
+   ],
+   "aussage": "Driftpose mit fixiertem Gewicht lässt den Köderfisch unter Brücken und an Schilfkanten im Polder entlang treiben; Köder dabei in der aktiven Zone halten. Segelpose für große Distanz (bis ca. 100 m) im Sommer auf Baggerseen, dazu geflochtene Schnur; im Winter Mono wegen Ringvereisung.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "bzzyUiO8QQg",
+   "link": "https://www.youtube.com/watch?v=bzzyUiO8QQg",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "aussage": "Wegen guter Sicht im klaren Wasser nehmen Hechte den Köder weit wahr; nicht viele Würfe an die gleiche Stelle nötig, leise anpirschen und lieber Stellen mit Winkel zu Seerosen und Krautkanten finden.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "XTpmheuXkWU",
+   "link": "https://www.youtube.com/watch?v=XTpmheuXkWU",
+   "fisch": "hecht",
+   "kategorie": "fischschutz",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "aussage": "Wenn Haken vorn in der Schnauze sitzen, den Hecht im Genick greifen und Haken zügig lösen; Hechte sind im Frühjahr leichter zu fangen, da sie nach dem Winter einiges vergessen haben.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "MjFilA6WcDU",
+   "link": "https://www.youtube.com/watch?v=MjFilA6WcDU",
+   "fisch": "hecht",
+   "kategorie": "wetter",
+   "gewaessertyp": [
+    "kiesgrube",
+    "see"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "aussage": "An windstillen, kalten Wintertagen ohne Weißfischaktivität steigen Hechte in tiefen Gewässern einzeln an die Oberfläche und rollen ab; der Guide hat daraufhin seine Köder deutlich höher angeboten.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "sQP_lFdUq-I",
+   "link": "https://www.youtube.com/watch?v=sQP_lFdUq-I",
+   "fisch": "hecht",
+   "kategorie": "struktur",
+   "gewaessertyp": "polder_graben",
+   "jahreszeit": "sommer",
+   "aussage": "Hechte stehen auch in solcher Gruette; der Bladed Jig laesst sich dort ohne zuzusetzen durchfuehren, waehrend andere Koeder nicht praesentierbar sind.",
+   "gewaesser_land": "Deutschland Kleinstgewaesser",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "sQP_lFdUq-I",
+   "link": "https://www.youtube.com/watch?v=sQP_lFdUq-I",
+   "fisch": "hecht",
+   "kategorie": "sonstiges",
+   "gewaessertyp": "polder_graben",
+   "jahreszeit": "sommer",
+   "aussage": "Der gefangene kleine Hecht hatte einen ca. 45 cm langen Aal im Magen: auch kleinere Hechte fressen grosse, schlanke Beute.",
+   "gewaesser_land": "Deutschland Kleinstgewaesser",
+   "uebertragbar_nl": "eingeschraenkt"
+  },
+  {
+   "video_id": "7AgmlI-Fbcc",
+   "link": "https://www.youtube.com/watch?v=7AgmlI-Fbcc",
+   "fisch": "barsch",
+   "kategorie": "sonstiges",
+   "gewaessertyp": "see",
+   "jahreszeit": "sommer",
+   "aussage": "Barsche jagen im Rudel Kleinfische (Rotaugen) und werden vom Popper als jagende Artgenossen angesprochen; Moewen koennen den Popper ebenfalls attackieren.",
+   "gewaesser_land": "Deutschland See",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "vytdswTCrdU",
+   "link": "https://www.youtube.com/watch?v=vytdswTCrdU",
+   "fisch": "hecht",
+   "kategorie": "fischschutz",
+   "gewaessertyp": "see",
+   "jahreszeit": "fruehjahr",
+   "aussage": "Mit angedrueckten Widerhaken kann ein Fisch eher aussteigen; grosse Hechte ueber Namensmass werden nach dem Foto zurueckgesetzt, Fische mit Stinger kurz handlanden.",
+   "gewaesser_land": "MV Deutschland",
+   "uebertragbar_nl": "eingeschraenkt"
+  },
+  {
+   "video_id": "2ugfludDyAw",
+   "link": "https://www.youtube.com/watch?v=2ugfludDyAw",
+   "fisch": "hecht",
+   "kategorie": "struktur",
+   "gewaessertyp": "see",
+   "jahreszeit": "sommer",
+   "aussage": "Heller Koeder in klarem Wasser ist weit sichtbar; Koederlauf verfolgbar und an Krautkante/Seerosen mit kleinem Twitch fuehrbar.",
+   "gewaesser_land": "Deutschland Waldsee",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "Jh_1CSDwq5Q",
+   "link": "https://www.youtube.com/watch?v=Jh_1CSDwq5Q",
+   "fisch": "hecht",
+   "kategorie": "wind",
+   "gewaessertyp": "see",
+   "jahreszeit": "winter",
+   "aussage": "Die windabgewandte, verschlammte Seite hat nach Aussage nur im kalten Winter angelerische Bedeutung (nicht naeher erklaert).",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "Jh_1CSDwq5Q",
+   "link": "https://www.youtube.com/watch?v=Jh_1CSDwq5Q",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": "see",
+   "jahreszeit": "sommer",
+   "aussage": "Bei Wind und Wat: mit Kumpel oder Schwimmweste sichern, festen Untergrund pruefen; laengere Rute (2,65 m, 60-80 g) gibt Hebel und Kontrolle bei weiten Wuerfen.",
+   "gewaesser_land": "Deutschland",
+   "uebertragbar_nl": "eingeschraenkt"
+  },
+  {
+   "video_id": "bFlAHVTU_YY",
+   "link": "https://www.youtube.com/watch?v=bFlAHVTU_YY",
+   "fisch": "hecht",
+   "kategorie": "sonstiges",
+   "gewaessertyp": "see",
+   "jahreszeit": "unbekannt",
+   "aussage": "Fettreiche Futterfische wie Maraenen gelten als Indikator fuer gute Raubfischqualitaet; Gespraech mit lokalem Angelgeraetehaendler (Koeder, Regeln, Fangmeldungen) vor dem ersten Ansitz nutzen.",
+   "gewaesser_land": "Norddeutschland",
+   "uebertragbar_nl": "eingeschraenkt"
+  }
+ ],
+ "pruefprotokoll_videos": [
+  {
+   "video_id": "ySW5pAcVirk",
+   "titel": "Alles für Barsche im Sommer! Köder, Vorfächer, Gerät & Zubehör",
+   "url": "https://www.youtube.com/watch?v=ySW5pAcVirk",
+   "typ": "gear",
+   "zielfische": [
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland (Guide/Händler, Gewässer nicht genannt)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Sommer-Barschausrüstung: Jigspinner, kleine Hardbaits, Popper, 6-8 cm Swimmer; dünnes Stahlvorfach als Hechtschutz.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "eozwn2685Wc",
+   "titel": "Angelmythen auf dem Prüfstand",
+   "url": "https://www.youtube.com/watch?v=eozwn2685Wc",
+   "typ": "erklaerung",
+   "zielfische": [
+    "hecht",
+    "zander",
+    "barsch",
+    "karpfen"
+   ],
+   "land_gewaesser": "Deutschland (Guide, allgemein)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Guide bewertet Mythen: Ostlage/Hochdruck schlecht, West/Tiefdruck gut, Umschwünge schlecht, Mond nur für große Fische; Konzentration und Ausgeruhtheit zählen.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "iNODcVGMZTU",
+   "titel": "Baitfish on the bottom or in midwater",
+   "url": "https://www.youtube.com/watch?v=iNODcVGMZTU",
+   "typ": "erklaerung",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (Guide, Eisangeln am Rande)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Totköderfisch auf Hecht: Pose (Freiwasser, oberes Drittel) vs. Grundmontage; Wahl nach Strömung, Bootsverkehr, Distanz und Aktivität der Fische.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "djg4oV5mqWU",
+   "titel": "Barsche das ganze Jahr verstehen und fangen",
+   "url": "https://www.youtube.com/watch?v=djg4oV5mqWU",
+   "typ": "erklaerung",
+   "zielfische": [
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland/Holland (Guide, allgemein)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Barschjahr: Laichzeit März/April bei 8-12 Grad, Mai/Juni Oberflächenjagd, Frühherbst Rudelphase an Strukturen, kaltes Wasser dann langsame Finesse.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "jlCnosuZVPg",
+   "titel": "Beste Zeit für Hecht: Plätze & Techniken im Mai",
+   "url": "https://www.youtube.com/watch?v=jlCnosuZVPg",
+   "typ": "fangbericht",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (Guide, See 3-5 m tief, Boot)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Hechtstart im Mai: flache Plateaus am Laichgebiet, Kantenfischen mit leichten Jigköpfen über den Köpfen; Windseite hängt von Temperaturgefälle ab.",
+   "offen_erlaubnis": "Schonzeit endet laut Guide vor Saisonstart (nur Hinweis)",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "sIpbdLW9rvc",
+   "titel": "Big Pike Secrets! Two Baitfish Pros Reveal EVERYTHING",
+   "url": "https://www.youtube.com/watch?v=sIpbdLW9rvc",
+   "typ": "interview",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland/Holland (Baggersee, Winter, Boot)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Interview mit Totköderfisch-Anglern: Anschlagzeit, Köderfischart nach Temperatur, Jäger vs. Sammler, wie lange man einen Platz auslegt, Zugrouten an Kanten im Winter.",
+   "offen_erlaubnis": "Köderfischverwendung ist gewässerabhängig geregelt (Sprecher darf nur im Gewässer vorkommende Arten nutzen)",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "je2j6QwcRrg",
+   "titel": "Big pike in late summer: Cast carefully into the weeds",
+   "url": "https://www.youtube.com/watch?v=je2j6QwcRrg",
+   "typ": "fangbericht",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (großes Gewässer, Boot; übertragbar auf Kiesgrube/Fluss)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Spätsommer-Hecht ab unter 20 Grad: leichter Gummi am leichten Jigkopf, knapp über hochstehendem Kraut an der Grenze zum Freiwasser; Wind belebt das Wasser; Hechte über 21-22 Grad meiden.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "lup9T7ZEilM",
+   "titel": "Catching big eels now: Simple rigs for fishing near the bank",
+   "url": "https://www.youtube.com/watch?v=lup9T7ZEilM",
+   "typ": "fangbericht",
+   "zielfische": [
+    "andere:aal"
+   ],
+   "land_gewaesser": "Deutschland (kleiner Fluss, Frühjahr/Mai, Nachtangeln)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Aal im Frühjahr: Tauwurm direkt an der Schilfkante/Wurzelholz bei schwülwarmem Gewitterwetter nach Einbruch der Dunkelheit; Feederrute mit weicher Spitze.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "M2QYfPtD_ng",
+   "titel": "Der Kanal für mehr Fisch mit Jan Borek",
+   "url": "https://www.youtube.com/watch?v=M2QYfPtD_ng",
+   "typ": "kanalvorstellung",
+   "zielfische": [],
+   "land_gewaesser": "Deutschland",
+   "uebertragbar_nl": "gut",
+   "relevant": false,
+   "kurz": "Kanalvorstellung des Guides ohne Fachaussagen.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": false
+  },
+  {
+   "video_id": "579wbPBi7Do",
+   "titel": "Drop-Shot Montage ohne Knoten",
+   "url": "https://www.youtube.com/watch?v=579wbPBi7Do",
+   "typ": "erklaerung",
+   "zielfische": [
+    "barsch",
+    "zander",
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (Spundwand/Hafen, Herbst, Stillwasser)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Dropshot auf Barsch ohne Knoten: Pintail an Nosehook, Gewicht so leicht wie möglich, kaltes Wasser Tauwurm, Köderfisch mit Stahlvorfach; Herbst-Hakensitz.",
+   "offen_erlaubnis": "Hinweis: In manchen Regionen dürfen Einsteiger (Jugend-/Einsteigerschein) keine Kunstköder, aber Naturköder nutzen (nur Erwähnung)",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "bQRrKnBFSxM",
+   "titel": "Fishing for pike with a float: Deadbait session",
+   "url": "https://www.youtube.com/watch?v=bQRrKnBFSxM",
+   "typ": "gear",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (Boot/Ufer, Polder, Baggersee; Produktvorstellung Posen)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Posenmodelle für Totköderfisch auf Hecht: Pikebob überträgt Wellen, Driftpose an Schilfkante/Brücke, Segelpose für Distanz; wenige Standortaussagen, viel Material.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "yF2U6fSTCp4",
+   "titel": "Float or bottom lead? Predator rigs from the fishing guide",
+   "url": "https://www.youtube.com/watch?v=yF2U6fSTCp4",
+   "typ": "erklaerung",
+   "zielfische": [
+    "zander",
+    "hecht",
+    "andere:aal"
+   ],
+   "land_gewaesser": "Deutschland (Stillgewässer/Kante, Dämmerung)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Ansitz auf Räuber: Grundmontage bei Strömung und Weite, Pose im Stillwasser; Liftmontage mit Schrot hält die Pose an Kante statisch; Zander/Aal kommen in der Dämmerung an die Kante.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "2Wt3HNVtKOU",
+   "titel": "Friedliche Räuber: Suchtpotenzial, anschlagen nicht vergessen!",
+   "url": "https://www.youtube.com/watch?v=2Wt3HNVtKOU",
+   "typ": "fangbericht",
+   "zielfische": [
+    "andere:doebel",
+    "andere:aland"
+   ],
+   "land_gewaesser": "Deutschland (kleiner Fluss/Bach mit überhängenden Bäumen, Sommer)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Pirschen mit Schwimmbrot auf Döbel/Aland unter überhängenden Bäumen; leichtes Gerät, Kleinfische locken die großen Friedfische an.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "bzzyUiO8QQg",
+   "titel": "From the Bank: Pike Fishing in May Made Easy",
+   "url": "https://www.youtube.com/watch?v=bzzyUiO8QQg",
+   "typ": "fangbericht",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (kleiner, flacher Vereinssee, Endmoränenlandschaft, Ufer mit Wathose)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Hechtsaison im Frühjahr am flachen Vereinssee: Hechte in den ersten Seerosenblättern und flachen Buchten (unter 1,5 m); flachlaufende Köder, Anpirschen vom Ufer; Wasser fällt, Kraut wächst schnell zu.",
+   "offen_erlaubnis": "Schonzeit vorbei, Saisonstart (nur Hinweis)",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "64yvxlIIUHQ",
+   "titel": "Gear Check: Rods and Reels",
+   "url": "https://www.youtube.com/watch?v=64yvxlIIUHQ",
+   "typ": "gear",
+   "zielfische": [],
+   "land_gewaesser": "Deutschland (Händler/Guide, Gerätekunde)",
+   "uebertragbar_nl": "gut",
+   "relevant": false,
+   "kurz": "Reine Gerätekunde (Rollengröße, Übersetzung, Wurfgewicht, Schnur); keine Wetter-/Standplatzaussagen.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": false
+  },
+  {
+   "video_id": "fr66umbjZYw",
+   "titel": "How easy it is to catch zander in June",
+   "url": "https://www.youtube.com/watch?v=fr66umbjZYw",
+   "typ": "fangbericht",
+   "zielfische": [
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland (beruhigter Flussabschnitt ohne Buhnen, gerade Steinpackung, 1. Juni Saisonstart)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Zander-Saisonstart 1. Juni: kleine Köder und leichte Jigköpfe an gerader Steinpackung mit zwei Stufen (2,5 und 4 m), Fächerwürfe, Polbrille; kleine beruhigte Bereiche statt starker Strömung.",
+   "offen_erlaubnis": "Zander-Schonzeit endet 1. Juni (Bundesland, laut Sprecher); nur Hinweis, NL/Borken separat prüfen",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "XTpmheuXkWU",
+   "titel": "How to Catch More Pike at the Start of the Season!",
+   "url": "https://www.youtube.com/watch?v=XTpmheuXkWU",
+   "typ": "fangbericht",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (Boot/Flachwasser, See, Frühjahr)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Hechtsaison Frühjahr: flache Zone 0,8-2 m an Laichgebiet auf hartem Boden, Wasser um 12-16 Grad; Glidebait in Farbe und mit Druck; mehrere Fische je Stelle; nach kalten Nächten später starten.",
+   "offen_erlaubnis": "Saisonstart/Schonzeit endet (nur Erwähnung)",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "s9zGwF6E_7A",
+   "titel": "How to Properly Clean Up in Water Lily Fields!",
+   "url": "https://www.youtube.com/watch?v=s9zGwF6E_7A",
+   "typ": "erklaerung",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (See mit Seerosenfeldern, Frühjahr/Sommer, flach)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Seerosenfelder sind Hechtmagnete; Spinnerbait mit Gummi-Trailer (10-20 g) lässt sich durch die Seerosen kobeln; steiler Rutenwinkel, solange Felder noch offen sind.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "MjFilA6WcDU",
+   "titel": "Luring pike from the depths",
+   "url": "https://www.youtube.com/watch?v=MjFilA6WcDU",
+   "typ": "erklaerung",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (Kiesgrube/Vereinssee, 8-15 m tief, Winter, kaltes klares Wasser)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Winter-Freiwasserangeln auf Hecht: bei klarem Wasser unter etwa 8 Grad stehen Hechte tief, Köder (Jerkbait/großer Gummi) weit darüber im oberen Drittel anbieten, sehr langsam; nicht überhastet anschlagen.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "sQP_lFdUq-I",
+   "titel": "My Bait for Pike, Zander & Perch | A Summer Guarantee",
+   "url": "https://www.youtube.com/watch?v=sQP_lFdUq-I",
+   "typ": "technik",
+   "zielfische": [
+    "hecht",
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland (Kleinstgewaesser, flach, krautig, Sommer)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Bladed Jig als Suchkoeder an einem ultraflachen Kleinstgewaesser im Sommer: Hecht nach Fehlbissen gefangen, Technik und Trailer-Wahl erklaert.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "ygSUDZT-UT4",
+   "titel": "Now on sea trout | The best spots, conditions and tackle",
+   "url": "https://www.youtube.com/watch?v=ygSUDZT-UT4",
+   "typ": "erklaerung",
+   "zielfische": [
+    "andere:meerforelle"
+   ],
+   "land_gewaesser": "Ostsee-Kueste (Ruegen, Mecklenburg-Vorpommern), Winter",
+   "uebertragbar_nl": "nein",
+   "relevant": true,
+   "kurz": "Meerforellenangeln an der Ostseekueste im Winter: Wind und Welle, 4-6 Grad, Stroemungs- und Truebungskanten, Wurfwinkel und Geraet.",
+   "offen_erlaubnis": "Meerforelle: Schonzeit in MV 1. September bis 15. Dezember; braune (laichreife) Fische nicht entnehmen, blanke duerfen entnommen werden. Nicht fuer NL relevant.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "7AgmlI-Fbcc",
+   "titel": "Perch escalation on the surface! How it's done",
+   "url": "https://www.youtube.com/watch?v=7AgmlI-Fbcc",
+   "typ": "erklaerung",
+   "zielfische": [
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland (See mit Totholz und Kraut, Hochsommer)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Hochsommer-Barsche mit Popper an Totholz und hochstehendem Kraut: mittags zu heiss, abends in der Daemmerung starke Oberflaechenaktion.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "vytdswTCrdU",
+   "titel": "Pike Escalation in Open Water | Successful Lures, Spots & Strategies",
+   "url": "https://www.youtube.com/watch?v=vytdswTCrdU",
+   "typ": "fangbericht",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Mecklenburg-Vorpommern (Mueritz-Region), grosser Naturgewaesser, Mai",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Freiwasser-Hechtangeln im Mai vom driftenden Boot mit grossem Gummifisch (Butcher): Fische nur 1-4 m unter der Oberflaeche trotz 15 m Tiefe, Firetiger bei bedecktem Himmel besser als Naturdekor.",
+   "offen_erlaubnis": "Seit 1. Januar angedrueckte Widerhaken Pflicht (MV); Namensmass, grosser Hecht (ca. 1,04 m) zurueckgesetzt.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "l8y9JLfIJi8",
+   "titel": "SO habe ich noch nie am Forellensee gefangen. Neue Methode räumt auf",
+   "url": "https://www.youtube.com/watch?v=l8y9JLfIJi8",
+   "typ": "fangbericht",
+   "zielfische": [
+    "andere:forelle",
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland (Forellenanlage/Forellensee, Brandenburg-Raum)",
+   "uebertragbar_nl": "nein",
+   "relevant": true,
+   "kurz": "Forellenanlage in der Raubfischschonzeit: Gummiwurm (Boggy) mit 0,5-g-Nailsinker, lockere Schnur am Grund und Solid-Tip faengt Forellen; Methode stammt aus dem Barschangeln in Schweden.",
+   "offen_erlaubnis": "Raubfischschonzeit/Kunstkoederverbote werden allgemein erwaehnt (je nach Region); Forellenanlage ist davon ausgenommen. Keine konkrete Regel.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "2ugfludDyAw",
+   "titel": "Schockfarben bei Sonne | Die Sommer-Hechte drehen durch",
+   "url": "https://www.youtube.com/watch?v=2ugfludDyAw",
+   "typ": "erklaerung",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland (glasklarer flacher Waldsee, Sommer)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Bei gleissender Sonne und glasklarem Wasser mittags: Schockfarben (weiss/UV, Firetiger) provozieren inaktive Hechte, Naturdekor haette keine Reaktion ausgeloest.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "ZkiqXJQLKKo",
+   "titel": "Street fishing for bass | What you need & what you don't",
+   "url": "https://www.youtube.com/watch?v=ZkiqXJQLKKo",
+   "typ": "erklaerung",
+   "zielfische": [
+    "barsch",
+    "zander",
+    "hecht"
+   ],
+   "land_gewaesser": "Norddeutschland (Hamburg-Raum), staedtische Kanaele und Hafenbecken, Herbst",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Streetfishing im Herbst/Winter an Spundwaenden, Brucken und Kanaelen: Biomasse konzentriert sich in der Stadt, im Sommer weichen Fische in die Stroemung aus; minimale Ausruestung mit Jigspinner.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "QpAph4cEd1Q",
+   "titel": "Summer hotspot for all predators! How to catch them at the weir",
+   "url": "https://www.youtube.com/watch?v=QpAph4cEd1Q",
+   "typ": "erklaerung",
+   "zielfische": [
+    "zander",
+    "hecht",
+    "barsch",
+    "andere:rapfen"
+   ],
+   "land_gewaesser": "Deutschland (altes Wehr an Fluss/Kanal, Hochsommer)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Wehre als Hochsommer-Hotspot: Rueckstromzonen, beruhigte Bereiche und Auslauf; Zander im Schaum am Grund, Hecht im ruhigen Wasser, Rapfen und Barsch an Stroemungskanten; Oberflaechenkoeder bringt Rapfen.",
+   "offen_erlaubnis": "Wehranlagen: nur legale Angelbereiche betreten (kein Betriebsgelaende).",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "3JccpSJbWik",
+   "titel": "Targeting Zander, Perch, and Eel with a Feeder Rod",
+   "url": "https://www.youtube.com/watch?v=3JccpSJbWik",
+   "typ": "fangbericht",
+   "zielfische": [
+    "zander",
+    "barsch",
+    "andere:aal"
+   ],
+   "land_gewaesser": "Deutschland (Fluss/See mit Grundeln, Hochsommer-Abend)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Abendansitz im Hochsommer mit zwei Feederruten (Tauwurm und tote Grundel): Barsch bei Restlicht auf Wurm, danach zwei Aale; Zander kam nicht.",
+   "offen_erlaubnis": "Aal: Mindestmass 50 cm (im Video genannt); zwei Ruten mit totem Koederfisch erlaubt (je nach Region verschieden).",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "eSotbHu2A-8",
+   "titel": "The Ultimate Summer Predator Fishing Guide | Perch, Zander, Asp & Co.",
+   "url": "https://www.youtube.com/watch?v=eSotbHu2A-8",
+   "typ": "erklaerung",
+   "zielfische": [
+    "barsch",
+    "zander",
+    "hecht",
+    "andere:rapfen",
+    "andere:aal"
+   ],
+   "land_gewaesser": "Deutschland (Nordwesten/See und Fluesse, Mitte Juni bis Ende August)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Sommerleitfaden: Barsch als Sommerfisch Nr. 1 mit Wechsel der Koeder, Zander im See nachts flach mit Wobbler, im Fluss mit Gummi an Stroemungskanten, Rapfen am Wehr; frueh (5-7 Uhr) und abends (19-22 Uhr) angeln.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "ysObYGHka8Q",
+   "titel": "The best hard baits for pike, perch and zander, and how to use them",
+   "url": "https://www.youtube.com/watch?v=ysObYGHka8Q",
+   "typ": "erklaerung",
+   "zielfische": [
+    "hecht",
+    "barsch",
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland (allgemeine Koederkunde)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Erklaerung der Hardbait-Klassen (Zanderwobbler, Twitchbait, Crankbait/Bottom Bouncing, Hechtwobbler, Glidebait, Popper, Stickbait) und wofuer sie eingesetzt werden.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "Jh_1CSDwq5Q",
+   "titel": "The trick in summer | 90% of the lake is uninteresting!",
+   "url": "https://www.youtube.com/watch?v=Jh_1CSDwq5Q",
+   "typ": "erklaerung",
+   "zielfische": [
+    "hecht",
+    "barsch",
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland (Seen ab ca. 5 ha, Hauptwind West/Suedwest)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Wind an die Kante, Fisch in der Hand: auflandige, windbeeinflusste Uferseite (bei West/Suedwestwind die Ostseite) ist hart, sauerstoffreich und krautreich; dort stehen die Raeuber, Hecht am Windufer gefangen.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "bFlAHVTU_YY",
+   "titel": "Understanding and Fishing New Waters! 5-Step Plan to Success",
+   "url": "https://www.youtube.com/watch?v=bFlAHVTU_YY",
+   "typ": "erklaerung",
+   "zielfische": [
+    "hecht",
+    "barsch",
+    "zander"
+   ],
+   "land_gewaesser": "Norddeutschland (tiefer klarer Schlauchsee mit Berufsfischerei, Sommer/Herbst)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Fuenf-Schritte-Plan fuer unbekannte Gewaesser: Erstfuehlung, Karten/Satellit, Tiefenkarte, Austausch (Angelgeraetehaendler, Angelkarte), Begehung; 90/10-Regel der interessanten Wasserflaeche.",
+   "offen_erlaubnis": "Angelkarte beim Haendler holen: dort Auskunft zu Ufer-/Bootsregeln; Gewaesser von Berufsfischer bewirtschaftet.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "jJsfrbARueU",
+   "titel": "Using a feeder rod for catching baitfish",
+   "url": "https://www.youtube.com/watch?v=jJsfrbARueU",
+   "typ": "erklaerung",
+   "zielfische": [
+    "hecht",
+    "zander",
+    "andere:aal"
+   ],
+   "land_gewaesser": "Deutschland (Havel-Gewaesser/Stadtbereich, Herbst)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Koederfischbeschaffung mit Feederrute im Herbst: mittlere schlanke Rotaugen fuer Hecht, kleine fuer Zander und Aal; Maiskoerner selektieren, Maden fangen kleinere Fische.",
+   "offen_erlaubnis": "Koederfische: nicht jeder Koederfisch erlaubt (z.B. keine Makrele in Deutschland); frische Koederfische duerfen eingefroren in anderem Gewaesser (bundeslandabhaengig) verwendet werden; weidgerecht betaeuben und toeten. Nicht fuer NL relevant, dort Makrele ueblich.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "IybyFX2qQh8",
+   "titel": "WHAT a Fishing Guide does now | Targeting Zander, Pike, and Perch in Autumn",
+   "url": "https://www.youtube.com/watch?v=IybyFX2qQh8",
+   "typ": "erklaerung",
+   "zielfische": [
+    "zander",
+    "hecht",
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland (Seen und Fluesse, Herbstbeginn)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Herbstbeginn: Zander werden zuerst greifbar, wenn die Sprungschicht aufloest und Nachtkuehle plus Wind die flachen Strukturen oxygenieren; Hechte folgen bei 12-15 Grad, Barsche rotten sich spaeter zusammen.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "9R5HNmuhXX8",
+   "titel": "What do the pros do differently when spoon fishing? I ask the expert",
+   "url": "https://www.youtube.com/watch?v=9R5HNmuhXX8",
+   "typ": "interview",
+   "zielfische": [
+    "andere:forelle"
+   ],
+   "land_gewaesser": "Deutschland (Forellensee/Forellenanlage)",
+   "uebertragbar_nl": "nein",
+   "relevant": true,
+   "kurz": "Spoon-Angeln am Forellensee: leichtes Geraet, Spoons 1,4-2,8 g, langsam fuehren, bei Angeldruck gedeckte Farben und ruhigere Blaetter; Fischfuetterung nicht schlecht fuer Fang.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "MxJzkJ-eEx8",
+   "titel": "Winter Zander | Spots & Lures from the Predator Fish Guide",
+   "url": "https://www.youtube.com/watch?v=MxJzkJ-eEx8",
+   "typ": "erklaerung",
+   "zielfische": [
+    "zander"
+   ],
+   "land_gewaesser": "Deutschland (eutrophe Stillgewaesser 4-5 m, Dezember/Januar)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Winterzander unter 8 Grad: Zander liegen passiv am Fuss der Kante in der tieferen, waermeren Schicht, bei kaltem Wind Oberflaeche fischleer; leichte Koepfe, langsame Fuehrung parallel zur Kante; alternativ ueber monotone Flaechen mit schwerem Kopf.",
+   "offen_erlaubnis": "Fischschutz: nicht tiefer als ca. 10 m angeln (Barotrauma, hohe Sterblichkeit).",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "AjDto-9LaEI",
+   "titel": "You have to find this spot | Zander fishing in winter",
+   "url": "https://www.youtube.com/watch?v=AjDto-9LaEI",
+   "typ": "erklaerung",
+   "zielfische": [
+    "zander",
+    "barsch"
+   ],
+   "land_gewaesser": "Deutschland (Stillgewaesser mit tiefem Steinfeld, Winter)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Winterzander an kleinen tiefen Steinfeldern in Stillgewaessern: finden ueber Haenger/Sidescan, hängerfrei mit Dropshot und kurzem Vorfach (25-30 cm), langsame Fuehrung.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  }
+ ],
+ "regeln": [
+  {
+   "id": "X175",
+   "kategorie": "technik",
+   "titel": "Es gibt laut Guide einige wenige Spitzentage und etwa 50 Katastrophentage pro Jahr, meist…",
+   "fischarten": [
+    "hecht",
+    "zander",
+    "barsch"
+   ],
+   "gewaessertyp": [
+    "see",
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "ganzjaehrig"
+   ],
+   "bedingung": {
+    "text": "Schlechte Tage"
+   },
+   "aussage": "Es gibt laut Guide einige wenige Spitzentage und etwa 50 Katastrophentage pro Jahr, meist bei Hitze, Sauerstoffmangel, bleiernder Sonne; an den übrigen Tagen zählen Erfahrung und Fleiß.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "eozwn2685Wc",
+     "titel": "Angelmythen auf dem Prüfstand",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=eozwn2685Wc"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: schwach. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X176",
+   "kategorie": "technik",
+   "titel": "Posenmontage mit totem Köderfisch im Freiwasser (Hälfte der Tiefe bis oberes Drittel) ist…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see",
+    "kanal",
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "ganzjaehrig"
+   ],
+   "bedingung": {
+    "text": "stehendes Wasser, wenig Bootsverkehr"
+   },
+   "aussage": "Posenmontage mit totem Köderfisch im Freiwasser (Hälfte der Tiefe bis oberes Drittel) ist gut an Bäumen, Brückenpfeilern, Kanten; ungeeignet bei starker Strömung und bei viel Bootsverkehr.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "iNODcVGMZTU",
+     "titel": "Baitfish on the bottom or in midwater",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=iNODcVGMZTU"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X177",
+   "kategorie": "technik",
+   "titel": "Grundmontage mit freilaufendem schweren Blei, Anti-Tangle-Röhrchen und Einzelhaken- oder…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "fluss_gross",
+    "see"
+   ],
+   "jahreszeit": [
+    "ganzjaehrig"
+   ],
+   "bedingung": {
+    "text": "Strömung, große Distanz, tiefstehende/inaktive Fische"
+   },
+   "aussage": "Grundmontage mit freilaufendem schweren Blei, Anti-Tangle-Röhrchen und Einzelhaken- oder Zweidrillings-Vorfach (ca. 70 cm) bei Strömung, Distanz oder passiven tiefen Hechten; Schwimmblase eingefrorener Köderfische zerstechen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "iNODcVGMZTU",
+     "titel": "Baitfish on the bottom or in midwater",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=iNODcVGMZTU"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X178",
+   "kategorie": "technik",
+   "titel": "Kleine, gedrungene Glidebaits fliegen weit und laufen von unten nach oben aufreizend;",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Klares Wasser, flache Struktur"
+   },
+   "aussage": "Kleine, gedrungene Glidebaits fliegen weit und laufen von unten nach oben aufreizend; sie werden bei Hechten in 1,5 m auf Struktur eher wahrgenommen als ein Jigkopf-Gummi, der unter oder neben ihnen vorbeigeht.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "jlCnosuZVPg",
+     "titel": "Beste Zeit für Hecht: Plätze & Techniken im Mai",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=jlCnosuZVPg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X179",
+   "kategorie": "technik",
+   "titel": "Beim Totköderfisch lieber etwas zu früh anschlagen: bei zwei kleineren scharfen Drillingen…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see",
+    "kiesgrube"
+   ],
+   "jahreszeit": [
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Anschlag beim Posenbiss"
+   },
+   "aussage": "Beim Totköderfisch lieber etwas zu früh anschlagen: bei zwei kleineren scharfen Drillingen meist nach unter 10 bis 30 Sekunden; im Herbst bei spritzigen Fischen direkt, je kälter, desto langsamer die Bisse und desto länger kann man warten. Die alte Zigarettenlänge führt zu tief gehakten Fischen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "sIpbdLW9rvc",
+     "titel": "Big Pike Secrets! Two Baitfish Pros Reveal EVERYTHING",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=sIpbdLW9rvc"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: mehrfach, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X180",
+   "kategorie": "technik",
+   "titel": "Meeresfische (Makrele, Hering, Stint) funktionieren erst bei kühlerem Wasser sinnvoll, im…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see",
+    "kiesgrube",
+    "hafen"
+   ],
+   "jahreszeit": [
+    "winter",
+    "herbst",
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Wassertemperatur"
+   },
+   "aussage": "Meeresfische (Makrele, Hering, Stint) funktionieren erst bei kühlerem Wasser sinnvoll, im Sommer lösen sie sich in 2-3 Stunden auf; im Sommer Rotauge im Mittelwasser. In neuen Gewässern verschiedene Köderfischarten testen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "sIpbdLW9rvc",
+     "titel": "Big Pike Secrets! Two Baitfish Pros Reveal EVERYTHING",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=sIpbdLW9rvc"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland/Holland; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: mehrfach, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "L65",
+   "kategorie": "standplatz_see",
+   "titel": "Jäger stehen im Freiwasser und nehmen dort Beute, Sammler liegen am Boden und nehmen tote…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see",
+    "kiesgrube"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Winter, passive Fische"
+   },
+   "aussage": "Jäger stehen im Freiwasser und nehmen dort Beute, Sammler liegen am Boden und nehmen tote Fische; größere Hechte sind häufiger Sammler. Im Winter spricht das für Grundpräsentation, weil Fische Energie sparen; Kunstköderangler fischen an solchen Fischen oft vorbei.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "sIpbdLW9rvc",
+     "titel": "Big Pike Secrets! Two Baitfish Pros Reveal EVERYTHING",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=sIpbdLW9rvc"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X181",
+   "kategorie": "technik",
+   "titel": "Bei Strömung und Distanz ist die Grundmontage besser als Pose (Köder bleibt statisch), im…",
+   "fischarten": [
+    "zander",
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "fluss_gross",
+    "kanal",
+    "see"
+   ],
+   "jahreszeit": [
+    "ganzjaehrig"
+   ],
+   "bedingung": {
+    "text": "Strömung oder große Wurfweite"
+   },
+   "aussage": "Bei Strömung und Distanz ist die Grundmontage besser als Pose (Köder bleibt statisch), im Stillwasser ist die Pose feinfühliger mit weniger Widerstand beim Biss. Stopper gehören nicht oberhalb des durchlaufenden Grundbleis.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "yF2U6fSTCp4",
+     "titel": "Float or bottom lead? Predator rigs from the fishing guide",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=yF2U6fSTCp4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X182",
+   "kategorie": "technik",
+   "titel": "Großer Jerkbait (z",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "kiesgrube",
+    "see"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Sichtweite mindestens 2-4 m, Wasser 3-8 Grad"
+   },
+   "aussage": "Großer Jerkbait (z. B. Snatch) weit werfen, ausgelöst mit Zählen absinken lassen (ca. 4 m), dann mit halben Kurbelumdrehungen faulenzend jerken; Einholzeit über 4 Minuten, auffällige Farben. Alternative: große Gummis mit Belly-Weights konstant auf ca. 4 m. Bei klarem Wasser sinnvoll, bei Trübung nicht.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "MjFilA6WcDU",
+     "titel": "Luring pike from the depths",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=MjFilA6WcDU"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X183",
+   "kategorie": "technik",
+   "titel": "Das Blatt erzeugt Auftrieb: auch mit schwerem Kopf (ca",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": "polder_graben",
+   "jahreszeit": "sommer",
+   "bedingung": {
+    "text": "flaches Kraut / Seerosen"
+   },
+   "aussage": "Das Blatt erzeugt Auftrieb: auch mit schwerem Kopf (ca. 14 g) laeuft der Koeder hoch ueber flachem Kraut; als Trailer ein Schaufelschwanz mit wenig Vibration, damit der Blattdruck nicht neutralisiert wird.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "sQP_lFdUq-I",
+     "titel": "My Bait for Pike, Zander & Perch | A Summer Guarantee",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=sQP_lFdUq-I"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland Kleinstgewaesser; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X184",
+   "kategorie": "technik",
+   "titel": "Driftsack bremst die Drift;",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": "see",
+   "jahreszeit": "fruehjahr",
+   "bedingung": {
+    "text": "Driftangeln im Freiwasser"
+   },
+   "aussage": "Driftsack bremst die Drift; Wuerfe staffeln (flach und 5-6 s absinken), Spinnstopps von 2-3 s und wechselndes Tempo; nach dem Auftreffen Freilauf schliessen, Bisse oft schon in der ersten Absinkphase.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "vytdswTCrdU",
+     "titel": "Pike Escalation in Open Water | Successful Lures, Spots & Strategies",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=vytdswTCrdU"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Mueritz-Region MV; Übertragbarkeit auf NL/Westmünsterland: eingeschraenkt. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X185",
+   "kategorie": "technik",
+   "titel": "Hotspot-Zone zuerst mit kleinem Gummifisch und kleinen Twitches in lockerer Schnur, Rute…",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": "fluss_klein",
+   "jahreszeit": "sommer",
+   "bedingung": {
+    "text": "Rueckstromzone hinter dem Wehr"
+   },
+   "aussage": "Hotspot-Zone zuerst mit kleinem Gummifisch und kleinen Twitches in lockerer Schnur, Rute sehr hoch halten (Schnur treibt ab); kleine Koeder, da viel Kleinfisch konzentriert; Wehrverbauung hakelig.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "QpAph4cEd1Q",
+     "titel": "Summer hotspot for all predators! How to catch them at the weir",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=QpAph4cEd1Q"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL/Westmünsterland: eingeschraenkt. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X186",
+   "kategorie": "technik",
+   "titel": "Hechtmodelle sind volumenreiche, handlange Hardbaits (Wobbler, Glidebait/Jerkbait) mit…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": "see",
+   "jahreszeit": "unbekannt",
+   "bedingung": {
+    "text": "Freiwasser/Kraut"
+   },
+   "aussage": "Hechtmodelle sind volumenreiche, handlange Hardbaits (Wobbler, Glidebait/Jerkbait) mit horizontalem Zickzack, die hoch im Wasser laufen und nur ueber Kurbeltempo statt harter Rutenschlaege gefuehrt werden.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "ysObYGHka8Q",
+     "titel": "The best hard baits for pike, perch and zander, and how to use them",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=ysObYGHka8Q"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: schwach. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X187",
+   "kategorie": "technik",
+   "titel": "Fuer Hecht mittlere, schlanke Rotaugen/Rotfedern (oder Barsche, wo erlaubt) als toter…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": "kanal",
+   "jahreszeit": "herbst",
+   "bedingung": {
+    "text": "Deadbait-Ansitz im Herbst"
+   },
+   "aussage": "Fuer Hecht mittlere, schlanke Rotaugen/Rotfedern (oder Barsche, wo erlaubt) als toter Koederfisch; sehr hochrueckige Brassen/Guester weniger geeignet; grosse Koeder selektieren Grosshechte.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "jJsfrbARueU",
+     "titel": "Using a feeder rod for catching baitfish",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=jJsfrbARueU"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL/Westmünsterland: eingeschraenkt. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  }
+ ]
+}

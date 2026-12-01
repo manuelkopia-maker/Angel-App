@@ -1,0 +1,1503 @@
+{
+ "meta": {
+  "titel": "Angel-App: Regeln aus ZECK Deadbait (Teil 13)",
+  "erstellt": "2026-12-01",
+  "quelle_kanaele": [
+   "ZECK Deadbait"
+  ],
+  "transkripte_geprueft": 17,
+  "transkripte_mit_verwertbaren_aussagen": 15,
+  "aussagen_gesamt": 60,
+  "aussagen_neu_regel": 18,
+  "aussagen_neu_einzelfall_ohne_regel": 15,
+  "aussagen_neu_andere_fische": 4,
+  "bestehende_regeln_bestaetigt_oder_ergaenzt": 27,
+  "widerspruchs_aussagen": 0,
+  "hinweise": [
+   "Alle neuen Regeln sind effekt=hinweis, gewichtung=0 (jeweils nur ein Video) und fließen nicht in die Spot-Bewertung ein, bis sie bestätigt sind.",
+   "Transkripte ohne Zeitstempel: Quelle ist Video-Link plus 'kein Zeitstempel'. Aussagen in eigenen Worten, keine Zitate.",
+   "Regionale Übertragbarkeit steht je Regel im Feld unsicherheit. Keine Aufnahmen aus Arnheim/Borculo/Borken.",
+   "Schonzeiten, Mindestmaße, VISpas, Fischereischein, Gastkarten bleiben offen (Hinweise nur im Prüfprotokoll unter offen_erlaubnis).",
+   "Schwache Einzelfälle wurden nicht zu Regeln, sondern stehen unter einzelbelege_ohne_regel."
+  ]
+ },
+ "bestaetigte_bestehende_regeln": [
+  {
+   "regel": "W01",
+   "neue_quellen": [
+    "nESmarSDKfA",
+    "D_W0nIbvtrQ",
+    "nRVRAxvI0Xg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Der Sprecher setzt sich auf die windzugewandte Nordostseite: dorthin werden Nahrung,… | In tiefen Baggerseen ohne Krautteppich waechst Kraut nur an den Kanten der windzugewandten…"
+  },
+  {
+   "regel": "W02",
+   "neue_quellen": [
+    "nESmarSDKfA",
+    "D_W0nIbvtrQ",
+    "nRVRAxvI0Xg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Der Sprecher setzt sich auf die windzugewandte Nordostseite: dorthin werden Nahrung,… | In tiefen Baggerseen ohne Krautteppich waechst Kraut nur an den Kanten der windzugewandten…"
+  },
+  {
+   "regel": "L02",
+   "neue_quellen": [
+    "nESmarSDKfA",
+    "9aW9Ib8zbU8"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Koeder werden an die Kante bzw | An einem Grossgewaesser zuerst anhand einer Tiefenkarte planen: eng liegende Tiefenlinien…"
+  },
+  {
+   "regel": "H14",
+   "neue_quellen": [
+    "nESmarSDKfA"
+   ],
+   "status": "ergaenzt",
+   "notiz": "An stark befischten Gewaessern fressen Hechte kleine weggeworfene Koederreste;"
+  },
+  {
+   "regel": "D02",
+   "neue_quellen": [
+    "vfIEuCNpz5k"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Sobald es dunkel wird, ziehen sich Futterfische an die Steinpackung;"
+  },
+  {
+   "regel": "G07",
+   "neue_quellen": [
+    "vfIEuCNpz5k"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Sobald es dunkel wird, ziehen sich Futterfische an die Steinpackung;"
+  },
+  {
+   "regel": "X69",
+   "neue_quellen": [
+    "vfIEuCNpz5k"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Koederfisch (Rotauge) an der Pose treibend knapp ueber Grund oder abgelegt;"
+  },
+  {
+   "regel": "K07",
+   "neue_quellen": [
+    "NvPFJBRtnQE"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im warmen Sommer ist der Zander lichtscheu und steht an Schattenplaetzen unter Baeumen,…"
+  },
+  {
+   "regel": "S06",
+   "neue_quellen": [
+    "NvPFJBRtnQE"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im warmen Sommer ist der Zander lichtscheu und steht an Schattenplaetzen unter Baeumen,…"
+  },
+  {
+   "regel": "L31",
+   "neue_quellen": [
+    "NvPFJBRtnQE"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Sommer wird nach Schatten und Sauerstoff gesucht: Schleusen, Pumpwerke und Kanaele mit…"
+  },
+  {
+   "regel": "K03",
+   "neue_quellen": [
+    "NvPFJBRtnQE"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Sommer wird nach Schatten und Sauerstoff gesucht: Schleusen, Pumpwerke und Kanaele mit…"
+  },
+  {
+   "regel": "T14",
+   "neue_quellen": [
+    "NvPFJBRtnQE"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Sommer wird nach Schatten und Sauerstoff gesucht: Schleusen, Pumpwerke und Kanaele mit…"
+  },
+  {
+   "regel": "X77",
+   "neue_quellen": [
+    "TUJ4gPJZ_cY",
+    "emiaqIWA1ts"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Bei etwa 0 Grad lagen die Fische am Grund; | Bei Schnee und strenger Kaelte kam ein dicker Winterhecht schnell auf die Zigarrenpose;"
+  },
+  {
+   "regel": "H04",
+   "neue_quellen": [
+    "TUJ4gPJZ_cY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Bei etwa 0 Grad lagen die Fische am Grund;"
+  },
+  {
+   "regel": "AF57",
+   "neue_quellen": [
+    "sVhtSWUWTnY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Aale beissen in klar abgegrenzten Phasen: erste Phase ab Einbruch der Dunkelheit etwa 1,5…"
+  },
+  {
+   "regel": "AF68",
+   "neue_quellen": [
+    "sVhtSWUWTnY"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Aale beissen in klar abgegrenzten Phasen: erste Phase ab Einbruch der Dunkelheit etwa 1,5…"
+  },
+  {
+   "regel": "G05",
+   "neue_quellen": [
+    "sVhtSWUWTnY",
+    "1YsFOndPd1k"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Gute Stellen: schnelles Wasser mit beruhigter Zone (Kehrstroemung, kleine Wehre), flache… | Hotspots im Hafen sind Bruecken mit Schatten, Rammschutz und Brueckenpfeiler (Unterschlupf);"
+  },
+  {
+   "regel": "J26",
+   "neue_quellen": [
+    "9aW9Ib8zbU8"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Winter stehen Hechte am Fuss der Kante, im Fruehjahr und Herbst ziehen sie aktiver auch…"
+  },
+  {
+   "regel": "L02",
+   "neue_quellen": [
+    "D_W0nIbvtrQ"
+   ],
+   "status": "ergaenzt",
+   "notiz": "In 8-10 m tiefen Baggerseen ohne Bewuchs ist die Kante der Zugweg: Kante mit Ausloten…"
+  },
+  {
+   "regel": "L07",
+   "neue_quellen": [
+    "D_W0nIbvtrQ"
+   ],
+   "status": "ergaenzt",
+   "notiz": "In 8-10 m tiefen Baggerseen ohne Bewuchs ist die Kante der Zugweg: Kante mit Ausloten…"
+  },
+  {
+   "regel": "J02",
+   "neue_quellen": [
+    "nRVRAxvI0Xg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Zum Saisonstart stehen Hechte noch an den Krautkanten (Kante auf 8-9 m, Kraut ca"
+  },
+  {
+   "regel": "T23",
+   "neue_quellen": [
+    "nRVRAxvI0Xg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Zum Saisonstart stehen Hechte noch an den Krautkanten (Kante auf 8-9 m, Kraut ca"
+  },
+  {
+   "regel": "L04",
+   "neue_quellen": [
+    "nRVRAxvI0Xg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Uferseite aufsuchen, auf die der Wind drueckt (meist Suedwest): dort waelzt sich warmes…"
+  },
+  {
+   "regel": "H01",
+   "neue_quellen": [
+    "nRVRAxvI0Xg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Fruehjahr beissen Hechte aggressiv und schlucken schnell: sofort anschlagen (kleiner…"
+  },
+  {
+   "regel": "H09",
+   "neue_quellen": [
+    "nRVRAxvI0Xg"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Im Fruehjahr beissen Hechte aggressiv und schlucken schnell: sofort anschlagen (kleiner…"
+  },
+  {
+   "regel": "T12",
+   "neue_quellen": [
+    "nRVRAxvI0Xg"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Mai reichen handlange Koederfische (15-20 cm, Rotauge, Barsch);"
+  },
+  {
+   "regel": "H12",
+   "neue_quellen": [
+    "1YsFOndPd1k"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Hotspots im Hafen sind Bruecken mit Schatten, Rammschutz und Brueckenpfeiler (Unterschlupf);"
+  },
+  {
+   "regel": "S06",
+   "neue_quellen": [
+    "1YsFOndPd1k"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Hotspots im Hafen sind Bruecken mit Schatten, Rammschutz und Brueckenpfeiler (Unterschlupf);"
+  },
+  {
+   "regel": "H01",
+   "neue_quellen": [
+    "1YsFOndPd1k"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Mit Pose und Blei Kante ausloten, Koeder driftend im Mittelwasser, knapp ueber Grund und…"
+  },
+  {
+   "regel": "H09",
+   "neue_quellen": [
+    "1YsFOndPd1k"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Mit Pose und Blei Kante ausloten, Koeder driftend im Mittelwasser, knapp ueber Grund und…"
+  },
+  {
+   "regel": "J02",
+   "neue_quellen": [
+    "8v289cB5yv4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Fruehjahr stehen Hechte hart an der Krautkante auf Wurfweite und sind relativ leicht zu…"
+  },
+  {
+   "regel": "T23",
+   "neue_quellen": [
+    "8v289cB5yv4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Fruehjahr stehen Hechte hart an der Krautkante auf Wurfweite und sind relativ leicht zu…"
+  },
+  {
+   "regel": "J01",
+   "neue_quellen": [
+    "8v289cB5yv4"
+   ],
+   "status": "ergaenzt",
+   "notiz": "Im Fruehjahr stehen Hechte hart an der Krautkante auf Wurfweite und sind relativ leicht zu…"
+  },
+  {
+   "regel": "T12",
+   "neue_quellen": [
+    "8v289cB5yv4"
+   ],
+   "status": "bestaetigt",
+   "notiz": "Hechte hatten kleine Barsche (ca"
+  }
+ ],
+ "widersprueche": [],
+ "abgleich_startregeln": [],
+ "einzelbelege_ohne_regel": [
+  {
+   "video_id": "XB2pSN_Wd-Y",
+   "link": "https://www.youtube.com/watch?v=XB2pSN_Wd-Y",
+   "fisch": "hecht",
+   "kategorie": "koeder",
+   "gewaessertyp": [
+    "see",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "aussage": "Im Winter nennt der Sprecher Makrele und Hering als Top-Koeder (Meeresfisch); dazu kann ein Barsch als natuerlicher Suesswasser-Koeder treibend knapp ueber Grund angeboten werden, den viele ausser Acht lassen.",
+   "gewaesser_land": "Deutschland/Niederlande (nicht genannt)",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "XB2pSN_Wd-Y",
+   "link": "https://www.youtube.com/watch?v=XB2pSN_Wd-Y",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "polder_graben",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "aussage": "Ummantelte weiche Stahlvorfaecher (ca. 9 kg) gelten als abriebfest, besonders an Muschelbaenken; ob Hechte Stahl zwischen den Zaehnen merken und ausspucken, ist nur Vermutung. Einzeldrilling-Systeme gibt es wegen Vereinsregeln.",
+   "gewaesser_land": "Deutschland/Niederlande",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "vfIEuCNpz5k",
+   "link": "https://www.youtube.com/watch?v=vfIEuCNpz5k",
+   "fisch": "zander",
+   "kategorie": "fischschutz",
+   "gewaessertyp": [
+    "see",
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer",
+    "herbst"
+   ],
+   "aussage": "Nach einem Biss ohne Hakerfolg Montage 5-10 Minuten liegen lassen, bevor kontrolliert wird; oft steht der Fisch noch am Koeder.",
+   "gewaesser_land": "Deutschland/NL",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "NvPFJBRtnQE",
+   "link": "https://www.youtube.com/watch?v=NvPFJBRtnQE",
+   "fisch": "hecht",
+   "kategorie": "standplatz",
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "aussage": "Ein Seerosenfeld bietet nur wenig Schatten und gilt als typischer Hechtplatz; fuer Zander wird der Platz verlassen.",
+   "gewaesser_land": "Kanal (Ort nicht genannt)",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "NvPFJBRtnQE",
+   "link": "https://www.youtube.com/watch?v=NvPFJBRtnQE",
+   "fisch": "zander",
+   "kategorie": "koeder",
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "aussage": "Rotaugen von etwa 12-13 cm sind aus Sicht des Sprechers die ideale Zandergroesse; kleine Rotaugen reichen fuer Zander.",
+   "gewaesser_land": "Kanal",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "NvPFJBRtnQE",
+   "link": "https://www.youtube.com/watch?v=NvPFJBRtnQE",
+   "fisch": "zander",
+   "kategorie": "tageszeit",
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "aussage": "Die Fische wurden im Schatten gefangen; am Abend beim Abkuehlen wurde beendet (Bruecke etwa 20-30 Minuten mit vier Ruten abfischen, dann Wechsel).",
+   "gewaesser_land": "Kanal",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "KUxQbk2Ij2o",
+   "link": "https://www.youtube.com/watch?v=KUxQbk2Ij2o",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "see",
+    "kiesgrube",
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "aussage": "Im Sommer gilt die Segelpose als perfekte Methode auf grosse Hechte im Freiwasser, Distanz 100-150 m; dafuer lange stabile Rute und eine Schnur ohne Dehnung, damit der Anhieb durchkommt.",
+   "gewaesser_land": "Deutschland/Niederlande",
+   "uebertragbar_nl": "eingeschraenkt"
+  },
+  {
+   "video_id": "TUJ4gPJZ_cY",
+   "link": "https://www.youtube.com/watch?v=TUJ4gPJZ_cY",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "aussage": "Ortskenntnis zaehlt: ein Wechsel auf eine nahe Stelle (Fisch vermutet) brachte den Biss binnen 2 Minuten; im Polder ist mit Aesten, Pflanzenresten und Bruecken zu rechnen, deshalb 0,40er Schnur.",
+   "gewaesser_land": "Niederlande, Polder",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "9aW9Ib8zbU8",
+   "link": "https://www.youtube.com/watch?v=9aW9Ib8zbU8",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "aussage": "Lange Loesezange, Seitenschneider, Landehandschuhe und grosser Kescher (ausfahrbar wegen Steinpackungen) gehoeren zur Sicherheit; auf glatten Steinen vorsichtig laufen.",
+   "gewaesser_land": "Grossgewaesser",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "nRVRAxvI0Xg",
+   "link": "https://www.youtube.com/watch?v=nRVRAxvI0Xg",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "kiesgrube"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "aussage": "Mit Segelpose Flachwasser mit Kraut schnell absuchen; bei sehr klarem Wasser vorne ein monofiles Stueck (10 m) in der Schnur, Vorfach verlaengert (1,2-1,5 m), Zigarrenpose bei ungeeignetem Wind.",
+   "gewaesser_land": "Deutschland, Baggersee",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "1YsFOndPd1k",
+   "link": "https://www.youtube.com/watch?v=1YsFOndPd1k",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "hafen",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "winter",
+    "fruehjahr"
+   ],
+   "aussage": "Ein unbebleiter Pikebob wackelt bei Wind und Wellen mehr und uebertraegt das auf den toten Koeder; das kann bei aktiven Fischen den Unterschied machen. Kurzes selbstgebautes Vorfach (ca. 40 cm) fuer flaches Wasser und Wuerfe unter Bruecken.",
+   "gewaesser_land": "Stadthafen/Kanal",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "CZKp_fZh0OA",
+   "link": "https://www.youtube.com/watch?v=CZKp_fZh0OA",
+   "fisch": "hecht",
+   "kategorie": "wind",
+   "gewaessertyp": [
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "aussage": "Der Pikebob (grosse, voluminoese Pose) wackelt bei leichtem Wind/Wellen und uebertraegt das auf den toten Koeder; manchmal hoert man den Biss (plop), sieht ihn nicht.",
+   "gewaesser_land": "Polder (nicht genannt)",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "CZKp_fZh0OA",
+   "link": "https://www.youtube.com/watch?v=CZKp_fZh0OA",
+   "fisch": "hecht",
+   "kategorie": "temperatur",
+   "gewaessertyp": [
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "aussage": "Bei etwa 0 Grad Monofil 0,40; zwei kleine Hechte an einem schweren Tag mit Rotauge (15 cm) auf Einzelhaken Gr. 4 am treibenden Pikebob.",
+   "gewaesser_land": "Polder",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "CZKp_fZh0OA",
+   "link": "https://www.youtube.com/watch?v=CZKp_fZh0OA",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "aussage": "Schnurclip bei Wind nutzen und die Pose alle 10-20 Sekunden mit Rutenschlag nachfuehren, damit sie in der Fuehrung bleibt; Rute mit Rollengriff nach unten ablegen.",
+   "gewaesser_land": "Polder",
+   "uebertragbar_nl": "gut"
+  },
+  {
+   "video_id": "emiaqIWA1ts",
+   "link": "https://www.youtube.com/watch?v=emiaqIWA1ts",
+   "fisch": "hecht",
+   "kategorie": "technik",
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "aussage": "Zigarrenpose mit Schnurinnenfuehrung eignet sich zum Driften und fuer Grundmontage; beim Ausloten bleibt sie bei gespannter Schnur an der Oberflaeche, sobald man nachlaesst, rutscht sie; fuer Segelpose ungeeignet (Verdrallung).",
+   "gewaesser_land": "Gewaesser (nicht genannt)",
+   "uebertragbar_nl": "gut"
+  }
+ ],
+ "pruefprotokoll_videos": [
+  {
+   "video_id": "XB2pSN_Wd-Y",
+   "titel": "Baitfish & leader check – which leader for which purpose",
+   "url": "https://www.youtube.com/watch?v=XB2pSN_Wd-Y",
+   "typ": "fachvideo",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland/Niederlande (Gewaesser nicht genannt, Winter, flaches Gewaesser)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Fertige ummantelte Stahlvorfaecher fuer Koederfisch: Anköderung an Rotauge, Barsch, Makrele; Blei so schwer wie Koeder; Einzeldrilling fuer Vereinsregeln.",
+   "offen_erlaubnis": "In manchen Vereinen ist nur ein Drilling erlaubt (Einzeldrilling-System als Loesung); Gewaesserregeln pruefen.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "nESmarSDKfA",
+   "titel": "DEADBAIT at the gravel pit Presenting your bait better to catch more 🐊",
+   "url": "https://www.youtube.com/watch?v=nESmarSDKfA",
+   "typ": "fachvideo",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland, grosser Baggersee im Winter (halb zugefroren)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Winter am grossen Baggersee: grosse Makrelen-Koeder liegen zu schwer, Hechte spielen und spucken aus; dezent aufgepoppte Systeme und Kebab-Rig, Koeder an der Kante, windzugewandte Nordostseite.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "vfIEuCNpz5k",
+   "titel": "Deadbait auf Zander an der Steinpackung",
+   "url": "https://www.youtube.com/watch?v=vfIEuCNpz5k",
+   "typ": "fangbericht",
+   "zielfische": [
+    "zander",
+    "hecht"
+   ],
+   "land_gewaesser": "Grossgewaesser (nicht genannt), Steinpackung, abends/nachts, Seitenwind",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Koederfisch mit Pose und Grundmontage an kahler Steinpackung eines grossen Gewaessers: viele Zander und Hechte nach Dunkelheit direkt vorn an den Steinen, Doppeldrilling zum schnellen Anschlag.",
+   "offen_erlaubnis": "Zander wurden zurueckgesetzt; Stahlvorfach wegen Hechtbeifang.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "9KH2_uKV4Gg",
+   "titel": "Deadbait-Sortiment für Hecht- & Zanderangler Neue ZECK Range!",
+   "url": "https://www.youtube.com/watch?v=9KH2_uKV4Gg",
+   "typ": "produktvorstellung",
+   "zielfische": [],
+   "land_gewaesser": "Deutschland (Produktvorstellung am Baggersee)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": false,
+   "kurz": "Produktvorstellung der ZECK-Deadbait-Range (Ruten, Posen, Pop-ups, Vorfaecher); keine belastbaren Fangaussagen zu Wetter/Standplatz.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": false
+  },
+  {
+   "video_id": "NvPFJBRtnQE",
+   "titel": "Deadbaiting for ZANDER in the shade",
+   "url": "https://www.youtube.com/watch?v=NvPFJBRtnQE",
+   "typ": "fangbericht",
+   "zielfische": [
+    "zander",
+    "hecht"
+   ],
+   "land_gewaesser": "Kanal mit Bruecken und Spundwaenden (Ort nicht genannt), Sommer, warm",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Zander am Kanal im warmen Sommer mit Koederfisch: Schattenplaetze an Bruecken und Spundwaenden, Stroemung und Sauerstoff, Pose treibend oder abgelegt dicht an Pfeilern.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "KUxQbk2Ij2o",
+   "titel": "Die besten Kombos zum Hecht- & Zanderangeln mit Köderfisch",
+   "url": "https://www.youtube.com/watch?v=KUxQbk2Ij2o",
+   "typ": "fachvideo",
+   "zielfische": [
+    "hecht",
+    "zander",
+    "andere:aal"
+   ],
+   "land_gewaesser": "Deutschland/Niederlande (Baggersee, Polder, Kanal)",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Ruten-, Rollen- und Schnurkombinationen fuer Koederfisch; fast nur Ausruestung, eine Technik-Aussage zur Segelpose im Sommer.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "TUJ4gPJZ_cY",
+   "titel": "Die feinste BISSERKENNUNG beim Hechtangeln mit Köderfisch",
+   "url": "https://www.youtube.com/watch?v=TUJ4gPJZ_cY",
+   "typ": "fangbericht",
+   "zielfische": [
+    "hecht",
+    "zander"
+   ],
+   "land_gewaesser": "Niederlande, kleiner Polder, Frost um 0 Grad, Winter",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Winterhecht im Polder bei etwa 0 Grad: abgelegter Pinsel-Pose mit Stint auf Grund bringt vorsichtige Bisse binnen Minuten, Monofil statt Geflecht wegen Frost.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "sVhtSWUWTnY",
+   "titel": "Eels on the river! This is how easy eel fishing can be RIGHT NOW",
+   "url": "https://www.youtube.com/watch?v=sVhtSWUWTnY",
+   "typ": "fachvideo",
+   "zielfische": [
+    "andere:aal"
+   ],
+   "land_gewaesser": "Deutschland, Sieg (mittlerer Fluss), Anfang Juni, heiss",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Aalangeln an der Sieg mit Koederfisch und Tauwurm: Beissphasen ab Dunkelheit, Stellenwahl an Kehrstroemung, Totholz, Bruecken, flachen Kanten; Licht und Vibration meiden.",
+   "offen_erlaubnis": "Aal-Schonzeit/Mindestmass nicht genannt; kleiner Aal wird zurueckgesetzt.",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "9aW9Ib8zbU8",
+   "titel": "From Shore to Monster Pike – Deadbait Guide for Large Waters",
+   "url": "https://www.youtube.com/watch?v=9aW9Ib8zbU8",
+   "typ": "fachvideo",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Grossgewaesser mit Schifffahrt, Muschelbaenken und Steinpackung (vergleichbar Rhein), Winter, Wind",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Grossgewaesser im Winter: Kante mit Tiefenkarte planen, steile Kanten bevorzugen, Schlagschnur, Fletcher-Boom, schweres Blei; Testbisse nicht kontrollieren.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "D_W0nIbvtrQ",
+   "titel": "GRAVEL PIT with deadbait – How to find the best spots",
+   "url": "https://www.youtube.com/watch?v=D_W0nIbvtrQ",
+   "typ": "fachvideo",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland, tiefer Ruhrgebiets-Baggersee, Mitte Januar, halb zugefroren",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Baggersee im Winter: windzugewandte Nordostseite mit steiler Kante und Kraut, Kante mit Ausloten finden, Pinsel an der Kante, Koeder anfuettern; heute trotz Eis kein Fang.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "nRVRAxvI0Xg",
+   "titel": "Hechte im MAI mit KÖDERFISCH vom UFER 🐊",
+   "url": "https://www.youtube.com/watch?v=nRVRAxvI0Xg",
+   "typ": "fachvideo",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Deutschland, klarer Baggersee, 1. Mai, Wasser 11-12 Grad",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Saisonstart im Mai am klaren Baggersee: Kraut und Kanten suchen, Windseite, Koederfisch 15-20 cm, frisch, zwei Bisse auf Segelpose, frueh anschlagen.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "fbKCTp_glww",
+   "titel": "Pike Fishing with Baitfish New Deadbait Products for a Hot WINTER!",
+   "url": "https://www.youtube.com/watch?v=fbKCTp_glww",
+   "typ": "produktvorstellung",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Niederlande/Deutschland (Produktvorstellung am Kanal im Herbst/Winter)",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Produktvorstellung mit zwei Fischschutz-Hinweisen: Abhakmatte ist in den Niederlanden Pflicht, Fische nicht in der Schlinge haeltern.",
+   "offen_erlaubnis": "In den Niederlanden ist eine Abhakmatte inzwischen Pflicht und wird kontrolliert; Fische nicht ueber Nacht in Hechtschlinge haeltern (meist verboten).",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "1YsFOndPd1k",
+   "titel": "Pike in the middle of the city! Deadbait in the harbor",
+   "url": "https://www.youtube.com/watch?v=1YsFOndPd1k",
+   "typ": "fachvideo",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Stadthafen/Kanal mit Bruecken und Spundwaenden (Ort nicht genannt), Anfang des Jahres kurz vor Schonzeit, Sonne und klares Wasser",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Hecht im Stadthafen kurz vor der Schonzeit: Bruecken, Rammschutz und Kanten mit Pose ausloten, driftende Rotaugen; bei strahlend blauem Himmel und glasklarem Wasser kein Fang.",
+   "offen_erlaubnis": "Es wird die nahende Hecht-Schonzeit erwaehnt; Abhakmatte teils Pflicht (Asphalt, Spundwand).",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "8v289cB5yv4",
+   "titel": "So fängst du jetzt HECHTE mit Köderfisch!",
+   "url": "https://www.youtube.com/watch?v=8v289cB5yv4",
+   "typ": "fachvideo",
+   "zielfische": [
+    "hecht",
+    "zander"
+   ],
+   "land_gewaesser": "See mit Krautkante (nicht genannt), Fruehjahr, Wasser ca. 12 Grad, sonnig, Boot",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Fruehjahr am krautigen See: Hechte stehen auf Wurfweite an der Krautkante; Rucksack-Float lebensecht ueber dem Kraut; frische Koederfische; bei Spiegelwasser und Sonne kein Fang.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "CZKp_fZh0OA",
+   "titel": "This PIKE FLOAT brings dead BAITFISH to life",
+   "url": "https://www.youtube.com/watch?v=CZKp_fZh0OA",
+   "typ": "fangbericht",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Polder (Niederlande/Deutschland), um 0 Grad, Wind",
+   "uebertragbar_nl": "gut",
+   "relevant": true,
+   "kurz": "Pikebob im kalten Polder: Wellengang laesst den toten Koeder wackeln, Mono statt Geflecht bei Frost, kleiner Einzelhaken reicht; zwei kleine Hechte an schwerem Tag.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "emiaqIWA1ts",
+   "titel": "Winterhecht mit Deadbait Eine Pose, zwei Methoden",
+   "url": "https://www.youtube.com/watch?v=emiaqIWA1ts",
+   "typ": "fangbericht",
+   "zielfische": [
+    "hecht"
+   ],
+   "land_gewaesser": "Kleines/mittleres Gewaesser (nicht genannt), Winter mit Schnee",
+   "uebertragbar_nl": "eingeschraenkt",
+   "relevant": true,
+   "kurz": "Kurzes Winter-Video: dicker Winterhecht bei Schnee auf Zigarrenpose; Pose taugt zum Driften und fuer Grundmontage, Ausloten moeglich.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": true
+  },
+  {
+   "video_id": "9UAlpE80X4I",
+   "titel": "ZECK Deadbait - es geht los!",
+   "url": "https://www.youtube.com/watch?v=9UAlpE80X4I",
+   "typ": "vlog",
+   "zielfische": [],
+   "land_gewaesser": "keine",
+   "uebertragbar_nl": "nein",
+   "relevant": false,
+   "kurz": "Kanalvorstellung ZECK Deadbait; keine Fangaussagen.",
+   "offen_erlaubnis": "",
+   "mit_aussagen": false
+  }
+ ],
+ "regeln": [
+  {
+   "id": "X188",
+   "kategorie": "technik",
+   "titel": "Damit der Koederfisch lebensecht und waagerecht steht, die Schwimmblase durchstechen;",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see",
+    "kanal",
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "winter",
+    "fruehjahr",
+    "sommer",
+    "herbst"
+   ],
+   "bedingung": {
+    "text": "Koederfisch an der Pose oder Grundmontage"
+   },
+   "aussage": "Damit der Koederfisch lebensecht und waagerecht steht, die Schwimmblase durchstechen; ersten Drilling in die Schwanzwurzel, zweiten im Ruecken, mit Baitfleck gegen Abreissen sichern.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "XB2pSN_Wd-Y",
+     "titel": "Baitfish & leader check – which leader for which purpose",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=XB2pSN_Wd-Y"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland/Niederlande (nicht genannt); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: mehrfach, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X189",
+   "kategorie": "technik",
+   "titel": "Das Blei sollte ungefaehr so schwer sein wie der Koeder: zu leichtes Blei laesst den Koeder…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see",
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Schwerer Koeder (Makrele) und weite Wuerfe"
+   },
+   "aussage": "Das Blei sollte ungefaehr so schwer sein wie der Koeder: zu leichtes Blei laesst den Koeder auf der Schnur vorauseilen, der Druck sitzt dann auf der Hakenspitze und der Koeder reisst aus.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "XB2pSN_Wd-Y",
+     "titel": "Baitfish & leader check – which leader for which purpose",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=XB2pSN_Wd-Y"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (nicht genannt); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X190",
+   "kategorie": "technik",
+   "titel": "Grosse schwere Koeder (150-200 g Makrele) liegen hart am Grund;",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "kiesgrube",
+    "see"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Eisige Kaelte, halber See zugefroren, grosse Makrelenstuecke"
+   },
+   "aussage": "Grosse schwere Koeder (150-200 g Makrele) liegen hart am Grund; grosse vorsichtige Hechte spielen damit und spucken aus. Ein dezent aufgepopptes, fast schwereloses System (oder Kebab-Rig aus Fischstuecken) soll das beheben.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "nESmarSDKfA",
+     "titel": "DEADBAIT at the gravel pit Presenting your bait better to catch more 🐊",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=nESmarSDKfA"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland, grosser Baggersee; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X191",
+   "kategorie": "technik",
+   "titel": "Beim Zander lieber mit kleinem Doppeldrilling-System und Stahl 6 kg angeln und nach 10-15…",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "see",
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "sommer",
+    "herbst"
+   ],
+   "bedingung": {
+    "text": "Abendliche Bisse"
+   },
+   "aussage": "Beim Zander lieber mit kleinem Doppeldrilling-System und Stahl 6 kg angeln und nach 10-15 Sekunden anschlagen; bei Einzelhaken muss laenger gewartet werden, der Fisch schluckt tiefer (Verletzungsgefahr). Die Zander wurden zurueckgesetzt.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "vfIEuCNpz5k",
+     "titel": "Deadbait auf Zander an der Steinpackung",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=vfIEuCNpz5k"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland/NL (nicht genannt); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X192",
+   "kategorie": "technik",
+   "titel": "Waggler mit Vorblei und Haken knapp ueber Grund (schwerelos) in den Schatten legen;",
+   "fischarten": [
+    "zander"
+   ],
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Stroemung im Kanal, vorsichtige Zander"
+   },
+   "aussage": "Waggler mit Vorblei und Haken knapp ueber Grund (schwerelos) in den Schatten legen; bei Stroemung oder Zug mit Gewicht auf Grund ablegen oder mit Segel/Knicklicht driften. Duenne Schnur (0,30) wegen Stroemungsdruck, Bremse nicht zu hart, Stahl 6 kg wegen Hechtbeifang.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "NvPFJBRtnQE",
+     "titel": "Deadbaiting for ZANDER in the shade",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=NvPFJBRtnQE"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Kanal (Ort nicht genannt); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X193",
+   "kategorie": "technik",
+   "titel": "Im Winter bei Frost Monofil statt Geflecht verwenden: Geflecht friert auf der Rolle fest,…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Frost, kurze Distanz"
+   },
+   "aussage": "Im Winter bei Frost Monofil statt Geflecht verwenden: Geflecht friert auf der Rolle fest, und die Dehnung puffert die schnellen Fluchten auf kurzer Distanz im Polder.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "TUJ4gPJZ_cY",
+     "titel": "Die feinste BISSERKENNUNG beim Hechtangeln mit Köderfisch",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=TUJ4gPJZ_cY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Niederlande/Deutschland, Polder; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: mehrfach, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X194",
+   "kategorie": "technik",
+   "titel": "Der Sprecher bevorzugt Stint im Polder: es kommt auf den Geruch an, nicht auf die Groesse;",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Polder, Hechte vorsichtig"
+   },
+   "aussage": "Der Sprecher bevorzugt Stint im Polder: es kommt auf den Geruch an, nicht auf die Groesse; ein grosser Makrelenkoeder lag oft eine Stunde ohne Biss, der kleine Stint brachte sofort Bisse. Damit lassen sich auch Zander fangen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "TUJ4gPJZ_cY",
+     "titel": "Die feinste BISSERKENNUNG beim Hechtangeln mit Köderfisch",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=TUJ4gPJZ_cY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Niederlande, Polder; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X195",
+   "kategorie": "technik",
+   "titel": "Dickes Material (Schlagschnur 0,60-0,70), Fletcher-Boom, Vorfach 80-90 cm und Blei 150-250…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Seitenwind, Welle, Strom, Muschelbaenke"
+   },
+   "aussage": "Dickes Material (Schlagschnur 0,60-0,70), Fletcher-Boom, Vorfach 80-90 cm und Blei 150-250 g, damit nichts wegdriftet; lieber zu schwer als zu leicht. Schnur in den Schnurclip und Swinger, damit Wellen keine falschen Bisse ausloesen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "9aW9Ib8zbU8",
+     "titel": "From Shore to Monster Pike – Deadbait Guide for Large Waters",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=9aW9Ib8zbU8"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland/NL; Übertragbarkeit auf NL/Westmünsterland: eingeschraenkt. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "Q19",
+   "kategorie": "fischschutz",
+   "titel": "Bei Testbissen (Fisch nimmt Koeder, laesst nach einigen Metern fallen) Montage nicht sofort…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Testbisse, grosse schlaue Fische"
+   },
+   "aussage": "Bei Testbissen (Fisch nimmt Koeder, laesst nach einigen Metern fallen) Montage nicht sofort holen: erneut ablegen und 10-15 Minuten warten; wer einmal wegholt, bekommt den Fisch nicht noch einmal. Bei grossen Koedern darf der Anhieb ein paar Sekunden warten. Ein 1,22-m-Hecht wurde einige Tage zuvor gefangen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "9aW9Ib8zbU8",
+     "titel": "From Shore to Monster Pike – Deadbait Guide for Large Waters",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=9aW9Ib8zbU8"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Grossgewaesser; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X196",
+   "kategorie": "technik",
+   "titel": "Ein paar kleine Koederstuecke (leicht angefroren, damit sie sinken) um den Hakenkoeder…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "kiesgrube"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Winter, Mitte Januar"
+   },
+   "aussage": "Ein paar kleine Koederstuecke (leicht angefroren, damit sie sinken) um den Hakenkoeder anfuettern, um Durchzieher zu halten; keine Futterstrecke. Pinsel- oder Zigarrenpose als Umlenker an der Kante, Blei fest auf der Schnur; Mono bei Frost.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "D_W0nIbvtrQ",
+     "titel": "GRAVEL PIT with deadbait – How to find the best spots",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=D_W0nIbvtrQ"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland, Baggersee; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "N21",
+   "kategorie": "wetter",
+   "titel": "An diesem Tag gab es nur einen kleinen Biss;",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "kiesgrube"
+   ],
+   "jahreszeit": [
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Mitte Januar, halber See zugefroren, sonnig"
+   },
+   "aussage": "An diesem Tag gab es nur einen kleinen Biss; der Sprecher fuehrt das auf das Eis auf dem Wasser zurueck, die Fische liegen ab.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "D_W0nIbvtrQ",
+     "titel": "GRAVEL PIT with deadbait – How to find the best spots",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=D_W0nIbvtrQ"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland, Baggersee; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "D32",
+   "kategorie": "tageszeit",
+   "titel": "Zwei Bisse am Morgen auf Segelpose (nach etwa 10 Minuten), dann Mittagsloch;",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "kiesgrube"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Strahlend blauer Himmel, kaum Wind, glasklar"
+   },
+   "aussage": "Zwei Bisse am Morgen auf Segelpose (nach etwa 10 Minuten), dann Mittagsloch; bei Sonne, klarem Wasser und wenig Wind sei Mittag die schlechteste Zeit; Hoffnung auf Abend.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "nRVRAxvI0Xg",
+     "titel": "Hechte im MAI mit KÖDERFISCH vom UFER 🐊",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=nRVRAxvI0Xg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland, Baggersee; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "Q20",
+   "kategorie": "fischschutz",
+   "titel": "In den Niederlanden ist es Pflicht, eine Abhakmatte mitzufuehren und Fische darauf auf…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "kanal",
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Niederlande, Kanaele/Polder"
+   },
+   "aussage": "In den Niederlanden ist es Pflicht, eine Abhakmatte mitzufuehren und Fische darauf auf nasser Unterlage zu versorgen; das wird kontrolliert.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "fbKCTp_glww",
+     "titel": "Pike Fishing with Baitfish New Deadbait Products for a Hot WINTER!",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=fbKCTp_glww"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Niederlande; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: allgemeinregel, Stärke: stark. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "Q21",
+   "kategorie": "fischschutz",
+   "titel": "Grosse Hechte vor dem Zuruecksetzen in einer Hechtschlinge im Wasser beobachten, ob sie fit…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "herbst",
+    "winter"
+   ],
+   "bedingung": {
+    "text": "Grosse Hechte, Schifffahrt"
+   },
+   "aussage": "Grosse Hechte vor dem Zuruecksetzen in einer Hechtschlinge im Wasser beobachten, ob sie fit sind (Kajak/Schlauchboot); nicht ueber Nacht haeltern, meist verboten.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "fbKCTp_glww",
+     "titel": "Pike Fishing with Baitfish New Deadbait Products for a Hot WINTER!",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=fbKCTp_glww"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland/NL; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "J43",
+   "kategorie": "jahreszeit",
+   "titel": "Futterfische ziehen im Fruehjahr aus den Haefen heraus, die Hechte folgen in Richtung…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "hafen",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "winter",
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Anfang des Jahres kurz vor Schonzeit, Tage laenger"
+   },
+   "aussage": "Futterfische ziehen im Fruehjahr aus den Haefen heraus, die Hechte folgen in Richtung Laichgebiete; der Sprecher nutzt das und fischt an Bruecken.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "1YsFOndPd1k",
+     "titel": "Pike in the middle of the city! Deadbait in the harbor",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=1YsFOndPd1k"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Stadthafen/Kanal (Ort nicht genannt); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "N22",
+   "kategorie": "wetter",
+   "titel": "Trotz erst fangreicher Vorwoche gab es keinen Hecht: Sonne, blauer Himmel und glasklares…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "hafen",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "winter",
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Strahlend blauer Himmel, Sonne, glasklares Wasser (Sicht bis 2,50 m Grund)"
+   },
+   "aussage": "Trotz erst fangreicher Vorwoche gab es keinen Hecht: Sonne, blauer Himmel und glasklares Wasser spielen dem Hechtangeln nicht in die Karten; der Sprecher beendete die Hechtsaison und wechselte auf Zander.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "1YsFOndPd1k",
+     "titel": "Pike in the middle of the city! Deadbait in the harbor",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=1YsFOndPd1k"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Stadthafen/Kanal; Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "X197",
+   "kategorie": "technik",
+   "titel": "Rucksack-Float mit Vorfach 1,10-1,20 m, Koeder 20-30 cm ueber der Krautkante, Fletcher-Boom…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Krautfeld 90 cm hoch, Boot"
+   },
+   "aussage": "Rucksack-Float mit Vorfach 1,10-1,20 m, Koeder 20-30 cm ueber der Krautkante, Fletcher-Boom mit 80 g auf dem Krautteppich; nicht ins Kraut ziehen. Bei Wind ohne Drift punktgenau praesentierbar.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "8v289cB5yv4",
+     "titel": "So fängst du jetzt HECHTE mit Köderfisch!",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=8v289cB5yv4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: See mit Kraut (nicht genannt); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "N23",
+   "kategorie": "wetter",
+   "titel": "Nach einem Fang am Vortag war trotz idealer Wassertemperatur der Nachmittag bei Sonne,…",
+   "fischarten": [
+    "hecht"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Strahlend blauer Himmel, Spiegelwasser, Sonne"
+   },
+   "aussage": "Nach einem Fang am Vortag war trotz idealer Wassertemperatur der Nachmittag bei Sonne, klarem Wasser und Spiegelglatte schwierig; mehrere Stunden kein Biss.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "8v289cB5yv4",
+     "titel": "So fängst du jetzt HECHTE mit Köderfisch!",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=8v289cB5yv4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: See mit Kraut (nicht genannt); Übertragbarkeit auf NL/Westmünsterland: gut. Belegart: einzelfall, Stärke: mittel. Quelle ohne Zeitstempel (Untertitel-Transkript).",
+   "app_umsetzung": "Nur als Hinweis anzeigen, nicht in die Spot-Bewertung einrechnen (nur ein Video).",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  }
+ ]
+}

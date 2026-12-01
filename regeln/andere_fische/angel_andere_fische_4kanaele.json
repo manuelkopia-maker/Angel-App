@@ -1,0 +1,1583 @@
+{
+ "meta": {
+  "titel": "Wissenssammlung andere Fischarten: Matzes Mätzchen, Raubfisch 1x1, ZECK Deadbait, Angeln Maximal",
+  "erstellt": "2026-12-01",
+  "zweck": "Getrennt von den Zielfisch-Regeln; fließt nicht in die Spot-Bewertung ein.",
+  "fischarten": [
+   "aal",
+   "brasse",
+   "doebel",
+   "forelle",
+   "köderfisch (laube)",
+   "meerforelle",
+   "rapfen",
+   "rotauge",
+   "schleie",
+   "stoer",
+   "wels"
+  ]
+ },
+ "regeln": [
+  {
+   "id": "AF97",
+   "kategorie": "andere_fischart",
+   "titel": "Aal biss direkt vor einem kleinen Rohr: das ausstroemende Regenwasser spuelt eine…",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "polder_graben",
+    "kanal"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Starke Regenfaelle, Rohr/Auslauf am Kanal"
+   },
+   "aussage": "Aal biss direkt vor einem kleinen Rohr: das ausstroemende Regenwasser spuelt eine Vertiefung aus, Nahrungspartikel setzen sich ab; ebenso lief es am Seerosenfeld.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "bEtFiVY335w",
+     "titel": "...on the Trail of the Eels! (Part 2)",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=bEtFiVY335w"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostfriesland; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF98",
+   "kategorie": "andere_fischart",
+   "titel": "Trotz Nordostwind und Vollmond am Vortag fing der Sprecher Aale und Zander;",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Nordostwind, ein Tag nach Vollmond"
+   },
+   "aussage": "Trotz Nordostwind und Vollmond am Vortag fing der Sprecher Aale und Zander; Fische richten sich nicht nach Regeln.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "bEtFiVY335w",
+     "titel": "...on the Trail of the Eels! (Part 2)",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=bEtFiVY335w"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostfriesland; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF99",
+   "kategorie": "andere_fischart",
+   "titel": "Waller kommen nachts ans Ufer in 2,5-3 m (Aussage des Betreibers);",
+   "fischarten": [
+    "wels"
+   ],
+   "gewaessertyp": [
+    "kiesgrube",
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Nacht, 2,5-3 m Tiefe"
+   },
+   "aussage": "Waller kommen nachts ans Ufer in 2,5-3 m (Aussage des Betreibers); Dirk fing 2,1-m-Waller auf Koederfisch.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "ne3BFVUtZ9U",
+     "titel": "Carp Catastrophe",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=ne3BFVUtZ9U"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Niederlande; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF100",
+   "kategorie": "andere_fischart",
+   "titel": "Waller und Stoere nach dem Drill vorsichtig am Schwanz fassen, waagerecht halten;",
+   "fischarten": [
+    "stoer"
+   ],
+   "gewaessertyp": [
+    "kiesgrube",
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Catch and Release Paylake"
+   },
+   "aussage": "Waller und Stoere nach dem Drill vorsichtig am Schwanz fassen, waagerecht halten; Paylake mit C&R fuer alle Arten.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "ne3BFVUtZ9U",
+     "titel": "Carp Catastrophe",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=ne3BFVUtZ9U"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Niederlande; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF101",
+   "kategorie": "andere_fischart",
+   "titel": "Brassen sammeln sich im flachen Seitenarm in dichten Gruppen, Flossen oben:…",
+   "fischarten": [
+    "brasse"
+   ],
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Flacher Seitenarm"
+   },
+   "aussage": "Brassen sammeln sich im flachen Seitenarm in dichten Gruppen, Flossen oben: Laichvorbereitung, fruehzeitig.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "f8fnNF0m57Q",
+     "titel": "Carp with a Match Rod",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=f8fnNF0m57Q"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostfriesland; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF102",
+   "kategorie": "andere_fischart",
+   "titel": "Feederangler fingen Brassen bis 3 Pfund, Bisse binnen 10 Sekunden nach Aufprall des Korbes;",
+   "fischarten": [
+    "brasse"
+   ],
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Feeder am Kanal"
+   },
+   "aussage": "Feederangler fingen Brassen bis 3 Pfund, Bisse binnen 10 Sekunden nach Aufprall des Korbes; sie warfen ans gegenueberliegende Ufer (25 m Kanalbreite), wo die Fische ungestoert blieben.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "w4LfwQ1aZWA",
+     "titel": "Carp with the Clonk - COMMENTARY",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=w4LfwQ1aZWA"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF103",
+   "kategorie": "andere_fischart",
+   "titel": "Aal am Baggersee (Sandentnahme bis 6 m) bissen nach Einbruch der Dunkelheit direkt an der…",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "kiesgrube"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Mai, sehr kalt (Eisheilige), nach Dunkelheit, Schilfkante/Landzunge"
+   },
+   "aussage": "Aal am Baggersee (Sandentnahme bis 6 m) bissen nach Einbruch der Dunkelheit direkt an der Schilfkante und an der Schilfnase; vorher stoerten Krabben den Koederfisch (Bisse ohne Fisch); Zulauf ueber Ueberlauf.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "kOUuOaKPlA4",
+     "titel": "Fancy something a little chilly",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=kOUuOaKPlA4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostfriesland; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF104",
+   "kategorie": "andere_fischart",
+   "titel": "Besetzte Forellen bissen auf toten Koederfisch (Rotauge) vom Grund;",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": [
+    "kiesgrube"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Baggersee, toter Koederfisch"
+   },
+   "aussage": "Besetzte Forellen bissen auf toten Koederfisch (Rotauge) vom Grund; zwei mal ungewollt gefangen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "kOUuOaKPlA4",
+     "titel": "Fancy something a little chilly",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=kOUuOaKPlA4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostfriesland; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF105",
+   "kategorie": "andere_fischart",
+   "titel": "Bei Lauben im 30-cm-Flachwasser musste das Vorfach auf unter 20 cm gekürzt werden;",
+   "fischarten": [
+    "köderfisch (laube)"
+   ],
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Lauben stehen in extremem Flachwasser dicht unter der Oberfläche, Bisse flauten ab"
+   },
+   "aussage": "Bei Lauben im 30-cm-Flachwasser musste das Vorfach auf unter 20 cm gekürzt werden; nach dem Kürzen kamen die Bisse sofort zurück. Einfachste Montage: winzige Pose, Wirbel, ein Schrot.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "jzF6vn66Ohk",
+     "titel": "Matze's Tricks - Shortening your leader - 3 seconds!",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=jzF6vn66Ohk"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norddeutschland; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF106",
+   "kategorie": "andere_fischart",
+   "titel": "Lauben bissen deutlich besser auf einen einzelnen Caster als auf Made;",
+   "fischarten": [
+    "köderfisch (laube)"
+   ],
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "unbekannt"
+   ],
+   "bedingung": {
+    "text": "Gleiche Stelle, gleicher Wasserstand wie Vorwoche"
+   },
+   "aussage": "Lauben bissen deutlich besser auf einen einzelnen Caster als auf Made; Futterfische mit kleinen Maden nachfüttern hält sie am Platz. Wo die Kleinfische stehen, sieht man an der Oberfläche und es ändert sich von Woche zu Woche (3-4 m weiter draußen).",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "jzF6vn66Ohk",
+     "titel": "Matze's Tricks - Shortening your leader - 3 seconds!",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=jzF6vn66Ohk"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norddeutschland; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF107",
+   "kategorie": "andere_fischart",
+   "titel": "Junge Erbsen aus der Dose bringen sofort Bisse von Rotaugen und Rotfedern;",
+   "fischarten": [
+    "rotauge"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Dorfteich, Erbsen am 12er-Haken"
+   },
+   "aussage": "Junge Erbsen aus der Dose bringen sofort Bisse von Rotaugen und Rotfedern; kleine Karpfen und Schleie kommen nach (Futterpyramide). Taugt als Köderfischköder für Zander/Hecht, wenn keine Maden da sind.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "rd8YcvaoDTo",
+     "titel": "Matze's antics - 100 euros and a can of peas!",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=rd8YcvaoDTo"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland/NL; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF108",
+   "kategorie": "andere_fischart",
+   "titel": "Schleie biss erst nach fast einer Stunde am Morgen in einem Seerosengürtel auf zwei Erbsen;",
+   "fischarten": [
+    "schleie"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Früh aufstehen, Sonnenaufgang, Seerosengürtel"
+   },
+   "aussage": "Schleie biss erst nach fast einer Stunde am Morgen in einem Seerosengürtel auf zwei Erbsen; an anderer Stelle bissen Fische in den Topzeiten gar nicht, am nächsten Teich sofort.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "rd8YcvaoDTo",
+     "titel": "Matze's antics - 100 euros and a can of peas!",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=rd8YcvaoDTo"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norddeutschland; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF109",
+   "kategorie": "andere_fischart",
+   "titel": "Gewässer unterscheiden sich stark: auf dieselbe Erbsenmethode bissen am einen Teich sofort…",
+   "fischarten": [
+    "rotauge"
+   ],
+   "gewaessertyp": [
+    "see"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Gewässerunterschiede"
+   },
+   "aussage": "Gewässer unterscheiden sich stark: auf dieselbe Erbsenmethode bissen am einen Teich sofort viele Fische, am anderen nichts; nach 15-30 Minuten ohne Biss das Gewässer wechseln.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "rd8YcvaoDTo",
+     "titel": "Matze's antics - 100 euros and a can of peas!",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=rd8YcvaoDTo"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Norddeutschland; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF110",
+   "kategorie": "andere_fischart",
+   "titel": "Im kalten Fruehjahr beissen Aale nur kurz;",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "kanal",
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "kalter Maerzabend, Dunkelheit"
+   },
+   "aussage": "Im kalten Fruehjahr beissen Aale nur kurz; die Beissphase lag an den Hausgewaessern meist zwischen 21 und 22:30 Uhr. Etwa 3 Stunden ab Dunkelheit ansitzen, in der heissen Zeit die Wuermer frisch bestuecken.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "LIfZt9oMG_M",
+     "titel": "Matzes Maetzchen - Aal - Catch&Cook mit leerer Pfanne",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=LIfZt9oMG_M"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Ostfriesland); Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF111",
+   "kategorie": "andere_fischart",
+   "titel": "In langweiligen geraden Kanaelen auf Besonderheiten achten: Ein Einlaufrohr, das bei Regen…",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "kanal"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "flache Kanaele, Rohre"
+   },
+   "aussage": "In langweiligen geraden Kanaelen auf Besonderheiten achten: Ein Einlaufrohr, das bei Regen auswaescht und eine wenige Zentimeter tiefe Mulde formt, haelt Nahrung und Aale. Auch ein etwas tieferer Abschnitt des Kanals brachte sofort einen massigen Aal.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "LIfZt9oMG_M",
+     "titel": "Matzes Maetzchen - Aal - Catch&Cook mit leerer Pfanne",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=LIfZt9oMG_M"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Ostfriesland); Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF112",
+   "kategorie": "andere_fischart",
+   "titel": "Der Aal biss auch bei starkem Luftdruckfall;",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "kanal",
+    "see"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Wind, Regen, Fledermaeuse"
+   },
+   "aussage": "Der Aal biss auch bei starkem Luftdruckfall; Sprueh- und Nieselregen wurde als bissfeindlich bewertet; auf einem toten Seitenarm biss es nur bei Wind, der das warme Oberflaechenwasser hineindrueckt.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "LIfZt9oMG_M",
+     "titel": "Matzes Maetzchen - Aal - Catch&Cook mit leerer Pfanne",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=LIfZt9oMG_M"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Ostfriesland); Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF113",
+   "kategorie": "andere_fischart",
+   "titel": "Tideabhaengige Gewaesser hatten im Fruehjahr noch 6 Grad und wurden fuer Aal als zu kalt…",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Tidegewaesser 6 Grad"
+   },
+   "aussage": "Tideabhaengige Gewaesser hatten im Fruehjahr noch 6 Grad und wurden fuer Aal als zu kalt angesehen; sonst gilt dort das auflaufende Wasser, die letzten drei Stunden vor Hochwasser, als bestes Aalwasser.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "LIfZt9oMG_M",
+     "titel": "Matzes Maetzchen - Aal - Catch&Cook mit leerer Pfanne",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=LIfZt9oMG_M"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Ostfriesland); Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF114",
+   "kategorie": "andere_fischart",
+   "titel": "Wenn die Brassen laichen (starke Schwalle), wird das Aal- und Karpfenangeln schlecht, weil…",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "kanal",
+    "hafen"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Fruehjahr, Brassenlaichzeit"
+   },
+   "aussage": "Wenn die Brassen laichen (starke Schwalle), wird das Aal- und Karpfenangeln schlecht, weil die anderen Fische sich am Laich satt fressen; das dauert meist ein paar Tage.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "Tk93QK5BYEg",
+     "titel": "Matzes Maetzchen - Eel - Harbor vs. Polder",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=Tk93QK5BYEg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Ostfriesland); Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF115",
+   "kategorie": "andere_fischart",
+   "titel": "Im Hafen Aale mit schweren Bleien und weitem Wurf;",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "hafen"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Hafen, 6-7 m tief, Steinpackung"
+   },
+   "aussage": "Im Hafen Aale mit schweren Bleien und weitem Wurf; nahe der Steinpackung viele Fehlbisse durch Grundeln und Krebse. Nach 1,5 bis 2 Stunden ohne Biss die Stelle wechseln; wo keine Angler stehen, beissen meist keine Fische.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "Tk93QK5BYEg",
+     "titel": "Matzes Maetzchen - Eel - Harbor vs. Polder",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=Tk93QK5BYEg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Ostfriesland); Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF116",
+   "kategorie": "andere_fischart",
+   "titel": "Im Tidekanal gelten die letzten drei Stunden vor Hochwasser als beste Aalzeit und…",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "kanal",
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "auflaufendes Wasser"
+   },
+   "aussage": "Im Tidekanal gelten die letzten drei Stunden vor Hochwasser als beste Aalzeit und tageszeitunabhaengig; hier bei auflaufendem Wasser nur Kleinfisch-Zupfer.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "Tk93QK5BYEg",
+     "titel": "Matzes Maetzchen - Eel - Harbor vs. Polder",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=Tk93QK5BYEg"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland (Ostfriesland); Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF117",
+   "kategorie": "andere_fischart",
+   "titel": "Nach kräftigem Temperaturanstieg und Sonne erwärmen sich flache dunkle Gräben schnell;",
+   "fischarten": [
+    "schleie"
+   ],
+   "gewaessertyp": [
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "tagsüber 14-15 Grad, Sonne"
+   },
+   "aussage": "Nach kräftigem Temperaturanstieg und Sonne erwärmen sich flache dunkle Gräben schnell; Schleien kommen dann dicht ans Ufer und fressen gut abends.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "XOIrsaOb8NI",
+     "titel": "No Tinka, No Eel!",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=XOIrsaOb8NI"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostfriesland/NL; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF118",
+   "kategorie": "andere_fischart",
+   "titel": "Wurmcocktail (Tauwurm plus Mistwurm) brachte Schleie und Aal, Tauwurm allein nicht;",
+   "fischarten": [
+    "schleie"
+   ],
+   "gewaessertyp": [
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Tage ohne Biss"
+   },
+   "aussage": "Wurmcocktail (Tauwurm plus Mistwurm) brachte Schleie und Aal, Tauwurm allein nicht; verschiedene Köder auf mehreren Ruten testen, schwarze Aalpellets als Duftlockmittel an zickigen Tagen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "XOIrsaOb8NI",
+     "titel": "No Tinka, No Eel!",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=XOIrsaOb8NI"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostfriesland/NL; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF119",
+   "kategorie": "andere_fischart",
+   "titel": "Aalbisse kamen nach Einbruch der Dunkelheit am Grund auf Wurm, E-Pose störte nicht",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "polder_graben"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "nach Dunkelheit"
+   },
+   "aussage": "Aalbisse kamen nach Einbruch der Dunkelheit am Grund auf Wurm, E-Pose störte nicht.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "XOIrsaOb8NI",
+     "titel": "No Tinka, No Eel!",
+     "kanal": "Matzes Mätzchen",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=XOIrsaOb8NI"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostfriesland/NL; Übertragbarkeit auf NL: gut.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Matzes Mätzchen",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF120",
+   "kategorie": "andere_fischart",
+   "titel": "Der Guide hält das Frühjahr für die beste Zeit auf große Aale: sie suchen im Flachwasser…",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "fluss_klein",
+    "fluss_gross"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Frühjahr (Ende April/Mai), Dunkelheit"
+   },
+   "aussage": "Der Guide hält das Frühjahr für die beste Zeit auf große Aale: sie suchen im Flachwasser nach Laich und Kleingetier und werden mit Tauwurm ufernah direkt unter der Rutenspitze gefangen; Hochsommer mit schwerem Gerät sei oft weniger effektiv.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "lup9T7ZEilM",
+     "titel": "Catching big eels now: Simple rigs for fishing near the bank",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=lup9T7ZEilM"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF121",
+   "kategorie": "andere_fischart",
+   "titel": "Feederrute (130 g) mit weicher Spitze, Fluorocarbon 0,33 mm, Bait-Holder-Haken, Wurm nur…",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Ufernah, leichte Bleie"
+   },
+   "aussage": "Feederrute (130 g) mit weicher Spitze, Fluorocarbon 0,33 mm, Bait-Holder-Haken, Wurm nur zweimal durchstechen und Hakenspitze freilassen; Aale nehmen vorsichtig, eine zu steife Spitze führt zu Fehlbissen. Kameralicht kann Aale vergrämen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "lup9T7ZEilM",
+     "titel": "Catching big eels now: Simple rigs for fishing near the bank",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=lup9T7ZEilM"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF122",
+   "kategorie": "andere_fischart",
+   "titel": "Döbel und Aland stehen im Sommer unter überhängenden Bäumen (Deckung, Insekten und Früchte…",
+   "fischarten": [
+    "doebel"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "überhängende Bäume, Sommer"
+   },
+   "aussage": "Döbel und Aland stehen im Sommer unter überhängenden Bäumen (Deckung, Insekten und Früchte fallen ins Wasser) und gehen dort auf Oberflächenköder; Kleinfischschwärme am Ufer sind ein Indikator, ihr Fressen lockt die großen Friedfische. Mehrere Fische gleichzeitig machen sie weniger zickig (Futterneid).",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "2Wt3HNVtKOU",
+     "titel": "Friedliche Räuber: Suchtpotenzial, anschlagen nicht vergessen!",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=2Wt3HNVtKOU"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF123",
+   "kategorie": "andere_fischart",
+   "titel": "Leise anpirschen, Brot einwerfen und erst im richtigen Moment den Haken anbieten;",
+   "fischarten": [
+    "doebel"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Sommer, Schwimmbrot"
+   },
+   "aussage": "Leise anpirschen, Brot einwerfen und erst im richtigen Moment den Haken anbieten; mit der Strömung treibende Flocken unter den Busch laufen lassen; erst anschlagen, wenn das Brot nicht mehr zu sehen ist; lockere Bremse, Fluorocarbon nicht zu dünn wegen Ästen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "2Wt3HNVtKOU",
+     "titel": "Friedliche Räuber: Suchtpotenzial, anschlagen nicht vergessen!",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=2Wt3HNVtKOU"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF124",
+   "kategorie": "andere_fischart",
+   "titel": "Welle bringt Meerforelle: im aufgewuehlten Wasser werden die Fische unvorsichtig und kommen…",
+   "fischarten": [
+    "meerforelle"
+   ],
+   "gewaessertyp": "kueste",
+   "jahreszeit": "winter",
+   "bedingung": {
+    "text": "kraeftiger auflandiger Wind mit Welle"
+   },
+   "aussage": "Welle bringt Meerforelle: im aufgewuehlten Wasser werden die Fische unvorsichtig und kommen dicht ans Ufer; bei glattem Wasser sehen sie Angler und Schnur sehr gut.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "ygSUDZT-UT4",
+     "titel": "Now on sea trout | The best spots, conditions and tackle",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=ygSUDZT-UT4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostsee Deutschland; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF125",
+   "kategorie": "andere_fischart",
+   "titel": "Ende Dezember bis Anfang Januar bei 4-6 Grad sind Meerforellen im Ufer aktiv;",
+   "fischarten": [
+    "meerforelle"
+   ],
+   "gewaessertyp": "kueste",
+   "jahreszeit": "winter",
+   "bedingung": {
+    "text": "Wassertemperatur 4-6 Grad, milde Phase"
+   },
+   "aussage": "Ende Dezember bis Anfang Januar bei 4-6 Grad sind Meerforellen im Ufer aktiv; faellt die Temperatur im Januar/Februar deutlich, wird es schwerer.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "ygSUDZT-UT4",
+     "titel": "Now on sea trout | The best spots, conditions and tackle",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=ygSUDZT-UT4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostsee Deutschland; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF126",
+   "kategorie": "andere_fischart",
+   "titel": "Wo sich Welle und Stroemung an Riffen brechen und eine Truebungskante entsteht,…",
+   "fischarten": [
+    "meerforelle"
+   ],
+   "gewaessertyp": "kueste",
+   "jahreszeit": "winter",
+   "bedingung": {
+    "text": "Riffe, Steinzungen, Stroemungs-/Truebungskante"
+   },
+   "aussage": "Wo sich Welle und Stroemung an Riffen brechen und eine Truebungskante entsteht, patrouillieren die Fische zwischen klar und trueb; im Fruehjahr dagegen Sandflaechen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "ygSUDZT-UT4",
+     "titel": "Now on sea trout | The best spots, conditions and tackle",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=ygSUDZT-UT4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostsee Deutschland; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF127",
+   "kategorie": "andere_fischart",
+   "titel": "Schraeg zum Ufer werfen und langsam kurbeln, damit der Koeder in einer Kurve von der Welle…",
+   "fischarten": [
+    "meerforelle"
+   ],
+   "gewaessertyp": "kueste",
+   "jahreszeit": "winter",
+   "bedingung": {
+    "text": "Wellengang"
+   },
+   "aussage": "Schraeg zum Ufer werfen und langsam kurbeln, damit der Koeder in einer Kurve von der Welle mitgenommen wird (ca. 80 Prozent der Bisse); auch den Bereich direkt vor den Fuessen und die letzte Phase des Einholens befischen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "ygSUDZT-UT4",
+     "titel": "Now on sea trout | The best spots, conditions and tackle",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=ygSUDZT-UT4"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Ostsee Deutschland; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF128",
+   "kategorie": "andere_fischart",
+   "titel": "Ultraleichter Gummiwurm (6,5 cm) mit 0,5-g-Nailsinker am Offsethaken, nur auswerfen und am…",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": "see",
+   "jahreszeit": "winter",
+   "bedingung": {
+    "text": "Forellenanlage, kalte Nacht davor"
+   },
+   "aussage": "Ultraleichter Gummiwurm (6,5 cm) mit 0,5-g-Nailsinker am Offsethaken, nur auswerfen und am Grund liegen lassen; Forellen saugen ihn auf, Bisse als Zupfer in der lockeren Schnur sichtbar, Solid-Tip und feines Vorfach (0,18) noetig.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "l8y9JLfIJi8",
+     "titel": "SO habe ich noch nie am Forellensee gefangen. Neue Methode räumt auf",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=l8y9JLfIJi8"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Forellensee Deutschland; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF129",
+   "kategorie": "andere_fischart",
+   "titel": "Bei feinem Geschirr Bremse sehr weich einstellen und dem Fisch Zeit geben;",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": "see",
+   "jahreszeit": "winter",
+   "bedingung": {
+    "text": "grosse Forelle am feinen Geschirr"
+   },
+   "aussage": "Bei feinem Geschirr Bremse sehr weich einstellen und dem Fisch Zeit geben; Offsethaken sitzt im Maulwinkel, schonend loesbar.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "l8y9JLfIJi8",
+     "titel": "SO habe ich noch nie am Forellensee gefangen. Neue Methode räumt auf",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=l8y9JLfIJi8"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Forellensee Deutschland; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF130",
+   "kategorie": "andere_fischart",
+   "titel": "Rapfen jagen an den Kanten, wo die starke Stroemung endet, und auf der beschatteten Seite;",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": "fluss_klein",
+   "jahreszeit": "sommer",
+   "bedingung": {
+    "text": "Sonne, Schattenseite am Wehr"
+   },
+   "aussage": "Rapfen jagen an den Kanten, wo die starke Stroemung endet, und auf der beschatteten Seite; ein kleiner Walking-Oberflaechenkoeder brachte den Fisch direkt beim Aufklatschen.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "QpAph4cEd1Q",
+     "titel": "Summer hotspot for all predators! How to catch them at the weir",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=QpAph4cEd1Q"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF131",
+   "kategorie": "andere_fischart",
+   "titel": "Aale bissen bei Einbruch der Dunkelheit auf Tauwurm (dreimal durchgestochen, Hakenspitze frei);",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": "fluss_gross",
+   "jahreszeit": "sommer",
+   "bedingung": {
+    "text": "Daemmerung, Einbruch der Dunkelheit"
+   },
+   "aussage": "Aale bissen bei Einbruch der Dunkelheit auf Tauwurm (dreimal durchgestochen, Hakenspitze frei); Biss kuendigt sich vorsichtig an.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "3JccpSJbWik",
+     "titel": "Targeting Zander, Perch, and Eel with a Feeder Rod",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=3JccpSJbWik"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF132",
+   "kategorie": "andere_fischart",
+   "titel": "Rapfen im Sommer an Wehren und an der Oberflaeche mit Oberflaechenkoedern und Crankbaits;",
+   "fischarten": [
+    "rapfen"
+   ],
+   "gewaessertyp": "fluss_klein",
+   "jahreszeit": "sommer",
+   "bedingung": {
+    "text": "Wehranlagen mit Sauerstoffeintrag"
+   },
+   "aussage": "Rapfen im Sommer an Wehren und an der Oberflaeche mit Oberflaechenkoedern und Crankbaits; Fang junger Rapfen auf Barschkoeder zeigt Rapfenbestand an; Ukelei/Lauben-Bestaende gehen zurueck.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "eSotbHu2A-8",
+     "titel": "The Ultimate Summer Predator Fishing Guide | Perch, Zander, Asp & Co.",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=eSotbHu2A-8"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF133",
+   "kategorie": "andere_fischart",
+   "titel": "Die dicksten Aale werden laut Sprecher oft im September/Oktober gefangen;",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": "fluss_gross",
+   "jahreszeit": "herbst",
+   "bedingung": {
+    "text": "September/Oktober"
+   },
+   "aussage": "Die dicksten Aale werden laut Sprecher oft im September/Oktober gefangen; Rapfen gehen im Herbst tiefer und kommen als Beifang beim Hechtangeln mit Jerkbait; Welse sind im Herbst nochmal aktiv.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "IybyFX2qQh8",
+     "titel": "WHAT a Fishing Guide does now | Targeting Zander, Pike, and Perch in Autumn",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=IybyFX2qQh8"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF134",
+   "kategorie": "andere_fischart",
+   "titel": "Je leichter der Spoon (1,4-2,8 g), desto langsamer laesst er sich fuehren;",
+   "fischarten": [
+    "forelle"
+   ],
+   "gewaessertyp": "see",
+   "jahreszeit": "unbekannt",
+   "bedingung": {
+    "text": "Forellenanlage, Fische an der Oberflaeche aber unwillig"
+   },
+   "aussage": "Je leichter der Spoon (1,4-2,8 g), desto langsamer laesst er sich fuehren; bei unwilligen Forellen sehr langsam kurbeln, kleine Twitches und Stopps mit Absinkenlassen provozieren Bisse.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "9R5HNmuhXX8",
+     "titel": "What do the pros do differently when spoon fishing? I ask the expert",
+     "kanal": "Raubfisch 1x1",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=9R5HNmuhXX8"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Forellensee Deutschland; Übertragbarkeit auf NL: nein.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen Raubfisch 1x1",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF135",
+   "kategorie": "andere_fischart",
+   "titel": "Nach einem kalten Mai (nachts 1-2 Grad) stieg die Wassertemperatur in der ersten Sonnenwoche;",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "sommer",
+    "fruehjahr"
+   ],
+   "bedingung": {
+    "text": "Nach kaltem Mai, erste warme Woche, Wasser steigt in der Temperatur"
+   },
+   "aussage": "Nach einem kalten Mai (nachts 1-2 Grad) stieg die Wassertemperatur in der ersten Sonnenwoche; der Sprecher faengt dann im Sommer viel Aal. Im Sommer lieber kleine Koeder (fingerlanges Rotauge), grosse Aale beissen trotzdem.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "sVhtSWUWTnY",
+     "titel": "Eels on the river! This is how easy eel fishing can be RIGHT NOW",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=sVhtSWUWTnY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland, Sieg; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF136",
+   "kategorie": "andere_fischart",
+   "titel": "Aale sind lichtempfindlich: keine weisse Lampe aufs Wasser, nur Rotlicht;",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Dunkelheit, Licht, Vibrationen"
+   },
+   "aussage": "Aale sind lichtempfindlich: keine weisse Lampe aufs Wasser, nur Rotlicht; Vibrationen am Ufer (rennen, Gegenstaende einschlagen) verscheuchen. An einer guten Kante fing er nur vom gegenueberliegenden Ufer.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "sVhtSWUWTnY",
+     "titel": "Eels on the river! This is how easy eel fishing can be RIGHT NOW",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=sVhtSWUWTnY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland, Sieg; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF137",
+   "kategorie": "andere_fischart",
+   "titel": "Rute steil nach oben, schweres Blei (100-130 g) das liegen bleibt, Bremse recht weit zu,…",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Starke Stroemung"
+   },
+   "aussage": "Rute steil nach oben, schweres Blei (100-130 g) das liegen bleibt, Bremse recht weit zu, damit sich Aale selbst haken; sofort durchkurbeln, damit der Aal sich nicht im Totholz festsetzt. Koederfisch bringt oft groessere Aale als Tauwurm.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "sVhtSWUWTnY",
+     "titel": "Eels on the river! This is how easy eel fishing can be RIGHT NOW",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=sVhtSWUWTnY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland, Sieg; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  },
+  {
+   "id": "AF138",
+   "kategorie": "andere_fischart",
+   "titel": "Tauwurm erst auslegen, wenn es fast dunkel ist;",
+   "fischarten": [
+    "aal"
+   ],
+   "gewaessertyp": [
+    "fluss_klein"
+   ],
+   "jahreszeit": [
+    "sommer"
+   ],
+   "bedingung": {
+    "text": "Daemmerung noch hell"
+   },
+   "aussage": "Tauwurm erst auslegen, wenn es fast dunkel ist; in der Daemmerung beissen kaum Aale, eher Doebel; ein Koederfisch kann frueher raus.",
+   "effekt": "hinweis",
+   "gewichtung": 0,
+   "quellen": [
+    {
+     "video_id": "sVhtSWUWTnY",
+     "titel": "Eels on the river! This is how easy eel fishing can be RIGHT NOW",
+     "kanal": "ZECK Deadbait",
+     "veroeffentlicht": "unbekannt",
+     "zeitstempel": "kein Zeitstempel in .md",
+     "link": "https://www.youtube.com/watch?v=sVhtSWUWTnY"
+    }
+   ],
+   "abgleich_startregeln": [],
+   "unsicherheit": "Gewässer/Land: Deutschland, Sieg; Übertragbarkeit auf NL: eingeschraenkt.",
+   "app_umsetzung": "",
+   "belegstaerke": {
+    "anzahl_videos": 1,
+    "art": "Erfahrungswissen ZECK Deadbait",
+    "sicherheit": "nur ein Video"
+   }
+  }
+ ]
+}
